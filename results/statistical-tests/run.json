@@ -1,0 +1,16 @@
+{
+  "primary_metric": "nrmse",
+  "primary_memory": "online",
+  "unit": "held-out participant or independent synthetic series",
+  "unit_aggregation": "mean over matched seeds and horizons",
+  "dataset_aggregation": "equal weight per dataset",
+  "effect": "positive favors method",
+  "sign_flip": "two-sided exact or Monte Carlo",
+  "max_units_exact": 16,
+  "monte_carlo_draws": 49999,
+  "bootstrap_draws": 10000,
+  "bootstrap": "resample participants within dataset and synthetic seeds within shared-availability strata",
+  "synthetic_seed_groups": "shared series seeds across synthetic datasets use a common sign and bootstrap draw",
+  "multiplicity": "Holm within family, multiplicity scope, memory, settings and metric",
+  "seed": 20261208
+}

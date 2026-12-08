@@ -1035,3 +1035,36 @@ python ibm_noise_experiments.py --report results/ibm-noise
 [Paired contrasts](results/ibm-noise/paired_intervals.csv) ·
 [Neighbor overlap](results/ibm-noise/neighbor_summary.csv) ·
 [Figure](results/ibm-noise/ibm_noise.pdf)
+
+### Paired statistical tests for forecast correction
+
+The inference script uses the archived held-out scores for the benchmark,
+the architecture and coherence ablations, the delayed cue, FakeSherbrooke,
+the learned indexer, and the historical residual retrieval runs.
+The primary reporting table uses online memory and test NRMSE.
+The historical runs additionally report RMSE within each dataset.
+
+Methods are paired on the participant or series, model seed, and horizon.
+The script averages seeds and horizons within each participant or series.
+Aggregate effects give equal weight to each dataset. Synthetic series
+sharing a generator seed across datasets form a single resampling unit.
+The independent series in the delayed-cue experiment are paired across
+delays and conditions. For the NRMSE contrasts, a positive effect means
+that the method reduced error versus the reference.
+
+Two-sided sign-flip tests use exact enumeration up to 16 independent
+units and 49,999 Monte Carlo draws above that threshold. The test assumes
+exchangeability of the paired effects under sign reversal. The script
+reports nominal 95% intervals from 10,000 paired bootstrap draws.
+It resamples participants within each dataset and retains the shared-seed
+groups for synthetic series. Holm adjustment applies within each
+question, population scope, archive mode, tuning protocol and metric.
+The two analytic fidelity identities are recorded as exact equivalences.
+
+```bash
+python statistical_tests.py --results results --output results/statistical-tests
+```
+
+[Primary comparisons](results/statistical-tests/primary_tests.csv) ·
+[All comparisons](results/statistical-tests/all_tests.csv) ·
+[Inference parameters](results/statistical-tests/run.json)
