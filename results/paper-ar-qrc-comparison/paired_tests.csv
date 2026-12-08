@@ -1,0 +1,97 @@
+dataset,horizon,scenario,nominal,method,reference,metric,n_seeds,mean_paired_difference,p_value,p_holm
+paper-ar,1,main,0.8,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.04179999999999995,0.0625,0.75
+paper-ar,1,main,0.8,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-1.3714798322128892,0.0625,0.75
+paper-ar,1,main,0.8,GRU + QResCP,GRU + Rolling SCP,winkler,5,-1.472136336358692,0.0625,0.75
+paper-ar,1,main,0.8,GRU + QResCP,GRU + SCP,coverage,5,0.10390000000000003,0.0625,0.75
+paper-ar,1,main,0.8,GRU + QResCP,GRU + SCP,mean_width,5,0.1787587869697572,0.0625,0.75
+paper-ar,1,main,0.8,GRU + QResCP,GRU + SCP,winkler,5,-2.6635039249856947,0.0625,0.75
+paper-ar,1,main,0.8,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.0494,0.0625,0.75
+paper-ar,1,main,0.8,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-1.5314150430851061,0.0625,0.75
+paper-ar,1,main,0.8,QRC + QResCP,QRC + Rolling SCP,winkler,5,-1.345021683287339,0.0625,0.75
+paper-ar,1,main,0.8,QRC + QResCP,QRC + SCP,coverage,5,0.1058,0.0625,0.75
+paper-ar,1,main,0.8,QRC + QResCP,QRC + SCP,mean_width,5,0.09105834543969413,0.3125,0.75
+paper-ar,1,main,0.8,QRC + QResCP,QRC + SCP,winkler,5,-2.6613450583411007,0.0625,0.75
+paper-ar,1,main,0.85,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.041099999999999956,0.0625,0.75
+paper-ar,1,main,0.85,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-1.5856035689945003,0.0625,0.75
+paper-ar,1,main,0.85,GRU + QResCP,GRU + Rolling SCP,winkler,5,-1.598727196832065,0.0625,0.75
+paper-ar,1,main,0.85,GRU + QResCP,GRU + SCP,coverage,5,0.11449999999999998,0.0625,0.75
+paper-ar,1,main,0.85,GRU + QResCP,GRU + SCP,mean_width,5,0.22103716871982462,0.0625,0.75
+paper-ar,1,main,0.85,GRU + QResCP,GRU + SCP,winkler,5,-3.34561126373204,0.0625,0.75
+paper-ar,1,main,0.85,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.04299999999999995,0.0625,0.75
+paper-ar,1,main,0.85,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-1.7255598401508767,0.0625,0.75
+paper-ar,1,main,0.85,QRC + QResCP,QRC + Rolling SCP,winkler,5,-1.4290660708945033,0.0625,0.75
+paper-ar,1,main,0.85,QRC + QResCP,QRC + SCP,coverage,5,0.11440000000000003,0.0625,0.75
+paper-ar,1,main,0.85,QRC + QResCP,QRC + SCP,mean_width,5,0.07418057579714414,0.4375,0.75
+paper-ar,1,main,0.85,QRC + QResCP,QRC + SCP,winkler,5,-3.2693568793174266,0.0625,0.75
+paper-ar,1,main,0.9,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.03629999999999998,0.0625,0.75
+paper-ar,1,main,0.9,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-1.815896128894184,0.0625,0.75
+paper-ar,1,main,0.9,GRU + QResCP,GRU + Rolling SCP,winkler,5,-1.699601905607114,0.0625,0.75
+paper-ar,1,main,0.9,GRU + QResCP,GRU + SCP,coverage,5,0.10840000000000001,0.0625,0.75
+paper-ar,1,main,0.9,GRU + QResCP,GRU + SCP,mean_width,5,0.16463787418170792,0.0625,0.75
+paper-ar,1,main,0.9,GRU + QResCP,GRU + SCP,winkler,5,-4.353232184671109,0.0625,0.75
+paper-ar,1,main,0.9,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.042000000000000016,0.0625,0.75
+paper-ar,1,main,0.9,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-1.898791438049686,0.0625,0.75
+paper-ar,1,main,0.9,QRC + QResCP,QRC + Rolling SCP,winkler,5,-1.4543075252517492,0.0625,0.75
+paper-ar,1,main,0.9,QRC + QResCP,QRC + SCP,coverage,5,0.10339999999999996,0.0625,0.75
+paper-ar,1,main,0.9,QRC + QResCP,QRC + SCP,mean_width,5,-0.055864178777332005,0.3125,0.75
+paper-ar,1,main,0.9,QRC + QResCP,QRC + SCP,winkler,5,-4.083917058953756,0.0625,0.75
+paper-ar,1,main,0.95,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.03499999999999999,0.0625,0.75
+paper-ar,1,main,0.95,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-2.262254490835187,0.0625,0.75
+paper-ar,1,main,0.95,GRU + QResCP,GRU + Rolling SCP,winkler,5,-1.8234943803532186,0.0625,0.75
+paper-ar,1,main,0.95,GRU + QResCP,GRU + SCP,coverage,5,0.0857,0.0625,0.75
+paper-ar,1,main,0.95,GRU + QResCP,GRU + SCP,mean_width,5,-0.06622929761522175,0.25,0.75
+paper-ar,1,main,0.95,GRU + QResCP,GRU + SCP,winkler,5,-6.458257878781988,0.0625,0.75
+paper-ar,1,main,0.95,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.0341,0.0625,0.75
+paper-ar,1,main,0.95,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-2.1779588556695835,0.0625,0.75
+paper-ar,1,main,0.95,QRC + QResCP,QRC + Rolling SCP,winkler,5,-1.462022806286343,0.0625,0.75
+paper-ar,1,main,0.95,QRC + QResCP,QRC + SCP,coverage,5,0.0893,0.0625,0.75
+paper-ar,1,main,0.95,QRC + QResCP,QRC + SCP,mean_width,5,-0.2774154763957156,0.0625,0.75
+paper-ar,1,main,0.95,QRC + QResCP,QRC + SCP,winkler,5,-5.864297263728906,0.0625,0.75
+paper-ar,3,main,0.8,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.06340000000000001,0.0625,0.75
+paper-ar,3,main,0.8,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-0.912922570628087,0.0625,0.75
+paper-ar,3,main,0.8,GRU + QResCP,GRU + Rolling SCP,winkler,5,-0.49644383197506664,0.0625,0.75
+paper-ar,3,main,0.8,GRU + QResCP,GRU + SCP,coverage,5,0.033199999999999986,0.0625,0.75
+paper-ar,3,main,0.8,GRU + QResCP,GRU + SCP,mean_width,5,-0.03179529370281466,0.375,0.75
+paper-ar,3,main,0.8,GRU + QResCP,GRU + SCP,winkler,5,-0.7982475752611844,0.0625,0.75
+paper-ar,3,main,0.8,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.05919999999999999,0.0625,0.75
+paper-ar,3,main,0.8,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-1.0548715406577025,0.0625,0.75
+paper-ar,3,main,0.8,QRC + QResCP,QRC + Rolling SCP,winkler,5,-0.5133894456099901,0.0625,0.75
+paper-ar,3,main,0.8,QRC + QResCP,QRC + SCP,coverage,5,0.042400000000000035,0.0625,0.75
+paper-ar,3,main,0.8,QRC + QResCP,QRC + SCP,mean_width,5,-0.09689496759853018,0.125,0.75
+paper-ar,3,main,0.8,QRC + QResCP,QRC + SCP,winkler,5,-0.8424355431794996,0.0625,0.75
+paper-ar,3,main,0.85,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.05569999999999999,0.0625,0.75
+paper-ar,3,main,0.85,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-1.0212221334369216,0.0625,0.75
+paper-ar,3,main,0.85,GRU + QResCP,GRU + Rolling SCP,winkler,5,-0.539697081140131,0.0625,0.75
+paper-ar,3,main,0.85,GRU + QResCP,GRU + SCP,coverage,5,0.031400000000000004,0.0625,0.75
+paper-ar,3,main,0.85,GRU + QResCP,GRU + SCP,mean_width,5,-0.04376901422654127,0.25,0.75
+paper-ar,3,main,0.85,GRU + QResCP,GRU + SCP,winkler,5,-0.9655524433657756,0.0625,0.75
+paper-ar,3,main,0.85,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.058699999999999974,0.0625,0.75
+paper-ar,3,main,0.85,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-1.1550083537199491,0.0625,0.75
+paper-ar,3,main,0.85,QRC + QResCP,QRC + Rolling SCP,winkler,5,-0.4923259305207015,0.0625,0.75
+paper-ar,3,main,0.85,QRC + QResCP,QRC + SCP,coverage,5,0.0387,0.0625,0.75
+paper-ar,3,main,0.85,QRC + QResCP,QRC + SCP,mean_width,5,-0.08593138684771802,0.125,0.75
+paper-ar,3,main,0.85,QRC + QResCP,QRC + SCP,winkler,5,-0.9596633458255346,0.0625,0.75
+paper-ar,3,main,0.9,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.04949999999999999,0.0625,0.75
+paper-ar,3,main,0.9,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-1.140768155904481,0.0625,0.75
+paper-ar,3,main,0.9,GRU + QResCP,GRU + Rolling SCP,winkler,5,-0.5207563527404492,0.0625,0.75
+paper-ar,3,main,0.9,GRU + QResCP,GRU + SCP,coverage,5,0.026000000000000023,0.0625,0.75
+paper-ar,3,main,0.9,GRU + QResCP,GRU + SCP,mean_width,5,-0.038736942598539416,0.5,0.75
+paper-ar,3,main,0.9,GRU + QResCP,GRU + SCP,winkler,5,-1.2208777337706496,0.0625,0.75
+paper-ar,3,main,0.9,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.05229999999999997,0.0625,0.75
+paper-ar,3,main,0.9,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-1.2781518550224111,0.0625,0.75
+paper-ar,3,main,0.9,QRC + QResCP,QRC + Rolling SCP,winkler,5,-0.44492505230317825,0.0625,0.75
+paper-ar,3,main,0.9,QRC + QResCP,QRC + SCP,coverage,5,0.030499999999999992,0.0625,0.75
+paper-ar,3,main,0.9,QRC + QResCP,QRC + SCP,mean_width,5,-0.09978600887905405,0.3125,0.75
+paper-ar,3,main,0.9,QRC + QResCP,QRC + SCP,winkler,5,-1.1788736287690795,0.0625,0.75
+paper-ar,3,main,0.95,GRU + QResCP,GRU + Rolling SCP,coverage,5,-0.04580000000000002,0.0625,0.75
+paper-ar,3,main,0.95,GRU + QResCP,GRU + Rolling SCP,mean_width,5,-1.474884701942705,0.0625,0.75
+paper-ar,3,main,0.95,GRU + QResCP,GRU + Rolling SCP,winkler,5,-0.3523994903750479,0.0625,0.75
+paper-ar,3,main,0.95,GRU + QResCP,GRU + SCP,coverage,5,0.021899999999999985,0.0625,0.75
+paper-ar,3,main,0.95,GRU + QResCP,GRU + SCP,mean_width,5,-0.08574634052628749,0.375,0.75
+paper-ar,3,main,0.95,GRU + QResCP,GRU + SCP,winkler,5,-1.682486603599039,0.0625,0.75
+paper-ar,3,main,0.95,QRC + QResCP,QRC + Rolling SCP,coverage,5,-0.04469999999999998,0.0625,0.75
+paper-ar,3,main,0.95,QRC + QResCP,QRC + Rolling SCP,mean_width,5,-1.5382476038810218,0.0625,0.75
+paper-ar,3,main,0.95,QRC + QResCP,QRC + Rolling SCP,winkler,5,-0.21193637425856124,0.25,0.75
+paper-ar,3,main,0.95,QRC + QResCP,QRC + SCP,coverage,5,0.02529999999999999,0.0625,0.75
+paper-ar,3,main,0.95,QRC + QResCP,QRC + SCP,mean_width,5,-0.15634779321410708,0.125,0.75
+paper-ar,3,main,0.95,QRC + QResCP,QRC + SCP,winkler,5,-1.5553094437838797,0.0625,0.75

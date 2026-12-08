@@ -1,0 +1,49 @@
+dataset,seed,horizon,method,scenario,temperature,decay_rate,spci_min_leaf,validation_winkler
+mackey-glass,11,1,NexCP,main,0.1,0.999,,0.0752071815604959
+mackey-glass,11,1,NexCP,main,0.1,0.99,,0.07507311120651529
+mackey-glass,11,1,NexCP,main,0.1,0.95,,0.07605437720018446
+mackey-glass,11,1,NexCP,main,0.1,0.9,,inf
+mackey-glass,11,1,SPCI,main,0.1,0.99,5.0,0.02640456048666505
+mackey-glass,11,1,SPCI,main,0.1,0.99,10.0,0.028858607906177832
+mackey-glass,11,1,SPCI,main,0.1,0.99,20.0,0.03517891275537756
+mackey-glass,11,1,SPCI,main,0.1,0.99,30.0,0.043614152648244316
+mackey-glass,11,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,0.04934298350291581
+mackey-glass,11,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,0.05816993680023028
+mackey-glass,11,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,0.06989639949991447
+mackey-glass,11,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,0.07295229891520595
+mackey-glass,11,1,QResCP fidelity,main,0.05,0.99,,0.03463958305730468
+mackey-glass,11,1,QResCP fidelity,main,0.1,0.99,,0.04094764260792126
+mackey-glass,11,1,QResCP fidelity,main,0.25,0.99,,0.051164624920433374
+mackey-glass,11,1,QResCP fidelity,main,1.0,0.99,,0.06946167394984079
+mackey-glass,22,1,NexCP,main,0.1,0.999,,0.08100817321454158
+mackey-glass,22,1,NexCP,main,0.1,0.99,,0.08066742552496804
+mackey-glass,22,1,NexCP,main,0.1,0.95,,0.08129842838110199
+mackey-glass,22,1,NexCP,main,0.1,0.9,,inf
+mackey-glass,22,1,SPCI,main,0.1,0.99,5.0,0.03814473973558282
+mackey-glass,22,1,SPCI,main,0.1,0.99,10.0,0.03961739975749
+mackey-glass,22,1,SPCI,main,0.1,0.99,20.0,0.04293970753922706
+mackey-glass,22,1,SPCI,main,0.1,0.99,30.0,0.054974195413815576
+mackey-glass,22,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,0.05364035875636451
+mackey-glass,22,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,0.06191673599134038
+mackey-glass,22,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,0.07132441737258813
+mackey-glass,22,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,0.08571055462991614
+mackey-glass,22,1,QResCP fidelity,main,0.05,0.99,,0.041266099661026914
+mackey-glass,22,1,QResCP fidelity,main,0.1,0.99,,0.04455567344782143
+mackey-glass,22,1,QResCP fidelity,main,0.25,0.99,,0.054206446308980916
+mackey-glass,22,1,QResCP fidelity,main,1.0,0.99,,0.07189352209764781
+mackey-glass,33,1,NexCP,main,0.1,0.999,,0.0719565503043408
+mackey-glass,33,1,NexCP,main,0.1,0.99,,0.07159120114175567
+mackey-glass,33,1,NexCP,main,0.1,0.95,,0.07069233435011171
+mackey-glass,33,1,NexCP,main,0.1,0.9,,inf
+mackey-glass,33,1,SPCI,main,0.1,0.99,5.0,0.03512912864366631
+mackey-glass,33,1,SPCI,main,0.1,0.99,10.0,0.03536559430563968
+mackey-glass,33,1,SPCI,main,0.1,0.99,20.0,0.037396486689859135
+mackey-glass,33,1,SPCI,main,0.1,0.99,30.0,0.04798899076812051
+mackey-glass,33,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,0.043383601165552815
+mackey-glass,33,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,0.05198307899719408
+mackey-glass,33,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,0.06214682698139406
+mackey-glass,33,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,0.0691519789199781
+mackey-glass,33,1,QResCP fidelity,main,0.05,0.99,,0.03547379161489124
+mackey-glass,33,1,QResCP fidelity,main,0.1,0.99,,0.03671568668470263
+mackey-glass,33,1,QResCP fidelity,main,0.25,0.99,,0.04543861072800069
+mackey-glass,33,1,QResCP fidelity,main,1.0,0.99,,0.06385725988432672

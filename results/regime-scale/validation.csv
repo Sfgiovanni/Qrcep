@@ -1,0 +1,49 @@
+dataset,seed,horizon,method,scenario,temperature,decay_rate,spci_min_leaf,validation_winkler
+regime-scale,11,1,NexCP,main,0.1,0.999,,4.487482529348074
+regime-scale,11,1,NexCP,main,0.1,0.99,,4.500592316039311
+regime-scale,11,1,NexCP,main,0.1,0.95,,4.639630622499631
+regime-scale,11,1,NexCP,main,0.1,0.9,,inf
+regime-scale,11,1,SPCI,main,0.1,0.99,5.0,6.635821839274516
+regime-scale,11,1,SPCI,main,0.1,0.99,10.0,5.219681984606278
+regime-scale,11,1,SPCI,main,0.1,0.99,20.0,5.403153881649296
+regime-scale,11,1,SPCI,main,0.1,0.99,30.0,4.928968086958159
+regime-scale,11,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,4.591411770127747
+regime-scale,11,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,5.12597528873259
+regime-scale,11,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,4.695915773424648
+regime-scale,11,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,4.973491151215556
+regime-scale,11,1,QResCP fidelity,main,0.05,0.99,,4.953274826253756
+regime-scale,11,1,QResCP fidelity,main,0.1,0.99,,4.778106703106773
+regime-scale,11,1,QResCP fidelity,main,0.25,0.99,,4.805373342953841
+regime-scale,11,1,QResCP fidelity,main,1.0,0.99,,4.628012313607972
+regime-scale,22,1,NexCP,main,0.1,0.999,,4.028443814797246
+regime-scale,22,1,NexCP,main,0.1,0.99,,4.049360690465182
+regime-scale,22,1,NexCP,main,0.1,0.95,,4.140830503739668
+regime-scale,22,1,NexCP,main,0.1,0.9,,inf
+regime-scale,22,1,SPCI,main,0.1,0.99,5.0,6.629320298836999
+regime-scale,22,1,SPCI,main,0.1,0.99,10.0,6.164304744191595
+regime-scale,22,1,SPCI,main,0.1,0.99,20.0,5.357037005416913
+regime-scale,22,1,SPCI,main,0.1,0.99,30.0,4.936293633748034
+regime-scale,22,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,4.273452025957284
+regime-scale,22,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,4.184101814664879
+regime-scale,22,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,4.432190424116858
+regime-scale,22,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,4.289840467003425
+regime-scale,22,1,QResCP fidelity,main,0.05,0.99,,4.2970138413562795
+regime-scale,22,1,QResCP fidelity,main,0.1,0.99,,4.3759752010555255
+regime-scale,22,1,QResCP fidelity,main,0.25,0.99,,4.1906184800483475
+regime-scale,22,1,QResCP fidelity,main,1.0,0.99,,4.35825146280396
+regime-scale,33,1,NexCP,main,0.1,0.999,,4.415959240165465
+regime-scale,33,1,NexCP,main,0.1,0.99,,4.378382587204773
+regime-scale,33,1,NexCP,main,0.1,0.95,,4.657208647028444
+regime-scale,33,1,NexCP,main,0.1,0.9,,inf
+regime-scale,33,1,SPCI,main,0.1,0.99,5.0,6.264788338329567
+regime-scale,33,1,SPCI,main,0.1,0.99,10.0,5.233260463152036
+regime-scale,33,1,SPCI,main,0.1,0.99,20.0,5.547318797548063
+regime-scale,33,1,SPCI,main,0.1,0.99,30.0,5.349727463966997
+regime-scale,33,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,4.7345716448590895
+regime-scale,33,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,5.036211170633238
+regime-scale,33,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,4.7339644105729795
+regime-scale,33,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,4.737871838614341
+regime-scale,33,1,QResCP fidelity,main,0.05,0.99,,5.030402001543731
+regime-scale,33,1,QResCP fidelity,main,0.1,0.99,,4.971174727966212
+regime-scale,33,1,QResCP fidelity,main,0.25,0.99,,4.960655272692809
+regime-scale,33,1,QResCP fidelity,main,1.0,0.99,,4.6437488735267

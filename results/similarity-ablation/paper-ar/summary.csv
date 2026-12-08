@@ -1,0 +1,241 @@
+model,memory,horizon,horizon_unit,representation,similarity,rmse,nrmse,dataset
+GRU,fixed,1,steps,GRU hidden,cosine,2.135538953426552,1.625627518453938,paper-ar
+GRU,fixed,1,steps,GRU hidden,cosine_squared,2.1328629120588576,1.6235351190135638,paper-ar
+GRU,fixed,1,steps,GRU hidden,rbf,2.1273145520600236,1.618838649588739,paper-ar
+GRU,fixed,1,steps,LSTM hidden,cosine,2.1486041494588757,1.6358795417128065,paper-ar
+GRU,fixed,1,steps,LSTM hidden,cosine_squared,2.1508834054008803,1.6375902805321232,paper-ar
+GRU,fixed,1,steps,LSTM hidden,rbf,2.1448493474341594,1.6329435901046083,paper-ar
+GRU,fixed,1,steps,QLSTM Z,cosine,2.1310726393978383,1.622127805300351,paper-ar
+GRU,fixed,1,steps,QLSTM Z,cosine_squared,2.128585590680774,1.6203100765981475,paper-ar
+GRU,fixed,1,steps,QLSTM Z,rbf,2.13270967264717,1.6234631923374785,paper-ar
+GRU,fixed,1,steps,QLSTM state,fidelity,2.089107086966484,1.590041436827402,paper-ar
+GRU,fixed,1,steps,QRC Z,cosine,2.1527907341134576,1.638784486314543,paper-ar
+GRU,fixed,1,steps,QRC Z,cosine_squared,2.158556283054252,1.6433160391285626,paper-ar
+GRU,fixed,1,steps,QRC Z,rbf,2.1426218904130048,1.631168938783167,paper-ar
+GRU,fixed,1,steps,QRC state,fidelity,2.13446870935313,1.624824814967517,paper-ar
+GRU,fixed,1,steps,QuLTSF Z,cosine,2.1354967810893006,1.625846813779247,paper-ar
+GRU,fixed,1,steps,QuLTSF Z,cosine_squared,2.1518228333020692,1.6383014599532415,paper-ar
+GRU,fixed,1,steps,QuLTSF Z,rbf,2.1383532416659805,1.6278942859038021,paper-ar
+GRU,fixed,1,steps,QuLTSF state,fidelity,2.1521826772439066,1.6382378635978898,paper-ar
+GRU,fixed,1,steps,none,none,2.1543992131694374,1.6401476792602314,paper-ar
+GRU,fixed,1,steps,recent,recency,2.154211128143006,1.639980873361294,paper-ar
+GRU,online,1,steps,GRU hidden,cosine,1.1242701147148473,0.855974070606148,paper-ar
+GRU,online,1,steps,GRU hidden,cosine_squared,1.0995737281759772,0.8372225508312603,paper-ar
+GRU,online,1,steps,GRU hidden,rbf,1.0918962010571267,0.8310730579494937,paper-ar
+GRU,online,1,steps,LSTM hidden,cosine,1.3698781824821076,1.0447101240832122,paper-ar
+GRU,online,1,steps,LSTM hidden,cosine_squared,1.3630297332936032,1.0394842877375887,paper-ar
+GRU,online,1,steps,LSTM hidden,rbf,1.221841755437819,0.9307798758188772,paper-ar
+GRU,online,1,steps,QLSTM Z,cosine,1.191819192678407,0.9068453992577983,paper-ar
+GRU,online,1,steps,QLSTM Z,cosine_squared,1.1688953287578996,0.8894152685645527,paper-ar
+GRU,online,1,steps,QLSTM Z,rbf,1.1387912755741418,0.8665551100024386,paper-ar
+GRU,online,1,steps,QLSTM state,fidelity,1.0986219856695807,0.8363950986127646,paper-ar
+GRU,online,1,steps,QRC Z,cosine,1.376039959570357,1.0475785609029697,paper-ar
+GRU,online,1,steps,QRC Z,cosine_squared,1.9188490961580817,1.4592985569080792,paper-ar
+GRU,online,1,steps,QRC Z,rbf,1.1666869079348936,0.8880780577218225,paper-ar
+GRU,online,1,steps,QRC state,fidelity,1.1145165350489306,0.8483927578130812,paper-ar
+GRU,online,1,steps,QuLTSF Z,cosine,1.3784816179378327,1.048929670964026,paper-ar
+GRU,online,1,steps,QuLTSF Z,cosine_squared,1.445530019694436,1.0994877598708785,paper-ar
+GRU,online,1,steps,QuLTSF Z,rbf,1.3619257228450812,1.0363444411451916,paper-ar
+GRU,online,1,steps,QuLTSF state,fidelity,1.3371646307131875,1.0177562704996659,paper-ar
+GRU,online,1,steps,none,none,2.1543992131694374,1.6401476792602314,paper-ar
+GRU,online,1,steps,recent,recency,2.0341991760091473,1.5486563166710554,paper-ar
+LSTM,fixed,1,steps,GRU hidden,cosine,1.3769304028194391,1.0483266159744218,paper-ar
+LSTM,fixed,1,steps,GRU hidden,cosine_squared,1.3787669047127862,1.0496908450817053,paper-ar
+LSTM,fixed,1,steps,GRU hidden,rbf,1.3700285386133988,1.043142253565036,paper-ar
+LSTM,fixed,1,steps,LSTM hidden,cosine,1.3376409243622647,1.0179552612330862,paper-ar
+LSTM,fixed,1,steps,LSTM hidden,cosine_squared,1.3375007141471635,1.0178448413810108,paper-ar
+LSTM,fixed,1,steps,LSTM hidden,rbf,1.3787137577289859,1.0474907560166815,paper-ar
+LSTM,fixed,1,steps,QLSTM Z,cosine,1.3848915275279023,1.0545921021046785,paper-ar
+LSTM,fixed,1,steps,QLSTM Z,cosine_squared,1.3921829320880037,1.0601675091868639,paper-ar
+LSTM,fixed,1,steps,QLSTM Z,rbf,1.3603660747537007,1.0360188489623112,paper-ar
+LSTM,fixed,1,steps,QLSTM state,fidelity,1.3873261877743637,1.0555974218995903,paper-ar
+LSTM,fixed,1,steps,QRC Z,cosine,1.3483782274805007,1.0269321066441228,paper-ar
+LSTM,fixed,1,steps,QRC Z,cosine_squared,1.3111625880745528,0.9985209077336916,paper-ar
+LSTM,fixed,1,steps,QRC Z,rbf,1.3848223193776703,1.0544030492722563,paper-ar
+LSTM,fixed,1,steps,QRC state,fidelity,1.4794845025647443,1.1259247603923306,paper-ar
+LSTM,fixed,1,steps,QuLTSF Z,cosine,1.3111625880745528,0.9985209077336916,paper-ar
+LSTM,fixed,1,steps,QuLTSF Z,cosine_squared,1.3111625880745528,0.9985209077336916,paper-ar
+LSTM,fixed,1,steps,QuLTSF Z,rbf,1.3562287019410113,1.0332723423762618,paper-ar
+LSTM,fixed,1,steps,QuLTSF state,fidelity,1.3829685909721567,1.0532865598639065,paper-ar
+LSTM,fixed,1,steps,none,none,1.3111625880745528,0.9985209077336916,paper-ar
+LSTM,fixed,1,steps,recent,recency,1.3031779968657564,0.9924525633418206,paper-ar
+LSTM,online,1,steps,GRU hidden,cosine,1.1584623511725667,0.8830816087156087,paper-ar
+LSTM,online,1,steps,GRU hidden,cosine_squared,1.1567641482619435,0.8818260315347797,paper-ar
+LSTM,online,1,steps,GRU hidden,rbf,1.1561792057210458,0.8813456646899042,paper-ar
+LSTM,online,1,steps,LSTM hidden,cosine,1.1242208316262885,0.856152664863276,paper-ar
+LSTM,online,1,steps,LSTM hidden,cosine_squared,1.1235361474532923,0.8556288026888816,paper-ar
+LSTM,online,1,steps,LSTM hidden,rbf,1.085055903790199,0.8260216905473914,paper-ar
+LSTM,online,1,steps,QLSTM Z,cosine,1.0944281175874842,0.8333679442349882,paper-ar
+LSTM,online,1,steps,QLSTM Z,cosine_squared,1.0918771651364645,0.8313900771271797,paper-ar
+LSTM,online,1,steps,QLSTM Z,rbf,1.0872045889940238,0.8278361491730839,paper-ar
+LSTM,online,1,steps,QLSTM state,fidelity,1.0836245145303391,0.8251327645664958,paper-ar
+LSTM,online,1,steps,QRC Z,cosine,1.186236703084935,0.9039995270627884,paper-ar
+LSTM,online,1,steps,QRC Z,cosine_squared,1.2906485863551223,0.9827304494809589,paper-ar
+LSTM,online,1,steps,QRC Z,rbf,1.1736679194959263,0.8946570503228299,paper-ar
+LSTM,online,1,steps,QRC state,fidelity,1.1459001994413889,0.8732030203522247,paper-ar
+LSTM,online,1,steps,QuLTSF Z,cosine,1.2047912083897194,0.9183602783295903,paper-ar
+LSTM,online,1,steps,QuLTSF Z,cosine_squared,1.2064000383699685,0.9196029793770446,paper-ar
+LSTM,online,1,steps,QuLTSF Z,rbf,1.1987264580767132,0.9137548892313287,paper-ar
+LSTM,online,1,steps,QuLTSF state,fidelity,1.1932832616913758,0.909321922635933,paper-ar
+LSTM,online,1,steps,none,none,1.3111625880745528,0.9985209077336916,paper-ar
+LSTM,online,1,steps,recent,recency,1.3013933636599133,0.9910673488467807,paper-ar
+QLSTM,fixed,1,steps,GRU hidden,cosine,1.5165639719483757,1.1554932981968897,paper-ar
+QLSTM,fixed,1,steps,GRU hidden,cosine_squared,1.5169593624325812,1.155747944069561,paper-ar
+QLSTM,fixed,1,steps,GRU hidden,rbf,1.5120001777389807,1.1521252377086277,paper-ar
+QLSTM,fixed,1,steps,LSTM hidden,cosine,1.4828985966834092,1.1298185591709238,paper-ar
+QLSTM,fixed,1,steps,LSTM hidden,cosine_squared,1.482647650767182,1.129628016246961,paper-ar
+QLSTM,fixed,1,steps,LSTM hidden,rbf,1.514947640744343,1.1528570314405653,paper-ar
+QLSTM,fixed,1,steps,QLSTM Z,cosine,1.4593283408470827,1.1119227948740686,paper-ar
+QLSTM,fixed,1,steps,QLSTM Z,cosine_squared,1.4601766395418134,1.1125626557086359,paper-ar
+QLSTM,fixed,1,steps,QLSTM Z,rbf,1.4975918321048127,1.1413223288838057,paper-ar
+QLSTM,fixed,1,steps,QLSTM state,fidelity,1.5064058957009112,1.1474228908534447,paper-ar
+QLSTM,fixed,1,steps,QRC Z,cosine,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,QRC Z,cosine_squared,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,QRC Z,rbf,1.5393171600207531,1.1729111167779718,paper-ar
+QLSTM,fixed,1,steps,QRC state,fidelity,1.5156535557819903,1.1549172046162681,paper-ar
+QLSTM,fixed,1,steps,QuLTSF Z,cosine,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,QuLTSF Z,cosine_squared,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,QuLTSF Z,rbf,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,QuLTSF state,fidelity,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,none,none,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,recent,recency,1.4524284614385172,1.1068839137364896,paper-ar
+QLSTM,online,1,steps,GRU hidden,cosine,1.1028618043696972,0.8396507689955739,paper-ar
+QLSTM,online,1,steps,GRU hidden,cosine_squared,1.1031406801306012,0.8398810702736906,paper-ar
+QLSTM,online,1,steps,GRU hidden,rbf,1.1009886757885363,0.8382084547494385,paper-ar
+QLSTM,online,1,steps,LSTM hidden,cosine,1.1675548098977386,0.8890858883767903,paper-ar
+QLSTM,online,1,steps,LSTM hidden,cosine_squared,1.1673298794213778,0.8889118849004314,paper-ar
+QLSTM,online,1,steps,LSTM hidden,rbf,1.1498456890165412,0.8754554249319504,paper-ar
+QLSTM,online,1,steps,QLSTM Z,cosine,1.0788178439418492,0.821198898014328,paper-ar
+QLSTM,online,1,steps,QLSTM Z,cosine_squared,1.075846531937397,0.8189125753618711,paper-ar
+QLSTM,online,1,steps,QLSTM Z,rbf,1.070021060336288,0.8145215478222487,paper-ar
+QLSTM,online,1,steps,QLSTM state,fidelity,1.064180236323954,0.8101643447242539,paper-ar
+QLSTM,online,1,steps,QRC Z,cosine,1.1664957776311262,0.8880724972382396,paper-ar
+QLSTM,online,1,steps,QRC Z,cosine_squared,1.337727307655638,1.0186310312350224,paper-ar
+QLSTM,online,1,steps,QRC Z,rbf,1.113636285785852,0.8476857889503133,paper-ar
+QLSTM,online,1,steps,QRC state,fidelity,1.099142731025324,0.8365685042370034,paper-ar
+QLSTM,online,1,steps,QuLTSF Z,cosine,1.2119868675961532,0.9228523415684643,paper-ar
+QLSTM,online,1,steps,QuLTSF Z,cosine_squared,1.2199040141716324,0.9287399380335458,paper-ar
+QLSTM,online,1,steps,QuLTSF Z,rbf,1.1934952091394166,0.9087896211717659,paper-ar
+QLSTM,online,1,steps,QuLTSF state,fidelity,1.2181648221234256,0.9274227553346839,paper-ar
+QLSTM,online,1,steps,none,none,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,online,1,steps,recent,recency,1.4457668880550876,1.1017380732792745,paper-ar
+QRC,fixed,1,steps,GRU hidden,cosine,2.056349379058213,1.564307377271048,paper-ar
+QRC,fixed,1,steps,GRU hidden,cosine_squared,2.0560493583752724,1.5640708187447605,paper-ar
+QRC,fixed,1,steps,GRU hidden,rbf,2.0510444941539374,1.5602718465307652,paper-ar
+QRC,fixed,1,steps,LSTM hidden,cosine,2.091738076467712,1.5917986456318385,paper-ar
+QRC,fixed,1,steps,LSTM hidden,cosine_squared,2.0899179105758074,1.590401742228579,paper-ar
+QRC,fixed,1,steps,LSTM hidden,rbf,2.0805944549532525,1.583030749345967,paper-ar
+QRC,fixed,1,steps,QLSTM Z,cosine,2.0745794143627374,1.578249678620153,paper-ar
+QRC,fixed,1,steps,QLSTM Z,cosine_squared,2.066087836235461,1.5719258526182875,paper-ar
+QRC,fixed,1,steps,QLSTM Z,rbf,2.0662798347661684,1.5722069207147094,paper-ar
+QRC,fixed,1,steps,QLSTM state,fidelity,2.046904330872884,1.557269747976134,paper-ar
+QRC,fixed,1,steps,QRC Z,cosine,2.1006086358517444,1.5985038718439761,paper-ar
+QRC,fixed,1,steps,QRC Z,cosine_squared,2.238530170269476,1.7029441167877593,paper-ar
+QRC,fixed,1,steps,QRC Z,rbf,2.073502383921798,1.5779413035973053,paper-ar
+QRC,fixed,1,steps,QRC state,fidelity,2.0532237767589807,1.5620754993972603,paper-ar
+QRC,fixed,1,steps,QuLTSF Z,cosine,2.174539566772827,1.6551866023382633,paper-ar
+QRC,fixed,1,steps,QuLTSF Z,cosine_squared,2.184393854806957,1.6623919399015865,paper-ar
+QRC,fixed,1,steps,QuLTSF Z,rbf,2.1115596977068334,1.606445620756834,paper-ar
+QRC,fixed,1,steps,QuLTSF state,fidelity,2.193667501002412,1.668963346454012,paper-ar
+QRC,fixed,1,steps,none,none,2.2210445519269157,1.6895698464113003,paper-ar
+QRC,fixed,1,steps,recent,recency,2.2221688788992315,1.690446508842527,paper-ar
+QRC,online,1,steps,GRU hidden,cosine,1.1023534624303732,0.839206663782153,paper-ar
+QRC,online,1,steps,GRU hidden,cosine_squared,1.0857357961290013,0.8266171492251532,paper-ar
+QRC,online,1,steps,GRU hidden,rbf,1.0903169965636266,0.829874113619217,paper-ar
+QRC,online,1,steps,LSTM hidden,cosine,1.3313264178516548,1.0150020407278766,paper-ar
+QRC,online,1,steps,LSTM hidden,cosine_squared,1.3254586483762563,1.010511949579994,paper-ar
+QRC,online,1,steps,LSTM hidden,rbf,1.1892043666558256,0.905599178999374,paper-ar
+QRC,online,1,steps,QLSTM Z,cosine,1.164764168066768,0.8859437435507778,paper-ar
+QRC,online,1,steps,QLSTM Z,cosine_squared,1.1461018705637662,0.8718164437599839,paper-ar
+QRC,online,1,steps,QLSTM Z,rbf,1.1238379351363186,0.8550100904541837,paper-ar
+QRC,online,1,steps,QLSTM state,fidelity,1.1175190963225972,0.8506489897668972,paper-ar
+QRC,online,1,steps,QRC Z,cosine,1.3349210699950351,1.0157398438147938,paper-ar
+QRC,online,1,steps,QRC Z,cosine_squared,1.9788968020096278,1.5037400976210518,paper-ar
+QRC,online,1,steps,QRC Z,rbf,1.124543274754681,0.8556900007321995,paper-ar
+QRC,online,1,steps,QRC state,fidelity,1.111010063898837,0.8454967239149325,paper-ar
+QRC,online,1,steps,QuLTSF Z,cosine,1.3828784870890767,1.0519467816251515,paper-ar
+QRC,online,1,steps,QuLTSF Z,cosine_squared,1.4535989606081514,1.105273927470914,paper-ar
+QRC,online,1,steps,QuLTSF Z,rbf,1.3600195571621665,1.034675546473179,paper-ar
+QRC,online,1,steps,QuLTSF state,fidelity,1.3580437351939012,1.0332487712854344,paper-ar
+QRC,online,1,steps,none,none,2.2210445519269157,1.6895698464113003,paper-ar
+QRC,online,1,steps,recent,recency,2.098791283505973,1.596505744345686,paper-ar
+QuLTSF,fixed,1,steps,GRU hidden,cosine,1.9702183894202416,1.5001550996872377,paper-ar
+QuLTSF,fixed,1,steps,GRU hidden,cosine_squared,1.9698714300002933,1.499869532702662,paper-ar
+QuLTSF,fixed,1,steps,GRU hidden,rbf,1.9460623965380985,1.482073716065077,paper-ar
+QuLTSF,fixed,1,steps,LSTM hidden,cosine,1.945731352882536,1.4835255932275164,paper-ar
+QuLTSF,fixed,1,steps,LSTM hidden,cosine_squared,1.9465277255100755,1.4841358601013361,paper-ar
+QuLTSF,fixed,1,steps,LSTM hidden,rbf,1.9265276281361465,1.4684521433850377,paper-ar
+QuLTSF,fixed,1,steps,QLSTM Z,cosine,1.9542406836290005,1.4879497478724875,paper-ar
+QuLTSF,fixed,1,steps,QLSTM Z,cosine_squared,1.9544198834115671,1.4880915473357925,paper-ar
+QuLTSF,fixed,1,steps,QLSTM Z,rbf,1.9604652209273852,1.4929411568588773,paper-ar
+QuLTSF,fixed,1,steps,QLSTM state,fidelity,1.9585075235174816,1.4911011413484714,paper-ar
+QuLTSF,fixed,1,steps,QRC Z,cosine,1.9683045434041346,1.4989017499545796,paper-ar
+QuLTSF,fixed,1,steps,QRC Z,cosine_squared,1.9755707626261418,1.5043068399441788,paper-ar
+QuLTSF,fixed,1,steps,QRC Z,rbf,1.9701103434169642,1.501433647606661,paper-ar
+QuLTSF,fixed,1,steps,QRC state,fidelity,1.9482035206436823,1.484257807375269,paper-ar
+QuLTSF,fixed,1,steps,QuLTSF Z,cosine,1.9749328570620033,1.5046124555563594,paper-ar
+QuLTSF,fixed,1,steps,QuLTSF Z,cosine_squared,1.97860052895028,1.5073027963133103,paper-ar
+QuLTSF,fixed,1,steps,QuLTSF Z,rbf,1.9563860644443551,1.4908055366353818,paper-ar
+QuLTSF,fixed,1,steps,QuLTSF state,fidelity,1.9079378645075358,1.4533209774074711,paper-ar
+QuLTSF,fixed,1,steps,none,none,1.9689332467162337,1.49924956476379,paper-ar
+QuLTSF,fixed,1,steps,recent,recency,1.9689332467162337,1.49924956476379,paper-ar
+QuLTSF,online,1,steps,GRU hidden,cosine,1.157067404148016,0.8807667126072442,paper-ar
+QuLTSF,online,1,steps,GRU hidden,cosine_squared,1.1466976533922346,0.8728966650202444,paper-ar
+QuLTSF,online,1,steps,GRU hidden,rbf,1.1508011881846036,0.8759542440728338,paper-ar
+QuLTSF,online,1,steps,LSTM hidden,cosine,1.362469652852789,1.038957088568845,paper-ar
+QuLTSF,online,1,steps,LSTM hidden,cosine_squared,1.3530918918927886,1.0318053199660109,paper-ar
+QuLTSF,online,1,steps,LSTM hidden,rbf,1.2431263143561755,0.9470961416873944,paper-ar
+QuLTSF,online,1,steps,QLSTM Z,cosine,1.2141793895906723,0.9242896090377929,paper-ar
+QuLTSF,online,1,steps,QLSTM Z,cosine_squared,1.2034847036111163,0.9161368059914174,paper-ar
+QuLTSF,online,1,steps,QLSTM Z,rbf,1.2115045766695351,0.9222915781223794,paper-ar
+QuLTSF,online,1,steps,QLSTM state,fidelity,1.1896470934101007,0.9058661322772593,paper-ar
+QuLTSF,online,1,steps,QRC Z,cosine,1.3206494062104608,1.005584087423852,paper-ar
+QuLTSF,online,1,steps,QRC Z,cosine_squared,1.7784995597168891,1.353069783958192,paper-ar
+QuLTSF,online,1,steps,QRC Z,rbf,1.1961706903418783,0.9106085049574866,paper-ar
+QuLTSF,online,1,steps,QRC state,fidelity,1.1798474005329447,0.898216673807533,paper-ar
+QuLTSF,online,1,steps,QuLTSF Z,cosine,1.1953481884735364,0.9098515760185364,paper-ar
+QuLTSF,online,1,steps,QuLTSF Z,cosine_squared,1.275400082487928,0.9700677714481589,paper-ar
+QuLTSF,online,1,steps,QuLTSF Z,rbf,1.1549822589328564,0.8789621264656263,paper-ar
+QuLTSF,online,1,steps,QuLTSF state,fidelity,1.2526360935873655,0.9533074342825849,paper-ar
+QuLTSF,online,1,steps,none,none,1.9689332467162337,1.49924956476379,paper-ar
+QuLTSF,online,1,steps,recent,recency,1.8574835456132164,1.4143712388283083,paper-ar
+Ridge,fixed,1,steps,GRU hidden,cosine,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,GRU hidden,cosine_squared,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,GRU hidden,rbf,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,LSTM hidden,cosine,2.082229691336709,1.584356868924837,paper-ar
+Ridge,fixed,1,steps,LSTM hidden,cosine_squared,2.0831991181131926,1.5851167560999977,paper-ar
+Ridge,fixed,1,steps,LSTM hidden,rbf,2.0859538469999377,1.5872280213219736,paper-ar
+Ridge,fixed,1,steps,QLSTM Z,cosine,2.0849755979613396,1.586177931588901,paper-ar
+Ridge,fixed,1,steps,QLSTM Z,cosine_squared,2.0870798651928197,1.587854444227854,paper-ar
+Ridge,fixed,1,steps,QLSTM Z,rbf,2.087481428771364,1.588175370040973,paper-ar
+Ridge,fixed,1,steps,QLSTM state,fidelity,2.0805092550054867,1.582725608874357,paper-ar
+Ridge,fixed,1,steps,QRC Z,cosine,2.097444954574363,1.5957541304093232,paper-ar
+Ridge,fixed,1,steps,QRC Z,cosine_squared,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,QRC Z,rbf,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,QRC state,fidelity,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,QuLTSF Z,cosine,2.085577432953572,1.5869393625733823,paper-ar
+Ridge,fixed,1,steps,QuLTSF Z,cosine_squared,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,QuLTSF Z,rbf,2.089567770037194,1.5898193327478698,paper-ar
+Ridge,fixed,1,steps,QuLTSF state,fidelity,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,none,none,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,recent,recency,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,online,1,steps,GRU hidden,cosine,1.1272293007986183,0.8581512253151757,paper-ar
+Ridge,online,1,steps,GRU hidden,cosine_squared,1.103642993800793,0.8402677181417884,paper-ar
+Ridge,online,1,steps,GRU hidden,rbf,1.0973817143739242,0.8351954924028329,paper-ar
+Ridge,online,1,steps,LSTM hidden,cosine,1.3293355772286408,1.013455172640808,paper-ar
+Ridge,online,1,steps,LSTM hidden,cosine_squared,1.3440289212178584,1.024565145624887,paper-ar
+Ridge,online,1,steps,LSTM hidden,rbf,1.199492638942343,0.9135427823627136,paper-ar
+Ridge,online,1,steps,QLSTM Z,cosine,1.1803142591380007,0.8978277976822652,paper-ar
+Ridge,online,1,steps,QLSTM Z,cosine_squared,1.159022701723029,0.8816769211412072,paper-ar
+Ridge,online,1,steps,QLSTM Z,rbf,1.1335086612056715,0.8623673311394242,paper-ar
+Ridge,online,1,steps,QLSTM state,fidelity,1.125956726577663,0.8571239888402037,paper-ar
+Ridge,online,1,steps,QRC Z,cosine,1.3562589369110323,1.0320577675167268,paper-ar
+Ridge,online,1,steps,QRC Z,cosine_squared,1.871768112583841,1.4225250619915695,paper-ar
+Ridge,online,1,steps,QRC Z,rbf,1.147132733362389,0.8728462192999082,paper-ar
+Ridge,online,1,steps,QRC state,fidelity,1.1353976933445993,0.8640536557668776,paper-ar
+Ridge,online,1,steps,QuLTSF Z,cosine,1.3736989870421108,1.0449987462955657,paper-ar
+Ridge,online,1,steps,QuLTSF Z,cosine_squared,1.435073207737212,1.091274088366696,paper-ar
+Ridge,online,1,steps,QuLTSF Z,rbf,1.3633169435058687,1.0372087479751193,paper-ar
+Ridge,online,1,steps,QuLTSF state,fidelity,1.3585912955530417,1.033618957858054,paper-ar
+Ridge,online,1,steps,none,none,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,online,1,steps,recent,recency,1.9653068158928346,1.4950244720572667,paper-ar

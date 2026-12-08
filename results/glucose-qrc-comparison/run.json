@@ -1,0 +1,27 @@
+{
+  "inputs": [
+    {
+      "file": "Dexcom_001.csv",
+      "sha256": "1283f3b68015f95248f89c0a1045bdf5e90320d569c2c17ad220e18008b10e2a",
+      "n_slots": 2599,
+      "n_observed": 2561
+    },
+    {
+      "file": "Dexcom_003.csv",
+      "sha256": "02a98c22127501f47a1d70008eb80d1e51a5793b9b28df8e2539b184e00a39d5",
+      "n_slots": 2314,
+      "n_observed": 2302
+    },
+    {
+      "file": "Dexcom_004.csv",
+      "sha256": "b3b1eaaf2f641763bed095df983a0728ece0cdd56e3119fe8c8b49772afdf48f",
+      "n_slots": 2257,
+      "n_observed": 2164
+    }
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ]
+}

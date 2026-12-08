@@ -1,0 +1,217 @@
+model,memory,horizon,horizon_unit,representation,similarity,rmse,nrmse,dataset
+GRU,fixed,10,ms,GRU hidden,rbf,0.055433737127602994,0.40810891875226923,ptb-xl
+GRU,fixed,10,ms,Learned top-k,indexer + rbf,0.05537525649084547,0.4081768875066088,ptb-xl
+GRU,fixed,10,ms,"Learned top-k, matched settings",indexer + rbf,0.059090183264131,0.4370250314026002,ptb-xl
+GRU,fixed,10,ms,Observation window,rbf,0.05629255472336029,0.417485113049677,ptb-xl
+GRU,fixed,10,ms,none,none,0.06047485392810855,0.4495106766651569,ptb-xl
+GRU,fixed,10,ms,recent,recency,0.06046410132247964,0.44918924128814286,ptb-xl
+GRU,fixed,50,ms,GRU hidden,rbf,0.1327056636587162,0.9519320656733176,ptb-xl
+GRU,fixed,50,ms,Learned top-k,indexer + rbf,0.13218460069097082,0.94787217019743,ptb-xl
+GRU,fixed,50,ms,"Learned top-k, matched settings",indexer + rbf,0.13579001260364365,0.9729321858887445,ptb-xl
+GRU,fixed,50,ms,Observation window,rbf,0.1365824363668363,0.9850535771840262,ptb-xl
+GRU,fixed,50,ms,none,none,0.14172424450065274,1.0166208344067553,ptb-xl
+GRU,fixed,50,ms,recent,recency,0.14138355544026143,1.0130735213467357,ptb-xl
+GRU,fixed,100,ms,GRU hidden,rbf,0.1450809665354748,1.037395435206295,ptb-xl
+GRU,fixed,100,ms,Learned top-k,indexer + rbf,0.1450809665354748,1.037395435206295,ptb-xl
+GRU,fixed,100,ms,"Learned top-k, matched settings",indexer + rbf,0.1450809665354748,1.037395435206295,ptb-xl
+GRU,fixed,100,ms,Observation window,rbf,0.14972852169288334,1.070592402650211,ptb-xl
+GRU,fixed,100,ms,none,none,0.15486004829140632,1.1073027810034064,ptb-xl
+GRU,fixed,100,ms,recent,recency,0.15471790423354687,1.1031407204046513,ptb-xl
+GRU,online,10,ms,GRU hidden,rbf,0.04007067237561041,0.32480759989068597,ptb-xl
+GRU,online,10,ms,Learned top-k,indexer + rbf,0.042385529775103216,0.3372054775638298,ptb-xl
+GRU,online,10,ms,"Learned top-k, matched settings",indexer + rbf,0.04767520463426652,0.37665765718853544,ptb-xl
+GRU,online,10,ms,Observation window,rbf,0.04312173427599552,0.34624436048476853,ptb-xl
+GRU,online,10,ms,none,none,0.06047485392810855,0.4495106766651569,ptb-xl
+GRU,online,10,ms,recent,recency,0.0569536753435624,0.4329145821029467,ptb-xl
+GRU,online,50,ms,GRU hidden,rbf,0.10375356335374021,0.788056199651386,ptb-xl
+GRU,online,50,ms,Learned top-k,indexer + rbf,0.10480386470716369,0.7965636560807503,ptb-xl
+GRU,online,50,ms,"Learned top-k, matched settings",indexer + rbf,0.11971861193795644,0.8953227382331594,ptb-xl
+GRU,online,50,ms,Observation window,rbf,0.10652201625127068,0.795640637455759,ptb-xl
+GRU,online,50,ms,none,none,0.14172424450065274,1.0166208344067553,ptb-xl
+GRU,online,50,ms,recent,recency,0.1312143977825609,0.957858423508198,ptb-xl
+GRU,online,100,ms,GRU hidden,rbf,0.11076533472068936,0.8300765762712566,ptb-xl
+GRU,online,100,ms,Learned top-k,indexer + rbf,0.11180688641313834,0.83624192111616,ptb-xl
+GRU,online,100,ms,"Learned top-k, matched settings",indexer + rbf,0.11377413261551855,0.8491356501882867,ptb-xl
+GRU,online,100,ms,Observation window,rbf,0.1179615278497762,0.8705575559834541,ptb-xl
+GRU,online,100,ms,none,none,0.15486004829140632,1.1073027810034064,ptb-xl
+GRU,online,100,ms,recent,recency,0.14496538772430298,1.043627980764414,ptb-xl
+LSTM,fixed,10,ms,GRU hidden,rbf,0.0580645864940799,0.44227397943761787,ptb-xl
+LSTM,fixed,10,ms,Learned top-k,indexer + rbf,0.058634649355536674,0.44958712762566116,ptb-xl
+LSTM,fixed,10,ms,"Learned top-k, matched settings",indexer + rbf,0.06364640965535263,0.4861676382556494,ptb-xl
+LSTM,fixed,10,ms,Observation window,rbf,0.0623056413090897,0.47918412753870765,ptb-xl
+LSTM,fixed,10,ms,none,none,0.07434862844600369,0.5655144281127509,ptb-xl
+LSTM,fixed,10,ms,recent,recency,0.07432303213905968,0.5663692001960726,ptb-xl
+LSTM,fixed,50,ms,GRU hidden,rbf,0.1357406991848381,1.0000065386368138,ptb-xl
+LSTM,fixed,50,ms,Learned top-k,indexer + rbf,0.135448775732605,0.9986098663562909,ptb-xl
+LSTM,fixed,50,ms,"Learned top-k, matched settings",indexer + rbf,0.1417279203784251,1.0398431616428103,ptb-xl
+LSTM,fixed,50,ms,Observation window,rbf,0.14164104597976382,1.0429303817490319,ptb-xl
+LSTM,fixed,50,ms,none,none,0.146921548840684,1.0771207590101881,ptb-xl
+LSTM,fixed,50,ms,recent,recency,0.146921548840684,1.0771207590101881,ptb-xl
+LSTM,fixed,100,ms,GRU hidden,rbf,0.14255579593281398,1.0447035811035084,ptb-xl
+LSTM,fixed,100,ms,Learned top-k,indexer + rbf,0.14252015159507825,1.0444853004861567,ptb-xl
+LSTM,fixed,100,ms,"Learned top-k, matched settings",indexer + rbf,0.14276778694824713,1.0464123877214284,ptb-xl
+LSTM,fixed,100,ms,Observation window,rbf,0.14852135962299523,1.087710172812163,ptb-xl
+LSTM,fixed,100,ms,none,none,0.1529164718632784,1.1185682052085735,ptb-xl
+LSTM,fixed,100,ms,recent,recency,0.1529164718632784,1.1185682052085735,ptb-xl
+LSTM,online,10,ms,GRU hidden,rbf,0.0417592717918812,0.33872051968475614,ptb-xl
+LSTM,online,10,ms,Learned top-k,indexer + rbf,0.04369145094004698,0.35524696536189704,ptb-xl
+LSTM,online,10,ms,"Learned top-k, matched settings",indexer + rbf,0.05476780937179643,0.4296387341009566,ptb-xl
+LSTM,online,10,ms,Observation window,rbf,0.04675390733010583,0.3716441135617984,ptb-xl
+LSTM,online,10,ms,none,none,0.07434862844600369,0.5655144281127509,ptb-xl
+LSTM,online,10,ms,recent,recency,0.0731100015017855,0.5586612307261262,ptb-xl
+LSTM,online,50,ms,GRU hidden,rbf,0.10595229274880186,0.8083147971997654,ptb-xl
+LSTM,online,50,ms,Learned top-k,indexer + rbf,0.107102608302284,0.8180639595295284,ptb-xl
+LSTM,online,50,ms,"Learned top-k, matched settings",indexer + rbf,0.1191220535769253,0.905062058367368,ptb-xl
+LSTM,online,50,ms,Observation window,rbf,0.10603024911042755,0.8096740476747435,ptb-xl
+LSTM,online,50,ms,none,none,0.146921548840684,1.0771207590101881,ptb-xl
+LSTM,online,50,ms,recent,recency,0.1388357678205104,1.021909456856982,ptb-xl
+LSTM,online,100,ms,GRU hidden,rbf,0.11028482319891494,0.8315127920384648,ptb-xl
+LSTM,online,100,ms,Learned top-k,indexer + rbf,0.11160275426304048,0.8397607019352726,ptb-xl
+LSTM,online,100,ms,"Learned top-k, matched settings",indexer + rbf,0.11313431235856974,0.851719553237551,ptb-xl
+LSTM,online,100,ms,Observation window,rbf,0.11695836960538826,0.8722960555065331,ptb-xl
+LSTM,online,100,ms,none,none,0.1529164718632784,1.1185682052085735,ptb-xl
+LSTM,online,100,ms,recent,recency,0.1440797654000517,1.0566948805866478,ptb-xl
+QLSTM,fixed,10,ms,GRU hidden,rbf,0.05792462456683112,0.44215938094880886,ptb-xl
+QLSTM,fixed,10,ms,Learned top-k,indexer + rbf,0.059421902859723916,0.45363665568907646,ptb-xl
+QLSTM,fixed,10,ms,"Learned top-k, matched settings",indexer + rbf,0.06351500995624076,0.4861035871947421,ptb-xl
+QLSTM,fixed,10,ms,Observation window,rbf,0.06257950064639126,0.48058883973494815,ptb-xl
+QLSTM,fixed,10,ms,none,none,0.07610948762373254,0.5758178942618745,ptb-xl
+QLSTM,fixed,10,ms,recent,recency,0.07620329102343343,0.5760650412172272,ptb-xl
+QLSTM,fixed,50,ms,GRU hidden,rbf,0.13304118911233762,0.9768963446097606,ptb-xl
+QLSTM,fixed,50,ms,Learned top-k,indexer + rbf,0.13265742325719018,0.9742938405053673,ptb-xl
+QLSTM,fixed,50,ms,"Learned top-k, matched settings",indexer + rbf,0.13923723684895073,1.0189783875394753,ptb-xl
+QLSTM,fixed,50,ms,Observation window,rbf,0.139263330486911,1.0279562157532718,ptb-xl
+QLSTM,fixed,50,ms,none,none,0.14415807334888744,1.0533518364143335,ptb-xl
+QLSTM,fixed,50,ms,recent,recency,0.14428593074372406,1.051237639131696,ptb-xl
+QLSTM,fixed,100,ms,GRU hidden,rbf,0.14047264421225034,1.0250800031646716,ptb-xl
+QLSTM,fixed,100,ms,Learned top-k,indexer + rbf,0.14032653699675204,1.0238276839913951,ptb-xl
+QLSTM,fixed,100,ms,"Learned top-k, matched settings",indexer + rbf,0.1405907340944526,1.0257023595090027,ptb-xl
+QLSTM,fixed,100,ms,Observation window,rbf,0.14614122767193885,1.065259326870687,ptb-xl
+QLSTM,fixed,100,ms,none,none,0.15149877054004152,1.1040270808984411,ptb-xl
+QLSTM,fixed,100,ms,recent,recency,0.15149072823500698,1.1011335326248297,ptb-xl
+QLSTM,online,10,ms,GRU hidden,rbf,0.04220001961454053,0.34174723134117035,ptb-xl
+QLSTM,online,10,ms,Learned top-k,indexer + rbf,0.04404078438429005,0.357499673490455,ptb-xl
+QLSTM,online,10,ms,"Learned top-k, matched settings",indexer + rbf,0.05474084736715057,0.42825295201613606,ptb-xl
+QLSTM,online,10,ms,Observation window,rbf,0.04711204133320175,0.37389666097696395,ptb-xl
+QLSTM,online,10,ms,none,none,0.07610948762373254,0.5758178942618745,ptb-xl
+QLSTM,online,10,ms,recent,recency,0.07458209330389567,0.5661471386642742,ptb-xl
+QLSTM,online,50,ms,GRU hidden,rbf,0.10495068705906431,0.801441307977852,ptb-xl
+QLSTM,online,50,ms,Learned top-k,indexer + rbf,0.10620625553250539,0.8115526155287032,ptb-xl
+QLSTM,online,50,ms,"Learned top-k, matched settings",indexer + rbf,0.11786932143491478,0.8963535272272855,ptb-xl
+QLSTM,online,50,ms,Observation window,rbf,0.10485010659934042,0.8002059415917546,ptb-xl
+QLSTM,online,50,ms,none,none,0.14415807334888744,1.0533518364143335,ptb-xl
+QLSTM,online,50,ms,recent,recency,0.13629969693787566,0.9999429128923325,ptb-xl
+QLSTM,online,100,ms,GRU hidden,rbf,0.10973548814803043,0.8265460674811262,ptb-xl
+QLSTM,online,100,ms,Learned top-k,indexer + rbf,0.1109605936924843,0.833965145395375,ptb-xl
+QLSTM,online,100,ms,"Learned top-k, matched settings",indexer + rbf,0.11246886855503098,0.8453031435794052,ptb-xl
+QLSTM,online,100,ms,Observation window,rbf,0.11622750449138526,0.8649944115986811,ptb-xl
+QLSTM,online,100,ms,none,none,0.15149877054004152,1.1040270808984411,ptb-xl
+QLSTM,online,100,ms,recent,recency,0.14312011564475674,1.0462261772063364,ptb-xl
+QRC,fixed,10,ms,GRU hidden,rbf,0.08093933580816172,0.5630096720003377,ptb-xl
+QRC,fixed,10,ms,Learned top-k,indexer + rbf,0.08224117746682964,0.5728842979646207,ptb-xl
+QRC,fixed,10,ms,"Learned top-k, matched settings",indexer + rbf,0.08709697894554823,0.6065711320757993,ptb-xl
+QRC,fixed,10,ms,Observation window,rbf,0.08712642553846801,0.6130604706959762,ptb-xl
+QRC,fixed,10,ms,none,none,0.10359117486593929,0.7340587217958556,ptb-xl
+QRC,fixed,10,ms,recent,recency,0.10341352276185105,0.7285795893489525,ptb-xl
+QRC,fixed,50,ms,GRU hidden,rbf,0.14780664824455572,1.0868118768379351,ptb-xl
+QRC,fixed,50,ms,Learned top-k,indexer + rbf,0.14265436547168686,1.0467744321831025,ptb-xl
+QRC,fixed,50,ms,"Learned top-k, matched settings",indexer + rbf,0.14854013461551435,1.0855461548102963,ptb-xl
+QRC,fixed,50,ms,Observation window,rbf,0.1496202037748737,1.0966999277422405,ptb-xl
+QRC,fixed,50,ms,none,none,0.15415903663664648,1.1306197678487875,ptb-xl
+QRC,fixed,50,ms,recent,recency,0.1553884710978282,1.130173183549806,ptb-xl
+QRC,fixed,100,ms,GRU hidden,rbf,0.15498919148006893,1.142735480830655,ptb-xl
+QRC,fixed,100,ms,Learned top-k,indexer + rbf,0.15307073573568258,1.1232632419347743,ptb-xl
+QRC,fixed,100,ms,"Learned top-k, matched settings",indexer + rbf,0.15553014333876586,1.141317519361655,ptb-xl
+QRC,fixed,100,ms,Observation window,rbf,0.1606754051741711,1.1750666554655058,ptb-xl
+QRC,fixed,100,ms,none,none,0.16418983577580945,1.2035039229809386,ptb-xl
+QRC,fixed,100,ms,recent,recency,0.1659454402622819,1.2051440603526347,ptb-xl
+QRC,online,10,ms,GRU hidden,rbf,0.04316017868370597,0.34631217569222594,ptb-xl
+QRC,online,10,ms,Learned top-k,indexer + rbf,0.0459445689427295,0.368572491574984,ptb-xl
+QRC,online,10,ms,"Learned top-k, matched settings",indexer + rbf,0.06346099966480083,0.4772577976159793,ptb-xl
+QRC,online,10,ms,Observation window,rbf,0.05003318999662564,0.3905254331476949,ptb-xl
+QRC,online,10,ms,none,none,0.10359117486593929,0.7340587217958556,ptb-xl
+QRC,online,10,ms,recent,recency,0.09518222841547694,0.6832709024171967,ptb-xl
+QRC,online,50,ms,GRU hidden,rbf,0.10693227679890191,0.8154514965079717,ptb-xl
+QRC,online,50,ms,Learned top-k,indexer + rbf,0.10819264394137273,0.8262123693582633,ptb-xl
+QRC,online,50,ms,"Learned top-k, matched settings",indexer + rbf,0.12177008485808495,0.9182828510378886,ptb-xl
+QRC,online,50,ms,Observation window,rbf,0.10715020799989594,0.8195215734931185,ptb-xl
+QRC,online,50,ms,none,none,0.15415903663664648,1.1306197678487875,ptb-xl
+QRC,online,50,ms,recent,recency,0.1371540774473722,1.0088152490969353,ptb-xl
+QRC,online,100,ms,GRU hidden,rbf,0.11219010467975202,0.8461857602930551,ptb-xl
+QRC,online,100,ms,Learned top-k,indexer + rbf,0.11334707771775762,0.8539384912242978,ptb-xl
+QRC,online,100,ms,"Learned top-k, matched settings",indexer + rbf,0.11520558576096736,0.8671426763808034,ptb-xl
+QRC,online,100,ms,Observation window,rbf,0.1197599232756816,0.8920966466502651,ptb-xl
+QRC,online,100,ms,none,none,0.16418983577580945,1.2035039229809386,ptb-xl
+QRC,online,100,ms,recent,recency,0.14311909186762356,1.049233727535185,ptb-xl
+QuLTSF,fixed,10,ms,GRU hidden,rbf,0.07511953480237514,0.5150047395181161,ptb-xl
+QuLTSF,fixed,10,ms,Learned top-k,indexer + rbf,0.07558216125494009,0.5179582902413528,ptb-xl
+QuLTSF,fixed,10,ms,"Learned top-k, matched settings",indexer + rbf,0.07965258075476579,0.549697218733311,ptb-xl
+QuLTSF,fixed,10,ms,Observation window,rbf,0.07848226902671339,0.5425817815425522,ptb-xl
+QuLTSF,fixed,10,ms,none,none,0.08619718766122217,0.5968650492020217,ptb-xl
+QuLTSF,fixed,10,ms,recent,recency,0.08617112901702581,0.5974417339844071,ptb-xl
+QuLTSF,fixed,50,ms,GRU hidden,rbf,0.13683765975574838,0.9864050364214463,ptb-xl
+QuLTSF,fixed,50,ms,Learned top-k,indexer + rbf,0.13616459662337718,0.9833335137234887,ptb-xl
+QuLTSF,fixed,50,ms,"Learned top-k, matched settings",indexer + rbf,0.14377151086867,1.033368708781822,ptb-xl
+QuLTSF,fixed,50,ms,Observation window,rbf,0.14096126782772275,1.0171197101969869,ptb-xl
+QuLTSF,fixed,50,ms,none,none,0.14613835532653,1.0514476540001623,ptb-xl
+QuLTSF,fixed,50,ms,recent,recency,0.14646206158828143,1.0510643290581525,ptb-xl
+QuLTSF,fixed,100,ms,GRU hidden,rbf,0.14207174496942693,1.0182496600972004,ptb-xl
+QuLTSF,fixed,100,ms,Learned top-k,indexer + rbf,0.1422167067488576,1.0188722110927728,ptb-xl
+QuLTSF,fixed,100,ms,"Learned top-k, matched settings",indexer + rbf,0.1422167067488576,1.0188722110927728,ptb-xl
+QuLTSF,fixed,100,ms,Observation window,rbf,0.14680254779589244,1.0525675144991995,ptb-xl
+QuLTSF,fixed,100,ms,none,none,0.15150071976827373,1.084647497703359,ptb-xl
+QuLTSF,fixed,100,ms,recent,recency,0.15173130430605553,1.0832641445969562,ptb-xl
+QuLTSF,online,10,ms,GRU hidden,rbf,0.04134330989814484,0.3333264718091541,ptb-xl
+QuLTSF,online,10,ms,Learned top-k,indexer + rbf,0.043251842258382384,0.34896386544581237,ptb-xl
+QuLTSF,online,10,ms,"Learned top-k, matched settings",indexer + rbf,0.06293255169308477,0.47448111070253146,ptb-xl
+QuLTSF,online,10,ms,Observation window,rbf,0.045486065423054826,0.3581096856139024,ptb-xl
+QuLTSF,online,10,ms,none,none,0.08619718766122217,0.5968650492020217,ptb-xl
+QuLTSF,online,10,ms,recent,recency,0.07088077311119385,0.5203444507555998,ptb-xl
+QuLTSF,online,50,ms,GRU hidden,rbf,0.10478553718763185,0.7987298390587921,ptb-xl
+QuLTSF,online,50,ms,Learned top-k,indexer + rbf,0.10609392976939287,0.8084499793160285,ptb-xl
+QuLTSF,online,50,ms,"Learned top-k, matched settings",indexer + rbf,0.1205084088354087,0.9068141791614953,ptb-xl
+QuLTSF,online,50,ms,Observation window,rbf,0.10443722521087055,0.7955728647318078,ptb-xl
+QuLTSF,online,50,ms,none,none,0.14613835532653,1.0514476540001623,ptb-xl
+QuLTSF,online,50,ms,recent,recency,0.13711933264575465,0.9947253751291779,ptb-xl
+QuLTSF,online,100,ms,GRU hidden,rbf,0.10935351479253286,0.8199367536456735,ptb-xl
+QuLTSF,online,100,ms,Learned top-k,indexer + rbf,0.11038393031437431,0.826198340676443,ptb-xl
+QuLTSF,online,100,ms,"Learned top-k, matched settings",indexer + rbf,0.11232597350675633,0.8389552988175181,ptb-xl
+QuLTSF,online,100,ms,Observation window,rbf,0.11603690709994953,0.858979987523739,ptb-xl
+QuLTSF,online,100,ms,none,none,0.15150071976827373,1.084647497703359,ptb-xl
+QuLTSF,online,100,ms,recent,recency,0.14248071776890647,1.027455482698771,ptb-xl
+Ridge,fixed,10,ms,GRU hidden,rbf,0.049357413652742904,0.3873941193038935,ptb-xl
+Ridge,fixed,10,ms,Learned top-k,indexer + rbf,0.04980091203896888,0.3899841043592049,ptb-xl
+Ridge,fixed,10,ms,"Learned top-k, matched settings",indexer + rbf,0.052889166155984164,0.41435961855815157,ptb-xl
+Ridge,fixed,10,ms,Observation window,rbf,0.05115682872105655,0.4002271944996624,ptb-xl
+Ridge,fixed,10,ms,none,none,0.057411701980966554,0.44426312945297286,ptb-xl
+Ridge,fixed,10,ms,recent,recency,0.057411701980966554,0.44426312945297286,ptb-xl
+Ridge,fixed,50,ms,GRU hidden,rbf,0.12640166519471824,0.9567380569684145,ptb-xl
+Ridge,fixed,50,ms,Learned top-k,indexer + rbf,0.12675436610032137,0.9582292420368337,ptb-xl
+Ridge,fixed,50,ms,"Learned top-k, matched settings",indexer + rbf,0.12907000900290352,0.9762950282189731,ptb-xl
+Ridge,fixed,50,ms,Observation window,rbf,0.13279888348679628,1.0011260517245784,ptb-xl
+Ridge,fixed,50,ms,none,none,0.13869145813152342,1.041085315727297,ptb-xl
+Ridge,fixed,50,ms,recent,recency,0.13869145813152342,1.041085315727297,ptb-xl
+Ridge,fixed,100,ms,GRU hidden,rbf,0.1393585795234159,1.040573335698807,ptb-xl
+Ridge,fixed,100,ms,Learned top-k,indexer + rbf,0.13940783334122434,1.0411847634457523,ptb-xl
+Ridge,fixed,100,ms,"Learned top-k, matched settings",indexer + rbf,0.13940783334122434,1.0411847634457523,ptb-xl
+Ridge,fixed,100,ms,Observation window,rbf,0.14468751128311352,1.078081331152727,ptb-xl
+Ridge,fixed,100,ms,none,none,0.15034012959625798,1.116865211509244,ptb-xl
+Ridge,fixed,100,ms,recent,recency,0.1501149346144521,1.1129933796260827,ptb-xl
+Ridge,online,10,ms,GRU hidden,rbf,0.0392911213500243,0.3184680507084534,ptb-xl
+Ridge,online,10,ms,Learned top-k,indexer + rbf,0.04032469068544843,0.3271416145965289,ptb-xl
+Ridge,online,10,ms,"Learned top-k, matched settings",indexer + rbf,0.049493626526290316,0.3922456923025838,ptb-xl
+Ridge,online,10,ms,Observation window,rbf,0.041910148240164175,0.33333369789872,ptb-xl
+Ridge,online,10,ms,none,none,0.057411701980966554,0.44426312945297286,ptb-xl
+Ridge,online,10,ms,recent,recency,0.05572479715418762,0.4326123663171623,ptb-xl
+Ridge,online,50,ms,GRU hidden,rbf,0.10328113238370067,0.7968964393299426,ptb-xl
+Ridge,online,50,ms,Learned top-k,indexer + rbf,0.10447658446075495,0.8068428588786088,ptb-xl
+Ridge,online,50,ms,"Learned top-k, matched settings",indexer + rbf,0.11619130365586913,0.8942032408451854,ptb-xl
+Ridge,online,50,ms,Observation window,rbf,0.10547371413333213,0.8067966000117872,ptb-xl
+Ridge,online,50,ms,none,none,0.13869145813152342,1.041085315727297,ptb-xl
+Ridge,online,50,ms,recent,recency,0.1278595866465216,0.9636350855530291,ptb-xl
+Ridge,online,100,ms,GRU hidden,rbf,0.10941847826921117,0.831764630325724,ptb-xl
+Ridge,online,100,ms,Learned top-k,indexer + rbf,0.11055771225905604,0.839472408720012,ptb-xl
+Ridge,online,100,ms,"Learned top-k, matched settings",indexer + rbf,0.11189047218157433,0.8498974199781347,ptb-xl
+Ridge,online,100,ms,Observation window,rbf,0.1163864466293403,0.875627988756588,ptb-xl
+Ridge,online,100,ms,none,none,0.15034012959625798,1.116865211509244,ptb-xl
+Ridge,online,100,ms,recent,recency,0.13521969220649818,1.0093497979666448,ptb-xl

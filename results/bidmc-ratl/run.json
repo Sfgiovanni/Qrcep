@@ -1,0 +1,59 @@
+{
+  "dataset": "BIDMC PPG and Respiration Dataset v1.0.0",
+  "target": "RESP",
+  "units": "breaths/min",
+  "sampling_hz": 1,
+  "horizons_s": [
+    1,
+    10,
+    30
+  ],
+  "cohort_seed": 2026,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "max_memory_labels": 200,
+  "development_records": [
+    "bidmc_37_Numerics",
+    "bidmc_40_Numerics",
+    "bidmc_22_Numerics",
+    "bidmc_02_Numerics",
+    "bidmc_03_Numerics",
+    "bidmc_01_Numerics",
+    "bidmc_34_Numerics",
+    "bidmc_46_Numerics"
+  ],
+  "test_records": [
+    "bidmc_29_Numerics",
+    "bidmc_45_Numerics",
+    "bidmc_07_Numerics",
+    "bidmc_14_Numerics",
+    "bidmc_48_Numerics",
+    "bidmc_26_Numerics",
+    "bidmc_12_Numerics",
+    "bidmc_36_Numerics"
+  ],
+  "development_observed": {
+    "bidmc_37_Numerics": 481,
+    "bidmc_40_Numerics": 481,
+    "bidmc_22_Numerics": 481,
+    "bidmc_02_Numerics": 481,
+    "bidmc_03_Numerics": 481,
+    "bidmc_01_Numerics": 481,
+    "bidmc_34_Numerics": 481,
+    "bidmc_46_Numerics": 481
+  },
+  "test_observed": {
+    "bidmc_29_Numerics": 481,
+    "bidmc_45_Numerics": 481,
+    "bidmc_07_Numerics": 481,
+    "bidmc_14_Numerics": 481,
+    "bidmc_48_Numerics": 481,
+    "bidmc_26_Numerics": 481,
+    "bidmc_12_Numerics": 481,
+    "bidmc_36_Numerics": 481
+  },
+  "excluded_records": []
+}

@@ -1,0 +1,241 @@
+model,memory,horizon,horizon_unit,representation,similarity,rmse,nrmse,dataset
+GRU,fixed,1,steps,GRU hidden,cosine,0.007433297750455329,0.033629461832125396,mackey-glass
+GRU,fixed,1,steps,GRU hidden,cosine_squared,0.007391301462993337,0.033439779750694114,mackey-glass
+GRU,fixed,1,steps,GRU hidden,rbf,0.007807972075674949,0.035335279137752536,mackey-glass
+GRU,fixed,1,steps,LSTM hidden,cosine,0.008280948833349884,0.037460732622244884,mackey-glass
+GRU,fixed,1,steps,LSTM hidden,cosine_squared,0.008225053922690182,0.037203838648854896,mackey-glass
+GRU,fixed,1,steps,LSTM hidden,rbf,0.008161026921000404,0.03691730268948032,mackey-glass
+GRU,fixed,1,steps,QLSTM Z,cosine,0.008319467232978689,0.03764136394540352,mackey-glass
+GRU,fixed,1,steps,QLSTM Z,cosine_squared,0.008486872778365523,0.038398326333351086,mackey-glass
+GRU,fixed,1,steps,QLSTM Z,rbf,0.00806068101158815,0.036476919770321366,mackey-glass
+GRU,fixed,1,steps,QLSTM state,fidelity,0.008227943792099861,0.03723263987582448,mackey-glass
+GRU,fixed,1,steps,QRC Z,cosine,0.008352174306942614,0.03777384042765064,mackey-glass
+GRU,fixed,1,steps,QRC Z,cosine_squared,0.008398035146742039,0.037980218108044146,mackey-glass
+GRU,fixed,1,steps,QRC Z,rbf,0.008445976242041462,0.03820314650916964,mackey-glass
+GRU,fixed,1,steps,QRC state,fidelity,0.008596610165752026,0.03887112209982437,mackey-glass
+GRU,fixed,1,steps,QuLTSF Z,cosine,0.006589312474299107,0.02986277696218502,mackey-glass
+GRU,fixed,1,steps,QuLTSF Z,cosine_squared,0.006524474481820496,0.02956866002641567,mackey-glass
+GRU,fixed,1,steps,QuLTSF Z,rbf,0.008125808134335619,0.03675296379409143,mackey-glass
+GRU,fixed,1,steps,QuLTSF state,fidelity,0.004710143251290587,0.021320381604987688,mackey-glass
+GRU,fixed,1,steps,none,none,0.009400310547005344,0.042497140172964194,mackey-glass
+GRU,fixed,1,steps,recent,recency,0.009111524690205155,0.04118626347561438,mackey-glass
+GRU,online,1,steps,GRU hidden,cosine,0.006868843645940675,0.031047053454520374,mackey-glass
+GRU,online,1,steps,GRU hidden,cosine_squared,0.0068320062777007,0.03088083522069426,mackey-glass
+GRU,online,1,steps,GRU hidden,rbf,0.007157709126942867,0.03235656581838405,mackey-glass
+GRU,online,1,steps,LSTM hidden,cosine,0.008237351449039957,0.03724566410729129,mackey-glass
+GRU,online,1,steps,LSTM hidden,cosine_squared,0.008191449854326212,0.03703618192708131,mackey-glass
+GRU,online,1,steps,LSTM hidden,rbf,0.008075833911940616,0.036515862500820305,mackey-glass
+GRU,online,1,steps,QLSTM Z,cosine,0.007631064759703682,0.03451153938461735,mackey-glass
+GRU,online,1,steps,QLSTM Z,cosine_squared,0.007594037183582181,0.034344041509626694,mackey-glass
+GRU,online,1,steps,QLSTM Z,rbf,0.007484452457949355,0.03384911600568563,mackey-glass
+GRU,online,1,steps,QLSTM state,fidelity,0.0077303579424803275,0.03495269399291661,mackey-glass
+GRU,online,1,steps,QRC Z,cosine,0.007256979374802727,0.032794905578858315,mackey-glass
+GRU,online,1,steps,QRC Z,cosine_squared,0.0073281418026750955,0.03311920417630047,mackey-glass
+GRU,online,1,steps,QRC Z,rbf,0.007527143298452056,0.0340261301941523,mackey-glass
+GRU,online,1,steps,QRC state,fidelity,0.00780655807039354,0.03526957272266696,mackey-glass
+GRU,online,1,steps,QuLTSF Z,cosine,0.005197879128971752,0.023525958352959356,mackey-glass
+GRU,online,1,steps,QuLTSF Z,cosine_squared,0.0051567738571595655,0.02334009267472641,mackey-glass
+GRU,online,1,steps,QuLTSF Z,rbf,0.007340786903252755,0.03319285591868497,mackey-glass
+GRU,online,1,steps,QuLTSF state,fidelity,0.003540733426225165,0.016008256056675173,mackey-glass
+GRU,online,1,steps,none,none,0.009400310547005344,0.042497140172964194,mackey-glass
+GRU,online,1,steps,recent,recency,0.009158974905493748,0.041398330520717126,mackey-glass
+LSTM,fixed,1,steps,GRU hidden,cosine,0.0124348554688487,0.05619786916209973,mackey-glass
+LSTM,fixed,1,steps,GRU hidden,cosine_squared,0.012287888736405364,0.05553205797103606,mackey-glass
+LSTM,fixed,1,steps,GRU hidden,rbf,0.013298833728052123,0.060127277421717334,mackey-glass
+LSTM,fixed,1,steps,LSTM hidden,cosine,0.01777530497113846,0.08037583766187414,mackey-glass
+LSTM,fixed,1,steps,LSTM hidden,cosine_squared,0.01778656225635009,0.08043094969261758,mackey-glass
+LSTM,fixed,1,steps,LSTM hidden,rbf,0.017515898519006767,0.07918501811861156,mackey-glass
+LSTM,fixed,1,steps,QLSTM Z,cosine,0.014321318288375712,0.06473530029863274,mackey-glass
+LSTM,fixed,1,steps,QLSTM Z,cosine_squared,0.014151731249285253,0.06396986702753907,mackey-glass
+LSTM,fixed,1,steps,QLSTM Z,rbf,0.013860966107044502,0.06266209433097432,mackey-glass
+LSTM,fixed,1,steps,QLSTM state,fidelity,0.013598453925338524,0.061460138065297744,mackey-glass
+LSTM,fixed,1,steps,QRC Z,cosine,0.017266970688573097,0.0780777766202006,mackey-glass
+LSTM,fixed,1,steps,QRC Z,cosine_squared,0.017788369121696217,0.08044274454702638,mackey-glass
+LSTM,fixed,1,steps,QRC Z,rbf,0.01696363526986443,0.0766745308941925,mackey-glass
+LSTM,fixed,1,steps,QRC state,fidelity,0.016610783528736475,0.07504390799252525,mackey-glass
+LSTM,fixed,1,steps,QuLTSF Z,cosine,0.013590004653879445,0.061530630780983565,mackey-glass
+LSTM,fixed,1,steps,QuLTSF Z,cosine_squared,0.01340703017767396,0.06070143914262188,mackey-glass
+LSTM,fixed,1,steps,QuLTSF Z,rbf,0.01646346549044762,0.07442052179280911,mackey-glass
+LSTM,fixed,1,steps,QuLTSF state,fidelity,0.009305431413977718,0.04211207468470116,mackey-glass
+LSTM,fixed,1,steps,none,none,0.021449157712354772,0.09694183281812396,mackey-glass
+LSTM,fixed,1,steps,recent,recency,0.021060035818892656,0.09518614046427164,mackey-glass
+LSTM,online,1,steps,GRU hidden,cosine,0.011780125996888829,0.05317967764926564,mackey-glass
+LSTM,online,1,steps,GRU hidden,cosine_squared,0.011680013309072987,0.05272641708212638,mackey-glass
+LSTM,online,1,steps,GRU hidden,rbf,0.012519245907530905,0.05653525112632796,mackey-glass
+LSTM,online,1,steps,LSTM hidden,cosine,0.01757190989124414,0.07945498930503452,mackey-glass
+LSTM,online,1,steps,LSTM hidden,cosine_squared,0.01759055588229298,0.07954298081569601,mackey-glass
+LSTM,online,1,steps,LSTM hidden,rbf,0.016987530600035942,0.07677284004389244,mackey-glass
+LSTM,online,1,steps,QLSTM Z,cosine,0.013034837264480728,0.058896525313259306,mackey-glass
+LSTM,online,1,steps,QLSTM Z,cosine_squared,0.01290935554002713,0.058325915816179304,mackey-glass
+LSTM,online,1,steps,QLSTM Z,rbf,0.01267526815749793,0.05727740008194442,mackey-glass
+LSTM,online,1,steps,QLSTM state,fidelity,0.012856498476394224,0.05808912461953325,mackey-glass
+LSTM,online,1,steps,QRC Z,cosine,0.014606082343735482,0.06598190838392602,mackey-glass
+LSTM,online,1,steps,QRC Z,cosine_squared,0.014879841854831674,0.06722679077122408,mackey-glass
+LSTM,online,1,steps,QRC Z,rbf,0.014617393926148114,0.06601872722648905,mackey-glass
+LSTM,online,1,steps,QRC state,fidelity,0.015184919457470811,0.06854332885575623,mackey-glass
+LSTM,online,1,steps,QuLTSF Z,cosine,0.01061833888201292,0.04799309051441683,mackey-glass
+LSTM,online,1,steps,QuLTSF Z,cosine_squared,0.010538233241439309,0.04762932652637215,mackey-glass
+LSTM,online,1,steps,QuLTSF Z,rbf,0.015643201080356915,0.07070441450214247,mackey-glass
+LSTM,online,1,steps,QuLTSF state,fidelity,0.0070752969007302595,0.031982896728973725,mackey-glass
+LSTM,online,1,steps,none,none,0.021449157712354772,0.09694183281812396,mackey-glass
+LSTM,online,1,steps,recent,recency,0.020013781575243073,0.09045671783687435,mackey-glass
+QLSTM,fixed,1,steps,GRU hidden,cosine,0.011675585553526983,0.05275634295216001,mackey-glass
+QLSTM,fixed,1,steps,GRU hidden,cosine_squared,0.011581223719430175,0.052328225754853464,mackey-glass
+QLSTM,fixed,1,steps,GRU hidden,rbf,0.012487321516925463,0.056424436624479574,mackey-glass
+QLSTM,fixed,1,steps,LSTM hidden,cosine,0.014858942194021408,0.06715304126641163,mackey-glass
+QLSTM,fixed,1,steps,LSTM hidden,cosine_squared,0.014869634545117963,0.06720246591811217,mackey-glass
+QLSTM,fixed,1,steps,LSTM hidden,rbf,0.01456287790052492,0.06579741886901906,mackey-glass
+QLSTM,fixed,1,steps,QLSTM Z,cosine,0.014578605765924438,0.06585816906883026,mackey-glass
+QLSTM,fixed,1,steps,QLSTM Z,cosine_squared,0.014615546804209748,0.06603010581143676,mackey-glass
+QLSTM,fixed,1,steps,QLSTM Z,rbf,0.014292244191731807,0.06455549609505369,mackey-glass
+QLSTM,fixed,1,steps,QLSTM state,fidelity,0.014236403180843493,0.0642930624545968,mackey-glass
+QLSTM,fixed,1,steps,QRC Z,cosine,0.015033422121109663,0.06792849485625325,mackey-glass
+QLSTM,fixed,1,steps,QRC Z,cosine_squared,0.015093749043480329,0.06819832542109358,mackey-glass
+QLSTM,fixed,1,steps,QRC Z,rbf,0.014974714277172658,0.06764452238177261,mackey-glass
+QLSTM,fixed,1,steps,QRC state,fidelity,0.014946975571784813,0.06748753672795543,mackey-glass
+QLSTM,fixed,1,steps,QuLTSF Z,cosine,0.01284969680972966,0.0581122591838213,mackey-glass
+QLSTM,fixed,1,steps,QuLTSF Z,cosine_squared,0.01279258755072976,0.057853084448867886,mackey-glass
+QLSTM,fixed,1,steps,QuLTSF Z,rbf,0.01467131350369639,0.06627502899845016,mackey-glass
+QLSTM,fixed,1,steps,QuLTSF state,fidelity,0.010163386404114539,0.04595297238586718,mackey-glass
+QLSTM,fixed,1,steps,none,none,0.016934691740488745,0.0765106796038372,mackey-glass
+QLSTM,fixed,1,steps,recent,recency,0.016961017043371596,0.07663126210336589,mackey-glass
+QLSTM,online,1,steps,GRU hidden,cosine,0.011127376524267145,0.05026365913236988,mackey-glass
+QLSTM,online,1,steps,GRU hidden,cosine_squared,0.011061673192011639,0.04996630223543339,mackey-glass
+QLSTM,online,1,steps,GRU hidden,rbf,0.011784015061904704,0.05322682663928091,mackey-glass
+QLSTM,online,1,steps,LSTM hidden,cosine,0.014730266466703898,0.06658436353855361,mackey-glass
+QLSTM,online,1,steps,LSTM hidden,cosine_squared,0.014685583694058202,0.06638121860525732,mackey-glass
+QLSTM,online,1,steps,LSTM hidden,rbf,0.014063223372744177,0.06354575039594275,mackey-glass
+QLSTM,online,1,steps,QLSTM Z,cosine,0.013601121614596276,0.06142301557071684,mackey-glass
+QLSTM,online,1,steps,QLSTM Z,cosine_squared,0.013585731164659678,0.06134696191500488,mackey-glass
+QLSTM,online,1,steps,QLSTM Z,rbf,0.013528876108566595,0.06109026574104485,mackey-glass
+QLSTM,online,1,steps,QLSTM state,fidelity,0.013522048524874581,0.06105423769560094,mackey-glass
+QLSTM,online,1,steps,QRC Z,cosine,0.013681067967530164,0.06178933582628351,mackey-glass
+QLSTM,online,1,steps,QRC Z,cosine_squared,0.013728420472872857,0.06200366516810573,mackey-glass
+QLSTM,online,1,steps,QRC Z,rbf,0.013722854005063186,0.06197038399986111,mackey-glass
+QLSTM,online,1,steps,QRC state,fidelity,0.014128626005742754,0.0637670085469381,mackey-glass
+QLSTM,online,1,steps,QuLTSF Z,cosine,0.011097342764537006,0.050156381971363136,mackey-glass
+QLSTM,online,1,steps,QuLTSF Z,cosine_squared,0.0110328367070413,0.04986540110141476,mackey-glass
+QLSTM,online,1,steps,QuLTSF Z,rbf,0.014207740454561283,0.06417935730192142,mackey-glass
+QLSTM,online,1,steps,QuLTSF state,fidelity,0.008445920586123368,0.03816287383521726,mackey-glass
+QLSTM,online,1,steps,none,none,0.016934691740488745,0.0765106796038372,mackey-glass
+QLSTM,online,1,steps,recent,recency,0.016773929673831907,0.0757812395392236,mackey-glass
+QRC,fixed,1,steps,GRU hidden,cosine,0.017160743781457242,0.07749990183223586,mackey-glass
+QRC,fixed,1,steps,GRU hidden,cosine_squared,0.01686247966814312,0.07615579232009258,mackey-glass
+QRC,fixed,1,steps,GRU hidden,rbf,0.015012420525161774,0.06785564384062272,mackey-glass
+QRC,fixed,1,steps,LSTM hidden,cosine,0.028591097427501346,0.12917843056556366,mackey-glass
+QRC,fixed,1,steps,LSTM hidden,cosine_squared,0.0292362963304036,0.13213836069273763,mackey-glass
+QRC,fixed,1,steps,LSTM hidden,rbf,0.028838504508800003,0.13028787118494256,mackey-glass
+QRC,fixed,1,steps,QLSTM Z,cosine,0.021761109431891173,0.09834186865680476,mackey-glass
+QRC,fixed,1,steps,QLSTM Z,cosine_squared,0.021128584750879784,0.09548809340026031,mackey-glass
+QRC,fixed,1,steps,QLSTM Z,rbf,0.02035829825075003,0.09197477980082203,mackey-glass
+QRC,fixed,1,steps,QLSTM state,fidelity,0.020163941922973463,0.09111415811411988,mackey-glass
+QRC,fixed,1,steps,QRC Z,cosine,0.03334324967937784,0.15058968373512735,mackey-glass
+QRC,fixed,1,steps,QRC Z,cosine_squared,0.03490101085415639,0.15764355635098257,mackey-glass
+QRC,fixed,1,steps,QRC Z,rbf,0.02564527999687931,0.11605086458057053,mackey-glass
+QRC,fixed,1,steps,QRC state,fidelity,0.022783898192869797,0.10298522333511367,mackey-glass
+QRC,fixed,1,steps,QuLTSF Z,cosine,0.0269413592370339,0.12204000658426167,mackey-glass
+QRC,fixed,1,steps,QuLTSF Z,cosine_squared,0.026865110266503813,0.12169600805346936,mackey-glass
+QRC,fixed,1,steps,QuLTSF Z,rbf,0.02163956943809972,0.09781519862776504,mackey-glass
+QRC,fixed,1,steps,QuLTSF state,fidelity,0.022675068732797288,0.10251475160638009,mackey-glass
+QRC,fixed,1,steps,none,none,0.0473361547617368,0.21401786392468056,mackey-glass
+QRC,fixed,1,steps,recent,recency,0.0473361547617368,0.21401786392468056,mackey-glass
+QRC,online,1,steps,GRU hidden,cosine,0.011894727278294465,0.0537296362517595,mackey-glass
+QRC,online,1,steps,GRU hidden,cosine_squared,0.011741193263443889,0.05303700476922251,mackey-glass
+QRC,online,1,steps,GRU hidden,rbf,0.011486478086747775,0.05191928697136789,mackey-glass
+QRC,online,1,steps,LSTM hidden,cosine,0.025382783898234715,0.11476988390737301,mackey-glass
+QRC,online,1,steps,LSTM hidden,cosine_squared,0.025870179170943818,0.11701459800718539,mackey-glass
+QRC,online,1,steps,LSTM hidden,rbf,0.025283534766171206,0.11431379856304119,mackey-glass
+QRC,online,1,steps,QLSTM Z,cosine,0.0176453631626266,0.07977077861616316,mackey-glass
+QRC,online,1,steps,QLSTM Z,cosine_squared,0.017435854911906943,0.07881066308593294,mackey-glass
+QRC,online,1,steps,QLSTM Z,rbf,0.01701810741943778,0.07691723529983878,mackey-glass
+QRC,online,1,steps,QLSTM state,fidelity,0.016849925986067483,0.07613405291149539,mackey-glass
+QRC,online,1,steps,QRC Z,cosine,0.026793269790552687,0.12101773023983019,mackey-glass
+QRC,online,1,steps,QRC Z,cosine_squared,0.027877915267112207,0.12592258548972543,mackey-glass
+QRC,online,1,steps,QRC Z,rbf,0.018350651952289607,0.083101017321362,mackey-glass
+QRC,online,1,steps,QRC state,fidelity,0.0181158721826464,0.08189650261492772,mackey-glass
+QRC,online,1,steps,QuLTSF Z,cosine,0.020437792109033074,0.09247078700353444,mackey-glass
+QRC,online,1,steps,QuLTSF Z,cosine_squared,0.020320072015006952,0.09193896751835413,mackey-glass
+QRC,online,1,steps,QuLTSF Z,rbf,0.01714831217025048,0.07749815547242903,mackey-glass
+QRC,online,1,steps,QuLTSF state,fidelity,0.015263997837870425,0.06902189232279685,mackey-glass
+QRC,online,1,steps,none,none,0.0473361547617368,0.21401786392468056,mackey-glass
+QRC,online,1,steps,recent,recency,0.04590083799353931,0.2075421900067025,mackey-glass
+QuLTSF,fixed,1,steps,GRU hidden,cosine,0.01855592554004577,0.0839181268299208,mackey-glass
+QuLTSF,fixed,1,steps,GRU hidden,cosine_squared,0.01837335555923253,0.08309335328614602,mackey-glass
+QuLTSF,fixed,1,steps,GRU hidden,rbf,0.017861364189438702,0.08079845770306175,mackey-glass
+QuLTSF,fixed,1,steps,LSTM hidden,cosine,0.02100816755865673,0.094970047561672,mackey-glass
+QuLTSF,fixed,1,steps,LSTM hidden,cosine_squared,0.020979331199204265,0.09483810467648539,mackey-glass
+QuLTSF,fixed,1,steps,LSTM hidden,rbf,0.021064023356280426,0.09521949564212191,mackey-glass
+QuLTSF,fixed,1,steps,QLSTM Z,cosine,0.01931363696618047,0.08741640002807412,mackey-glass
+QuLTSF,fixed,1,steps,QLSTM Z,cosine_squared,0.0190452315671048,0.08620453128600304,mackey-glass
+QuLTSF,fixed,1,steps,QLSTM Z,rbf,0.018324399523362525,0.08293057645516587,mackey-glass
+QuLTSF,fixed,1,steps,QLSTM state,fidelity,0.01887434555314642,0.08540772999797037,mackey-glass
+QuLTSF,fixed,1,steps,QRC Z,cosine,0.022594042636168998,0.10214955103802897,mackey-glass
+QuLTSF,fixed,1,steps,QRC Z,cosine_squared,0.02228076424408268,0.1007485982559624,mackey-glass
+QuLTSF,fixed,1,steps,QRC Z,rbf,0.021077991790753415,0.0953258677560503,mackey-glass
+QuLTSF,fixed,1,steps,QRC state,fidelity,0.020451733001279004,0.09250240437081231,mackey-glass
+QuLTSF,fixed,1,steps,QuLTSF Z,cosine,0.019839796976666352,0.08976843516694803,mackey-glass
+QuLTSF,fixed,1,steps,QuLTSF Z,cosine_squared,0.019783975627032626,0.08951488988194815,mackey-glass
+QuLTSF,fixed,1,steps,QuLTSF Z,rbf,0.019511154447584392,0.08825342246769087,mackey-glass
+QuLTSF,fixed,1,steps,QuLTSF state,fidelity,0.017032962055785018,0.0770562538650801,mackey-glass
+QuLTSF,fixed,1,steps,none,none,0.02573358221569183,0.11619332897051173,mackey-glass
+QuLTSF,fixed,1,steps,recent,recency,0.025718251347078332,0.11614210707864235,mackey-glass
+QuLTSF,online,1,steps,GRU hidden,cosine,0.015259974514981768,0.06895876582486903,mackey-glass
+QuLTSF,online,1,steps,GRU hidden,cosine_squared,0.01517081362737178,0.06855573177579756,mackey-glass
+QuLTSF,online,1,steps,GRU hidden,rbf,0.015236494043635676,0.06885832470473562,mackey-glass
+QuLTSF,online,1,steps,LSTM hidden,cosine,0.019301939831750475,0.08724843376662916,mackey-glass
+QuLTSF,online,1,steps,LSTM hidden,cosine_squared,0.019257350958815155,0.08704662871562284,mackey-glass
+QuLTSF,online,1,steps,LSTM hidden,rbf,0.0189103868417992,0.08545926548754829,mackey-glass
+QuLTSF,online,1,steps,QLSTM Z,cosine,0.01660823080923128,0.07508089532588058,mackey-glass
+QuLTSF,online,1,steps,QLSTM Z,cosine_squared,0.016423003244386305,0.07424087902903727,mackey-glass
+QuLTSF,online,1,steps,QLSTM Z,rbf,0.016017649043089634,0.0724133071667367,mackey-glass
+QuLTSF,online,1,steps,QLSTM state,fidelity,0.01617478153088948,0.07310875372455489,mackey-glass
+QuLTSF,online,1,steps,QRC Z,cosine,0.020388210311519453,0.0921289709480841,mackey-glass
+QuLTSF,online,1,steps,QRC Z,cosine_squared,0.020425520880149074,0.0922935061223933,mackey-glass
+QuLTSF,online,1,steps,QRC Z,rbf,0.01773261775541043,0.08016464951134562,mackey-glass
+QuLTSF,online,1,steps,QRC state,fidelity,0.017694198457459568,0.07994197388813438,mackey-glass
+QuLTSF,online,1,steps,QuLTSF Z,cosine,0.01620765134765123,0.07331387829615267,mackey-glass
+QuLTSF,online,1,steps,QuLTSF Z,cosine_squared,0.016109448745213865,0.07287083325545926,mackey-glass
+QuLTSF,online,1,steps,QuLTSF Z,rbf,0.01687731402787056,0.07626887834910721,mackey-glass
+QuLTSF,online,1,steps,QuLTSF state,fidelity,0.011883629235034493,0.053727775957993607,mackey-glass
+QuLTSF,online,1,steps,none,none,0.02573358221569183,0.11619332897051173,mackey-glass
+QuLTSF,online,1,steps,recent,recency,0.020908067836519478,0.09448085762114555,mackey-glass
+Ridge,fixed,1,steps,GRU hidden,cosine,0.006019360941446361,0.027239244826749155,mackey-glass
+Ridge,fixed,1,steps,GRU hidden,cosine_squared,0.005975706547429404,0.027042648433201033,mackey-glass
+Ridge,fixed,1,steps,GRU hidden,rbf,0.006243153964343874,0.028258507675512728,mackey-glass
+Ridge,fixed,1,steps,LSTM hidden,cosine,0.006081289061530941,0.02751421648221467,mackey-glass
+Ridge,fixed,1,steps,LSTM hidden,cosine_squared,0.006164995720881565,0.02789867165944418,mackey-glass
+Ridge,fixed,1,steps,LSTM hidden,rbf,0.005970395222826036,0.027005697501811837,mackey-glass
+Ridge,fixed,1,steps,QLSTM Z,cosine,0.006173071431467892,0.02793258770903453,mackey-glass
+Ridge,fixed,1,steps,QLSTM Z,cosine_squared,0.006187137214174719,0.027998377934543045,mackey-glass
+Ridge,fixed,1,steps,QLSTM Z,rbf,0.006139195009404256,0.027779813975102933,mackey-glass
+Ridge,fixed,1,steps,QLSTM state,fidelity,0.0064471831253928025,0.029166891896698688,mackey-glass
+Ridge,fixed,1,steps,QRC Z,cosine,0.00634471324258324,0.028691599193679695,mackey-glass
+Ridge,fixed,1,steps,QRC Z,cosine_squared,0.006341759023821561,0.028679447974023355,mackey-glass
+Ridge,fixed,1,steps,QRC Z,rbf,0.006133006881749282,0.027731674112541446,mackey-glass
+Ridge,fixed,1,steps,QRC state,fidelity,0.006274254261761606,0.028363850594556556,mackey-glass
+Ridge,fixed,1,steps,QuLTSF Z,cosine,0.0049052175551617455,0.022220810562182072,mackey-glass
+Ridge,fixed,1,steps,QuLTSF Z,cosine_squared,0.004840815263326732,0.021929445208794928,mackey-glass
+Ridge,fixed,1,steps,QuLTSF Z,rbf,0.006082001184123442,0.027519471266379884,mackey-glass
+Ridge,fixed,1,steps,QuLTSF state,fidelity,0.003525000144493848,0.015950269027028747,mackey-glass
+Ridge,fixed,1,steps,none,none,0.007409753579315766,0.033508900956746364,mackey-glass
+Ridge,fixed,1,steps,recent,recency,0.0074102613267974056,0.0335112125609091,mackey-glass
+Ridge,online,1,steps,GRU hidden,cosine,0.005519932572125484,0.024942918214672306,mackey-glass
+Ridge,online,1,steps,GRU hidden,cosine_squared,0.005476601155907275,0.024746962202960496,mackey-glass
+Ridge,online,1,steps,GRU hidden,rbf,0.005710557740751969,0.02580546004801863,mackey-glass
+Ridge,online,1,steps,LSTM hidden,cosine,0.005867660983126033,0.026522380602545224,mackey-glass
+Ridge,online,1,steps,LSTM hidden,cosine_squared,0.005984344800489663,0.02705866589903813,mackey-glass
+Ridge,online,1,steps,LSTM hidden,rbf,0.005774188196043949,0.026095364261209984,mackey-glass
+Ridge,online,1,steps,QLSTM Z,cosine,0.005920552811824316,0.02677253569945574,mackey-glass
+Ridge,online,1,steps,QLSTM Z,cosine_squared,0.005887039769977475,0.026620341118788193,mackey-glass
+Ridge,online,1,steps,QLSTM Z,rbf,0.005813268232691733,0.026285432518103617,mackey-glass
+Ridge,online,1,steps,QLSTM state,fidelity,0.005888949746709924,0.026620545938044835,mackey-glass
+Ridge,online,1,steps,QRC Z,cosine,0.005601493726355038,0.025311856044028313,mackey-glass
+Ridge,online,1,steps,QRC Z,cosine_squared,0.005734752025379298,0.02591092373788721,mackey-glass
+Ridge,online,1,steps,QRC Z,rbf,0.00576489622038525,0.026046014765541234,mackey-glass
+Ridge,online,1,steps,QRC state,fidelity,0.005886674987344148,0.026585651205140722,mackey-glass
+Ridge,online,1,steps,QuLTSF Z,cosine,0.004102117131681039,0.01855673342854437,mackey-glass
+Ridge,online,1,steps,QuLTSF Z,cosine_squared,0.004045380304278342,0.01830067688346267,mackey-glass
+Ridge,online,1,steps,QuLTSF Z,rbf,0.005416759999423784,0.024484016699085554,mackey-glass
+Ridge,online,1,steps,QuLTSF state,fidelity,0.0028687728267113555,0.01297077138198127,mackey-glass
+Ridge,online,1,steps,none,none,0.007409753579315766,0.033508900956746364,mackey-glass
+Ridge,online,1,steps,recent,recency,0.007308291180407007,0.033051716740456746,mackey-glass

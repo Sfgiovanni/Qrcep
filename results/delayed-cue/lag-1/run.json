@@ -1,0 +1,40 @@
+{
+  "delay": 1,
+  "model_seeds": [
+    11,
+    22,
+    33
+  ],
+  "train_seed": 20260701,
+  "validation_start_seed": 20260801,
+  "test_start_seed": 20260901,
+  "train_episodes": 3072,
+  "validation_series": 8,
+  "test_series": 24,
+  "epochs": 12,
+  "memory_size": 128,
+  "test_queries_per_series": 128,
+  "lookback": 12,
+  "autoregression": 0.65,
+  "cue_amplitude": 2.0,
+  "cue_noise": 0.2,
+  "target_noise": 0.5,
+  "regime_shift": 1.25,
+  "neighbor_k": 32,
+  "tuning_condition": "informative",
+  "matched_reference": {
+    "QRC": "coherent_diagonal",
+    "QLSTM": "state",
+    "QuLTSF": "encoded"
+  },
+  "primary_contrasts": {
+    "QRC": [
+      "dephased_history",
+      "coherent_diagonal"
+    ],
+    "QLSTM": [
+      "no_entanglers_history",
+      "state"
+    ]
+  }
+}

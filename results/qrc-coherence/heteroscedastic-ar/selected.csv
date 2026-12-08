@@ -1,0 +1,17 @@
+horizon,memory,representation,similarity,model,gamma,neighbors,temperature,validation_mse,horizon_unit
+1,online,coherent_state,fidelity,QRC,1.0,64,0.2,1.1300284426830318,steps
+1,online,input_only,fidelity,QRC,1.0,64,1.0,1.1293158251925388,steps
+1,online,memory_only,fidelity,QRC,0.75,128,1.0,1.196493471276071,steps
+1,online,diagonal_memory,fidelity,QRC,0.75,32,1.0,1.126019184724646,steps
+1,online,dephased_dynamics_memory,fidelity,QRC,1.0,64,1.0,1.1290450482343248,steps
+1,online,dephased_state,fidelity,QRC,1.0,64,1.0,1.1306992120232582,steps
+1,online,window_rbf,rbf,QRC,1.0,64,1.0,1.164443961162165,steps
+1,online,recent,recency,QRC,0.5,128,,1.2070019979000495,steps
+1,fixed,coherent_state,fidelity,QRC,0.75,16,1.0,1.119176198548592,steps
+1,fixed,input_only,fidelity,QRC,0.75,32,1.0,1.124731840534044,steps
+1,fixed,memory_only,fidelity,QRC,0.75,64,0.05,1.1843779424091005,steps
+1,fixed,diagonal_memory,fidelity,QRC,0.75,32,1.0,1.119574931104043,steps
+1,fixed,dephased_dynamics_memory,fidelity,QRC,0.75,32,1.0,1.1255174616383277,steps
+1,fixed,dephased_state,fidelity,QRC,0.75,32,1.0,1.1290305188978205,steps
+1,fixed,window_rbf,rbf,QRC,1.0,64,0.2,1.16166579878461,steps
+1,fixed,recent,recency,QRC,0.5,128,,1.2048422143453232,steps

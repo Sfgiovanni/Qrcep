@@ -1,0 +1,17 @@
+{
+  "dataset": "mackey-glass",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    1
+  ],
+  "horizon_unit": "steps",
+  "lookback": 12,
+  "memory_size": 300,
+  "length": 1800,
+  "neighbor_k": 32,
+  "matched_reference": "coherent_state"
+}

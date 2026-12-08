@@ -1,0 +1,39 @@
+{
+  "dataset": "chbmit",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    3.90625,
+    31.25,
+    125.0
+  ],
+  "horizon_unit": "ms",
+  "lookback": 12,
+  "memory_size": 512,
+  "development": [
+    "chb17",
+    "chb15",
+    "chb08",
+    "chb02",
+    "chb03",
+    "chb01",
+    "chb11",
+    "chb22",
+    "chb10"
+  ],
+  "test": [
+    "chb19",
+    "chb18",
+    "chb04",
+    "chb07",
+    "chb23",
+    "chb09",
+    "chb20",
+    "chb05",
+    "chb13"
+  ]
+}

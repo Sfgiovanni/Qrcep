@@ -1,0 +1,25 @@
+{
+  "dataset": "paper-ar",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "epochs": 12,
+  "horizons": [
+    1
+  ],
+  "horizon_unit": "steps",
+  "lookback": 12,
+  "memory_size": 300,
+  "length": 10000,
+  "neighbor_k": 32,
+  "models": [
+    "QRC",
+    "QLSTM",
+    "QuLTSF"
+  ],
+  "exact_score_atol": 1e-10
+}

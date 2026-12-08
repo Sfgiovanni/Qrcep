@@ -1,0 +1,44 @@
+{
+  "dataset": "bidmc",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    1,
+    10,
+    30
+  ],
+  "horizon_unit": "s",
+  "lookback": 12,
+  "memory_size": 200,
+  "development": [
+    "bidmc_37_Numerics",
+    "bidmc_40_Numerics",
+    "bidmc_22_Numerics",
+    "bidmc_02_Numerics",
+    "bidmc_03_Numerics",
+    "bidmc_01_Numerics",
+    "bidmc_34_Numerics",
+    "bidmc_46_Numerics"
+  ],
+  "test": [
+    "bidmc_29_Numerics",
+    "bidmc_45_Numerics",
+    "bidmc_07_Numerics",
+    "bidmc_14_Numerics",
+    "bidmc_48_Numerics",
+    "bidmc_26_Numerics",
+    "bidmc_12_Numerics",
+    "bidmc_36_Numerics"
+  ],
+  "neighbor_k": 32,
+  "models": [
+    "QRC",
+    "QLSTM",
+    "QuLTSF"
+  ],
+  "exact_score_atol": 1e-10
+}

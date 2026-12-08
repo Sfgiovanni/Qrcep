@@ -1,0 +1,19 @@
+horizon_ms,memory,candidate_id,key,neighbors,similarity,temperature,gamma,mse,method
+3.90625,online,0,recent,8,,,0.75,546.0250981718888,Recent mean
+3.90625,online,20,quantum,8,rbf,0.05,1.0,382.18558927361323,Quantum Direct
+3.90625,online,20,quantum,8,rbf,0.05,1.0,382.18558927361323,Quantum tuned
+3.90625,fixed,2,recent,32,,,1.0,705.3172971971404,Recent mean
+3.90625,fixed,5,quantum,8,cosine,0.05,1.0,872.1107326767509,Quantum Direct
+3.90625,fixed,5,quantum,8,cosine,0.05,0.5,696.0725493789823,Quantum tuned
+31.25,online,0,recent,8,,,0.5,2700.0425261320192,Recent mean
+31.25,online,32,quantum,128,rbf,0.05,1.0,2781.9401126458038,Quantum Direct
+31.25,online,20,quantum,8,rbf,0.05,0.5,2738.754120402454,Quantum tuned
+31.25,fixed,4,recent,128,,,0.25,3089.6047062006865,Recent mean
+31.25,fixed,34,quantum,128,rbf,1.0,1.0,3287.7799454073515,Quantum Direct
+31.25,fixed,34,quantum,128,rbf,1.0,0.25,3047.287963494446,Quantum tuned
+125.0,online,0,recent,8,,,0.0,8778.138769646032,Recent mean
+125.0,online,32,quantum,128,rbf,0.05,1.0,9586.477624330457,Quantum Direct
+125.0,online,5,quantum,8,cosine,0.05,0.25,8562.344769975318,Quantum tuned
+125.0,fixed,0,recent,8,,,0.0,8778.138769646032,Recent mean
+125.0,fixed,34,quantum,128,rbf,1.0,1.0,9386.336130967858,Quantum Direct
+125.0,fixed,20,quantum,8,rbf,0.05,0.25,8315.896912117758,Quantum tuned

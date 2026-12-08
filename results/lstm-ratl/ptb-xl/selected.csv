@@ -1,0 +1,19 @@
+horizon_ms,memory,candidate_id,key,neighbors,similarity,temperature,gamma,mse,method
+10,online,4,recent,128,,,0.5,0.006610019125122044,Recent mean
+10,online,20,hidden-state,8,rbf,0.05,1.0,0.004877946086818338,Hidden-state Direct
+10,online,20,hidden-state,8,rbf,0.05,1.0,0.004877946086818338,Hidden-state tuned
+10,fixed,3,recent,64,,,0.5,0.0066258054144583646,Recent mean
+10,fixed,26,hidden-state,32,rbf,0.05,1.0,0.005352539232123802,Hidden-state Direct
+10,fixed,26,hidden-state,32,rbf,0.05,1.0,0.005352539232123802,Hidden-state tuned
+50,online,4,recent,128,,,0.5,0.021738173488731315,Recent mean
+50,online,26,hidden-state,32,rbf,0.05,1.0,0.020222799582794448,Hidden-state Direct
+50,online,20,hidden-state,8,rbf,0.05,0.5,0.019571484175300875,Hidden-state tuned
+50,fixed,0,recent,8,,,0.0,0.022163510022497234,Recent mean
+50,fixed,32,hidden-state,128,rbf,0.05,1.0,0.023592634388160685,Hidden-state Direct
+50,fixed,20,hidden-state,8,rbf,0.05,0.25,0.02131333688491791,Hidden-state tuned
+100,online,4,recent,128,,,0.5,0.022780646334133615,Recent mean
+100,online,26,hidden-state,32,rbf,0.05,1.0,0.022136591457673938,Hidden-state Direct
+100,online,20,hidden-state,8,rbf,0.05,0.5,0.021241532960201315,Hidden-state tuned
+100,fixed,0,recent,8,,,0.0,0.023315287388898986,Recent mean
+100,fixed,30,hidden-state,64,rbf,0.2,1.0,0.026400215791886502,Hidden-state Direct
+100,fixed,20,hidden-state,8,rbf,0.05,0.25,0.02279742726506345,Hidden-state tuned

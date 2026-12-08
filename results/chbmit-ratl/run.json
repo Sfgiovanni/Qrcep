@@ -1,0 +1,168 @@
+{
+  "dataset": "CHB-MIT Scalp EEG Database v1.0.0",
+  "condition": "interictal",
+  "channel": "FP1-F7",
+  "units": "ADC counts",
+  "sampling_hz": 256,
+  "horizons_samples": [
+    1,
+    8,
+    32
+  ],
+  "max_memory_labels": 512,
+  "initial_samples_per_segment": 3072,
+  "cohort_seed": 2026,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "development": {
+    "chb17": {
+      "condition": "interictal",
+      "record": "chb17/chb17a_08.edf",
+      "segment_id": "chb17_interictal_01",
+      "sha256": "648abdbb6f3fc7f0ad7f090096c50584ec255dc278d97a67aef199d24e00f3b3",
+      "start_sample": 791502,
+      "subject": "chb17"
+    },
+    "chb15": {
+      "condition": "interictal",
+      "record": "chb15/chb15_01.edf",
+      "segment_id": "chb15_interictal_01",
+      "sha256": "9ee3938513efd6fffc684d396ac2f7f88775acad4b9d951314a7822fc2d6adf8",
+      "start_sample": 0,
+      "subject": "chb15"
+    },
+    "chb08": {
+      "condition": "interictal",
+      "record": "chb08/chb08_29.edf",
+      "segment_id": "chb08_interictal_01",
+      "sha256": "99c23efc6c94a151b5b1b08a8d6f04a1cedc35c9a739bb5a1b48f2c8abccf3ff",
+      "start_sample": 0,
+      "subject": "chb08"
+    },
+    "chb02": {
+      "condition": "interictal",
+      "record": "chb02/chb02_01.edf",
+      "segment_id": "chb02_interictal_01",
+      "sha256": "985b3f30e325f5c908a7a3425182e30ac8925614ccceb2e635bce9db201a71f6",
+      "start_sample": 0,
+      "subject": "chb02"
+    },
+    "chb03": {
+      "condition": "interictal",
+      "record": "chb03/chb03_08.edf",
+      "segment_id": "chb03_interictal_01",
+      "sha256": "eaaf85c0f6d05d49b945ed42f10d975013f07d96e91bb29c8a53ad764950954a",
+      "start_sample": 561906,
+      "subject": "chb03"
+    },
+    "chb01": {
+      "condition": "interictal",
+      "record": "chb01/chb01_08.edf",
+      "segment_id": "chb01_interictal_01",
+      "sha256": "c09d76b59328bc7dd6d0c5e4b53c1537932fae50376df194bedc7bef20b51f97",
+      "start_sample": 380646,
+      "subject": "chb01"
+    },
+    "chb11": {
+      "condition": "interictal",
+      "record": "chb11/chb11_01.edf",
+      "segment_id": "chb11_interictal_01",
+      "sha256": "e45e43fd641e3c9cae533fecce485e2c52fd8e439b0665abf9b07be9114adfad",
+      "start_sample": 0,
+      "subject": "chb11"
+    },
+    "chb22": {
+      "condition": "interictal",
+      "record": "chb22/chb22_01.edf",
+      "segment_id": "chb22_interictal_01",
+      "sha256": "00f2639a8c360babb7ad516097cb9bc9ee93cfde1368f7f1838db85d0b3715a4",
+      "start_sample": 0,
+      "subject": "chb22"
+    },
+    "chb10": {
+      "condition": "interictal",
+      "record": "chb10/chb10_01.edf",
+      "segment_id": "chb10_interictal_01",
+      "sha256": "0531c4bca95e2ff16ee8f8925f4c32a31323ddf3cb4b884cad2dda1c761eeab8",
+      "start_sample": 0,
+      "subject": "chb10"
+    }
+  },
+  "test": {
+    "chb19": {
+      "condition": "interictal",
+      "record": "chb19/chb19_01.edf",
+      "segment_id": "chb19_interictal_01",
+      "sha256": "3783b08458c76efc7364c297e7688885bef74ea461c088d851b7a06bf40f9869",
+      "start_sample": 0,
+      "subject": "chb19"
+    },
+    "chb18": {
+      "condition": "interictal",
+      "record": "chb18/chb18_01.edf",
+      "segment_id": "chb18_interictal_01",
+      "sha256": "e7e2fae8389f268ad5f28387a81d93c35140f2fe249acc950be095122c28a3aa",
+      "start_sample": 0,
+      "subject": "chb18"
+    },
+    "chb04": {
+      "condition": "interictal",
+      "record": "chb04/chb04_01.edf",
+      "segment_id": "chb04_interictal_01",
+      "sha256": "ec4ed469e150a32070a8bf0c5491c7484635541cb117bb47bbb95e152b9c3124",
+      "start_sample": 0,
+      "subject": "chb04"
+    },
+    "chb07": {
+      "condition": "interictal",
+      "record": "chb07/chb07_01.edf",
+      "segment_id": "chb07_interictal_01",
+      "sha256": "b58dd09ffdd9cf101fc86a2d418496d524bf241d12383e9586c1cee670d35239",
+      "start_sample": 0,
+      "subject": "chb07"
+    },
+    "chb23": {
+      "condition": "interictal",
+      "record": "chb23/chb23_10.edf",
+      "segment_id": "chb23_interictal_01",
+      "sha256": "fec916af4dd923bfaf825a0274af3f9a47eb1901ce31c9f94179685652fda38a",
+      "start_sample": 2465136,
+      "subject": "chb23"
+    },
+    "chb09": {
+      "condition": "interictal",
+      "record": "chb09/chb09_01.edf",
+      "segment_id": "chb09_interictal_01",
+      "sha256": "47bf58ec09e42ee02c96daa0b0dfca4ac4f8c16448d5f4f54efc16a30bf64e70",
+      "start_sample": 0,
+      "subject": "chb09"
+    },
+    "chb20": {
+      "condition": "interictal",
+      "record": "chb20/chb20_01.edf",
+      "segment_id": "chb20_interictal_01",
+      "sha256": "d597f92d522de02b87f511a675029ef34cbae2234453c87d690dc74a671787c3",
+      "start_sample": 0,
+      "subject": "chb20"
+    },
+    "chb05": {
+      "condition": "interictal",
+      "record": "chb05/chb05_01.edf",
+      "segment_id": "chb05_interictal_01",
+      "sha256": "bc272e6196a8ef69225e608dd545b0b8032ab3fd55f06b5519a81cfdb295922f",
+      "start_sample": 0,
+      "subject": "chb05"
+    },
+    "chb13": {
+      "condition": "interictal",
+      "record": "chb13/chb13_02.edf",
+      "segment_id": "chb13_interictal_01",
+      "sha256": "6506431031a2c3ef32a16faaa62da593c9a39226e279d3854b0ffa9eda5206dd",
+      "start_sample": 0,
+      "subject": "chb13"
+    }
+  }
+}

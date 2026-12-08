@@ -1,0 +1,1387 @@
+{
+  "development": [
+    "Dexcom_001",
+    "Dexcom_003",
+    "Dexcom_004"
+  ],
+  "held_out_participants": [
+    "Dexcom_005",
+    "Dexcom_006",
+    "Dexcom_008",
+    "Dexcom_009"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "target_coverage": 0.9,
+  "selected_readout_ids": {
+    "30": 15,
+    "60": 8
+  },
+  "selected_readouts": {
+    "30": {
+      "reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      },
+      "ridge_alpha": 0.1
+    },
+    "60": {
+      "reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 0.5,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      },
+      "ridge_alpha": 10.0
+    }
+  },
+  "interval_grid": [
+    {
+      "candidate_id": 0,
+      "method": "SCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 1,
+      "method": "SCP",
+      "interval": {
+        "window": 288,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 2,
+      "method": "SCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 3,
+      "method": "SCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 4,
+      "method": "Rolling SCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 5,
+      "method": "Rolling SCP",
+      "interval": {
+        "window": 288,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 6,
+      "method": "Rolling SCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 7,
+      "method": "Rolling SCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "rank",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": null
+    },
+    {
+      "candidate_id": 8,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 9,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 10.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 10,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 10.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 11,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 10.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 12,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 10.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 13,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 3.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 14,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 10.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 15,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 1.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 16,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 3.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 17,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.3,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 18,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.03,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 19,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 1.0,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 20,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 3.0,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 21,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 10.0,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 22,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 10.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 23,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.3,
+        "similarity": "rbf",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 24,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 25,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.03,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 26,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 27,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 1.0,
+        "similarity": "rbf",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 28,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 3.0,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 29,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 3.0,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 30,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.03,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 31,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.03,
+        "similarity": "rbf",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 32,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.3,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 33,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 1.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 34,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 3.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 35,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 10.0,
+        "similarity": "rbf",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 36,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 3.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 37,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.1,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 38,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 1.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 39,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.03,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 40,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 1.0,
+        "similarity": "rbf",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 41,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 3.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 42,
+      "method": "QResCP",
+      "interval": {
+        "window": 288,
+        "temperature": 1.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 43,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.03,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 44,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.3,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 45,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 0.3,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 46,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 1.0,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 47,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 3.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 48,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.3,
+        "similarity": "cosine",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 49,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 3.0,
+        "similarity": "rbf",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 50,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.03,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 51,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 3.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 52,
+      "method": "QResCP",
+      "interval": {
+        "window": 144,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 53,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 0.1,
+        "similarity": "cosine",
+        "decay": "rank",
+        "quantiles": "direct",
+        "asymmetric": false,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 3,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 54,
+      "method": "QResCP",
+      "interval": {
+        "window": null,
+        "temperature": 1.0,
+        "similarity": "rbf",
+        "decay": "none",
+        "quantiles": "direct",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 2,
+        "virtual_nodes": 2,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    },
+    {
+      "candidate_id": 55,
+      "method": "QResCP",
+      "interval": {
+        "window": 576,
+        "temperature": 1.0,
+        "similarity": "rbf",
+        "decay": "rank",
+        "quantiles": "sample",
+        "asymmetric": true,
+        "beta_points": 100,
+        "decay_rate": 0.99,
+        "rbf_bandwidth": 1.0,
+        "spci_min_leaf": 5
+      },
+      "residual_reservoir": {
+        "qubits": 4,
+        "virtual_nodes": 3,
+        "coupling": 1.0,
+        "evolution_time": 1.0,
+        "encoding": "amplitude",
+        "observables": "Z",
+        "correlations": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "lorenz",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    1
+  ],
+  "horizon_unit": "steps",
+  "lookback": 12,
+  "memory_size": 300,
+  "length": 1800,
+  "neighbor_k": 32,
+  "models": [
+    "QRC",
+    "QLSTM",
+    "QuLTSF"
+  ],
+  "exact_score_atol": 1e-10
+}

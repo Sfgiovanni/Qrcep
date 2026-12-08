@@ -1,0 +1,36 @@
+{
+  "dataset": "lorenz",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    1
+  ],
+  "horizon_unit": "steps",
+  "lookback": 12,
+  "memory_size": 300,
+  "length": 1800,
+  "indexer": {
+    "heads": 4,
+    "head_size": 8,
+    "epochs": 12,
+    "query_cap_per_record_and_seed": 32,
+    "candidate_cap": 64,
+    "training_target_fraction": [
+      0.5,
+      0.65
+    ],
+    "parameters": 896,
+    "training": [
+      {
+        "horizon": 1,
+        "queries": 96,
+        "first_loss": 4.159461498260498,
+        "last_loss": 4.157107830047607
+      }
+    ]
+  }
+}

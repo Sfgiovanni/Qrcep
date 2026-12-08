@@ -1,0 +1,49 @@
+dataset,seed,horizon,method,scenario,temperature,decay_rate,spci_min_leaf,validation_winkler
+lorenz,11,1,NexCP,main,0.1,0.999,,2.522793217822564
+lorenz,11,1,NexCP,main,0.1,0.99,,2.527759896932122
+lorenz,11,1,NexCP,main,0.1,0.95,,2.675178879009112
+lorenz,11,1,NexCP,main,0.1,0.9,,inf
+lorenz,11,1,SPCI,main,0.1,0.99,5.0,1.4153400774301874
+lorenz,11,1,SPCI,main,0.1,0.99,10.0,1.5102653257358307
+lorenz,11,1,SPCI,main,0.1,0.99,20.0,2.119217473921317
+lorenz,11,1,SPCI,main,0.1,0.99,30.0,2.1385228752449477
+lorenz,11,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,2.094094830620448
+lorenz,11,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,2.217048230643349
+lorenz,11,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,2.366819561277568
+lorenz,11,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,2.68960139239796
+lorenz,11,1,QResCP fidelity,main,0.05,0.99,,2.1745059683478383
+lorenz,11,1,QResCP fidelity,main,0.1,0.99,,2.297128715712654
+lorenz,11,1,QResCP fidelity,main,0.25,0.99,,2.250366318736171
+lorenz,11,1,QResCP fidelity,main,1.0,0.99,,2.4249591741001058
+lorenz,22,1,NexCP,main,0.1,0.999,,2.9280247848714804
+lorenz,22,1,NexCP,main,0.1,0.99,,2.9403837256332737
+lorenz,22,1,NexCP,main,0.1,0.95,,2.972498621899641
+lorenz,22,1,NexCP,main,0.1,0.9,,inf
+lorenz,22,1,SPCI,main,0.1,0.99,5.0,2.9051173916740014
+lorenz,22,1,SPCI,main,0.1,0.99,10.0,2.9540322383847886
+lorenz,22,1,SPCI,main,0.1,0.99,20.0,2.556194621660958
+lorenz,22,1,SPCI,main,0.1,0.99,30.0,2.4837386013899656
+lorenz,22,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,2.5341227913355344
+lorenz,22,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,2.7130458077906336
+lorenz,22,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,2.9315851051409747
+lorenz,22,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,3.40652962722693
+lorenz,22,1,QResCP fidelity,main,0.05,0.99,,2.613800382593811
+lorenz,22,1,QResCP fidelity,main,0.1,0.99,,2.5086014704248822
+lorenz,22,1,QResCP fidelity,main,0.25,0.99,,2.628294684293284
+lorenz,22,1,QResCP fidelity,main,1.0,0.99,,3.111820166435966
+lorenz,33,1,NexCP,main,0.1,0.999,,2.815992886409328
+lorenz,33,1,NexCP,main,0.1,0.99,,2.7037062481833165
+lorenz,33,1,NexCP,main,0.1,0.95,,2.5143686537407492
+lorenz,33,1,NexCP,main,0.1,0.9,,inf
+lorenz,33,1,SPCI,main,0.1,0.99,5.0,2.86223756433324
+lorenz,33,1,SPCI,main,0.1,0.99,10.0,2.640705544608754
+lorenz,33,1,SPCI,main,0.1,0.99,20.0,2.555808274113549
+lorenz,33,1,SPCI,main,0.1,0.99,30.0,2.7288107102131565
+lorenz,33,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,2.3035881055604723
+lorenz,33,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,2.369314095735976
+lorenz,33,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,2.6085391005588034
+lorenz,33,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,2.5675048767829898
+lorenz,33,1,QResCP fidelity,main,0.05,0.99,,2.2840818409193346
+lorenz,33,1,QResCP fidelity,main,0.1,0.99,,2.203001410601217
+lorenz,33,1,QResCP fidelity,main,0.25,0.99,,2.356852007404457
+lorenz,33,1,QResCP fidelity,main,1.0,0.99,,2.5501507378825568

@@ -1,0 +1,73 @@
+model,memory,horizon,horizon_unit,representation,similarity,rmse,nrmse,dataset
+GRU,fixed,1,steps,GRU hidden,rbf,2.1273145520600236,1.618838649588739,paper-ar
+GRU,fixed,1,steps,Learned top-k,indexer + rbf,2.1362724353745484,1.6259873670300933,paper-ar
+GRU,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,2.137291057127623,1.6263709239046669,paper-ar
+GRU,fixed,1,steps,Observation window,rbf,2.1537227418776,1.6395879823323134,paper-ar
+GRU,fixed,1,steps,none,none,2.1543992131694374,1.6401476792602314,paper-ar
+GRU,fixed,1,steps,recent,recency,2.154211128143006,1.639980873361294,paper-ar
+GRU,online,1,steps,GRU hidden,rbf,1.0918962010571267,0.8310730579494937,paper-ar
+GRU,online,1,steps,Learned top-k,indexer + rbf,1.3358025903310713,1.0155462379927067,paper-ar
+GRU,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.6392625246649157,1.244318304280737,paper-ar
+GRU,online,1,steps,Observation window,rbf,1.4638736181638081,1.1145432240231778,paper-ar
+GRU,online,1,steps,none,none,2.1543992131694374,1.6401476792602314,paper-ar
+GRU,online,1,steps,recent,recency,2.0341991760091473,1.5486563166710554,paper-ar
+LSTM,fixed,1,steps,GRU hidden,rbf,1.3700285386133988,1.043142253565036,paper-ar
+LSTM,fixed,1,steps,Learned top-k,indexer + rbf,1.3690202977117665,1.04247344802337,paper-ar
+LSTM,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.7186484070284205,1.3088939731783598,paper-ar
+LSTM,fixed,1,steps,Observation window,rbf,1.3325102734180685,1.0145254421401435,paper-ar
+LSTM,fixed,1,steps,none,none,1.3111625880745528,0.9985209077336916,paper-ar
+LSTM,fixed,1,steps,recent,recency,1.3031779968657564,0.9924525633418206,paper-ar
+LSTM,online,1,steps,GRU hidden,rbf,1.1561792057210458,0.8813456646899042,paper-ar
+LSTM,online,1,steps,Learned top-k,indexer + rbf,1.1942143713758908,0.9100674965776203,paper-ar
+LSTM,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.3512968921156006,1.0283118816784245,paper-ar
+LSTM,online,1,steps,Observation window,rbf,1.1830828038227712,0.9012504779876087,paper-ar
+LSTM,online,1,steps,none,none,1.3111625880745528,0.9985209077336916,paper-ar
+LSTM,online,1,steps,recent,recency,1.3013933636599133,0.9910673488467807,paper-ar
+QLSTM,fixed,1,steps,GRU hidden,rbf,1.5120001777389807,1.1521252377086277,paper-ar
+QLSTM,fixed,1,steps,Learned top-k,indexer + rbf,1.525100692979523,1.1623850950875267,paper-ar
+QLSTM,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.8922049271752346,1.4440113862058064,paper-ar
+QLSTM,fixed,1,steps,Observation window,rbf,1.479098338064777,1.1270598360203699,paper-ar
+QLSTM,fixed,1,steps,none,none,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,fixed,1,steps,recent,recency,1.4524284614385172,1.1068839137364896,paper-ar
+QLSTM,online,1,steps,GRU hidden,rbf,1.1009886757885363,0.8382084547494385,paper-ar
+QLSTM,online,1,steps,Learned top-k,indexer + rbf,1.1851683412826177,0.9019556827818217,paper-ar
+QLSTM,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.487313575755064,1.131450498842987,paper-ar
+QLSTM,online,1,steps,Observation window,rbf,1.2389463380724837,0.9433418102286607,paper-ar
+QLSTM,online,1,steps,none,none,1.4517412402402123,1.1062896856739104,paper-ar
+QLSTM,online,1,steps,recent,recency,1.4457668880550876,1.1017380732792745,paper-ar
+QRC,fixed,1,steps,GRU hidden,rbf,2.0510444941539374,1.5602718465307652,paper-ar
+QRC,fixed,1,steps,Learned top-k,indexer + rbf,2.0897720801161572,1.5895183155208332,paper-ar
+QRC,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,2.153948488146,1.6389969476367678,paper-ar
+QRC,fixed,1,steps,Observation window,rbf,2.2073434346512517,1.6787607156619686,paper-ar
+QRC,fixed,1,steps,none,none,2.2210445519269157,1.6895698464113003,paper-ar
+QRC,fixed,1,steps,recent,recency,2.2221688788992315,1.690446508842527,paper-ar
+QRC,online,1,steps,GRU hidden,rbf,1.0903169965636266,0.829874113619217,paper-ar
+QRC,online,1,steps,Learned top-k,indexer + rbf,1.364195217810588,1.0367257049518714,paper-ar
+QRC,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.7162613156216415,1.3016804505054163,paper-ar
+QRC,online,1,steps,Observation window,rbf,1.4287021794730048,1.0872349829998726,paper-ar
+QRC,online,1,steps,none,none,2.2210445519269157,1.6895698464113003,paper-ar
+QRC,online,1,steps,recent,recency,2.098791283505973,1.596505744345686,paper-ar
+QuLTSF,fixed,1,steps,GRU hidden,rbf,1.9460623965380985,1.482073716065077,paper-ar
+QuLTSF,fixed,1,steps,Learned top-k,indexer + rbf,1.9567221684551837,1.4900783700671718,paper-ar
+QuLTSF,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,2.0093039631886764,1.532009957693527,paper-ar
+QuLTSF,fixed,1,steps,Observation window,rbf,1.9424825597988842,1.4783854233210223,paper-ar
+QuLTSF,fixed,1,steps,none,none,1.9689332467162337,1.49924956476379,paper-ar
+QuLTSF,fixed,1,steps,recent,recency,1.9689332467162337,1.49924956476379,paper-ar
+QuLTSF,online,1,steps,GRU hidden,rbf,1.1508011881846036,0.8759542440728338,paper-ar
+QuLTSF,online,1,steps,Learned top-k,indexer + rbf,1.328875103166429,1.0105308493966247,paper-ar
+QuLTSF,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.5941863885107193,1.2105521409511997,paper-ar
+QuLTSF,online,1,steps,Observation window,rbf,1.3235610487372338,1.0077737984131516,paper-ar
+QuLTSF,online,1,steps,none,none,1.9689332467162337,1.49924956476379,paper-ar
+QuLTSF,online,1,steps,recent,recency,1.8574835456132164,1.4143712388283083,paper-ar
+Ridge,fixed,1,steps,GRU hidden,rbf,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,Learned top-k,indexer + rbf,2.090302406063679,1.590139313997081,paper-ar
+Ridge,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,Observation window,rbf,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,none,none,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,fixed,1,steps,recent,recency,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,online,1,steps,GRU hidden,rbf,1.0973817143739242,0.8351954924028329,paper-ar
+Ridge,online,1,steps,Learned top-k,indexer + rbf,1.3209125720540003,1.0039721116292646,paper-ar
+Ridge,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.593920882481354,1.2093739073888425,paper-ar
+Ridge,online,1,steps,Observation window,rbf,1.4309095490628676,1.088958737241403,paper-ar
+Ridge,online,1,steps,none,none,2.088091921479535,1.5885849411645736,paper-ar
+Ridge,online,1,steps,recent,recency,1.9653068158928346,1.4950244720572667,paper-ar

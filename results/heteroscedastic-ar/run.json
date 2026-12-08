@@ -1,0 +1,42 @@
+{
+  "dataset": "heteroscedastic-ar",
+  "length": 1800,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    1
+  ],
+  "forecaster": "gru",
+  "window": 300,
+  "refit_every": 25,
+  "device": "cpu",
+  "suite": "main",
+  "csv": null,
+  "column": null,
+  "time_column": null,
+  "output": "results/heteroscedastic-ar",
+  "train_end": 720,
+  "validation_end": 900,
+  "calibration_end": 1440,
+  "n_series": 1800,
+  "levels": [
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "versions": {
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0",
+    "scikit-learn": "1.9.0",
+    "torch": "2.5.1+cu121"
+  },
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.12.13",
+  "threads_per_blas_pool": 1
+}

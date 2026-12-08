@@ -1,0 +1,29 @@
+{
+  "dataset": "glucose",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    5,
+    30,
+    60
+  ],
+  "horizon_unit": "min",
+  "lookback": 12,
+  "memory_size": 576,
+  "development": [
+    "Dexcom_001",
+    "Dexcom_003",
+    "Dexcom_004"
+  ],
+  "test": [
+    "Dexcom_005",
+    "Dexcom_006",
+    "Dexcom_008",
+    "Dexcom_009"
+  ],
+  "neighbor_k": 32,
+  "matched_reference": "coherent_state"
+}

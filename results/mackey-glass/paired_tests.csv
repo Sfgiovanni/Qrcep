@@ -1,0 +1,109 @@
+dataset,horizon,scenario,nominal,method,reference,metric,n_seeds,mean_paired_difference,p_value,p_holm
+mackey-glass,1,main,0.8,QResCP observables,ResCP,coverage,3,-0.1342592592592593,0.25,1.0
+mackey-glass,1,main,0.8,QResCP observables,ResCP,mean_width,3,-0.007628767785314273,0.25,1.0
+mackey-glass,1,main,0.8,QResCP observables,ResCP,winkler,3,-0.0009024988397904171,0.75,1.0
+mackey-glass,1,main,0.8,QResCP observables,Residual window,coverage,3,-0.08518518518518518,0.25,1.0
+mackey-glass,1,main,0.8,QResCP observables,Residual window,mean_width,3,0.00440415690727302,0.25,1.0
+mackey-glass,1,main,0.8,QResCP observables,Residual window,winkler,3,0.009081165110477902,0.25,1.0
+mackey-glass,1,main,0.8,QResCP observables,ResCP matched ESN,coverage,3,-0.10925925925925928,0.25,1.0
+mackey-glass,1,main,0.8,QResCP observables,ResCP matched ESN,mean_width,3,-0.007156170832479532,0.25,1.0
+mackey-glass,1,main,0.8,QResCP observables,ResCP matched ESN,winkler,3,-0.0026659845787957,0.5,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,ResCP,coverage,3,0.020370370370370334,0.25,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,ResCP,mean_width,3,-0.0021843094609618314,0.25,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,ResCP,winkler,3,-0.0029477654116755875,0.25,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,Residual window,coverage,3,0.06944444444444446,0.25,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,Residual window,mean_width,3,0.009848615231625462,0.25,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,Residual window,winkler,3,0.007035898538592732,0.25,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,ResCP matched ESN,coverage,3,0.04537037037037036,0.25,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,ResCP matched ESN,mean_width,3,-0.0017117125081270908,0.5,1.0
+mackey-glass,1,main,0.8,QResCP Hilbert-Schmidt,ResCP matched ESN,winkler,3,-0.00471125115068087,0.25,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,ResCP,coverage,3,-0.018518518518518528,0.25,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,ResCP,mean_width,3,-0.012930655211532157,0.25,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,ResCP,winkler,3,-0.012898597141789606,0.25,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,Residual window,coverage,3,0.030555555555555596,0.25,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,Residual window,mean_width,3,-0.0008977305189448644,1.0,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,Residual window,winkler,3,-0.002914933191521285,0.25,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,ResCP matched ESN,coverage,3,0.006481481481481495,0.5,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,ResCP matched ESN,mean_width,3,-0.012458058258697417,0.25,1.0
+mackey-glass,1,main,0.8,QResCP fidelity,ResCP matched ESN,winkler,3,-0.014662082880794888,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,ResCP,coverage,3,-0.11203703703703709,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,ResCP,mean_width,3,-0.00922101071099818,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,ResCP,winkler,3,-0.0023879866104722113,0.5,1.0
+mackey-glass,1,main,0.85,QResCP observables,Residual window,coverage,3,-0.06944444444444446,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,Residual window,mean_width,3,0.0038785883202664593,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,Residual window,winkler,3,0.008229945990149855,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,ResCP matched ESN,coverage,3,-0.08240740740740742,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,ResCP matched ESN,mean_width,3,-0.008651639486543293,0.25,1.0
+mackey-glass,1,main,0.85,QResCP observables,ResCP matched ESN,winkler,3,-0.0041915319974910785,0.5,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,ResCP,coverage,3,0.0046296296296295765,0.75,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,ResCP,mean_width,3,-0.0024096878085937226,0.25,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,ResCP,winkler,3,-0.0026161410254960543,0.25,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,Residual window,coverage,3,0.0472222222222222,0.25,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,Residual window,mean_width,3,0.010689911222670918,0.25,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,Residual window,winkler,3,0.008001791575126012,0.25,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,ResCP matched ESN,coverage,3,0.034259259259259246,0.25,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,ResCP matched ESN,mean_width,3,-0.0018403165841388337,0.5,1.0
+mackey-glass,1,main,0.85,QResCP Hilbert-Schmidt,ResCP matched ESN,winkler,3,-0.0044196864125149215,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,ResCP,coverage,3,-0.02037037037037041,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,ResCP,mean_width,3,-0.014301022744463992,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,ResCP,winkler,3,-0.013613719009064376,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,Residual window,coverage,3,0.022222222222222216,0.5,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,Residual window,mean_width,3,-0.0012014237131993503,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,Residual window,winkler,3,-0.0029957864084423093,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,ResCP matched ESN,coverage,3,0.009259259259259264,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,ResCP matched ESN,mean_width,3,-0.013731651520009101,0.25,1.0
+mackey-glass,1,main,0.85,QResCP fidelity,ResCP matched ESN,winkler,3,-0.015417264396083243,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,ResCP,coverage,3,-0.0953703703703704,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,ResCP,mean_width,3,-0.011198379931217625,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,ResCP,winkler,3,-0.0042860473141190835,0.5,1.0
+mackey-glass,1,main,0.9,QResCP observables,Residual window,coverage,3,-0.050925925925925965,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,Residual window,mean_width,3,0.0031748617043644823,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,Residual window,winkler,3,0.006880993437461259,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,ResCP matched ESN,coverage,3,-0.07222222222222226,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,ResCP matched ESN,mean_width,3,-0.010541311937569483,0.25,1.0
+mackey-glass,1,main,0.9,QResCP observables,ResCP matched ESN,winkler,3,-0.0056428872418778685,0.5,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,ResCP,coverage,3,0.0009259259259259226,1.0,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,ResCP,mean_width,3,-0.0025467823412997637,0.25,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,ResCP,winkler,3,-0.0026552575770591217,0.25,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,Residual window,coverage,3,0.04537037037037036,0.25,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,Residual window,mean_width,3,0.011826459294282344,0.25,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,Residual window,winkler,3,0.00851178317452122,0.25,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,ResCP matched ESN,coverage,3,0.024074074074074064,0.25,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,ResCP matched ESN,mean_width,3,-0.001889714347651621,0.5,1.0
+mackey-glass,1,main,0.9,QResCP Hilbert-Schmidt,ResCP matched ESN,winkler,3,-0.004012097504817906,0.5,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,ResCP,coverage,3,-0.013888888888888876,0.5,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,ResCP,mean_width,3,-0.015808185689484274,0.25,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,ResCP,winkler,3,-0.015204574182118133,0.25,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,Residual window,coverage,3,0.030555555555555558,0.25,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,Residual window,mean_width,3,-0.0014349440539021656,0.25,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,Residual window,winkler,3,-0.0040375334305377914,0.25,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,ResCP matched ESN,coverage,3,0.009259259259259264,0.75,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,ResCP matched ESN,mean_width,3,-0.01515111769583613,0.25,1.0
+mackey-glass,1,main,0.9,QResCP fidelity,ResCP matched ESN,winkler,3,-0.01656141410987692,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,ResCP,coverage,3,-0.06574074074074072,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,ResCP,mean_width,3,-0.014133912525445253,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,ResCP,winkler,3,-0.007583419715088355,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,Residual window,coverage,3,-0.04444444444444443,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,Residual window,mean_width,3,0.0018479519593856755,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,Residual window,winkler,3,0.005979281910884431,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,ResCP matched ESN,coverage,3,-0.0472222222222222,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,ResCP matched ESN,mean_width,3,-0.013299494520161959,0.25,1.0
+mackey-glass,1,main,0.95,QResCP observables,ResCP matched ESN,winkler,3,-0.008036078031339565,0.5,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,ResCP,coverage,3,3.700743415417188e-17,1.0,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,ResCP,mean_width,3,-0.0025485875414074932,0.25,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,ResCP,winkler,3,-0.0024226631549973537,0.25,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,Residual window,coverage,3,0.02129629629629633,0.25,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,Residual window,mean_width,3,0.013433276943423436,0.25,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,Residual window,winkler,3,0.011140038470975432,0.25,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,ResCP matched ESN,coverage,3,0.018518518518518563,0.25,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,ResCP matched ESN,mean_width,3,-0.0017141695361241997,0.5,1.0
+mackey-glass,1,main,0.95,QResCP Hilbert-Schmidt,ResCP matched ESN,winkler,3,-0.0028753214712485633,0.5,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,ResCP,coverage,3,-0.010185185185185186,0.25,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,ResCP,mean_width,3,-0.017618287733141374,0.25,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,ResCP,winkler,3,-0.016828771637575273,0.25,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,Residual window,coverage,3,0.011111111111111108,0.5,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,Residual window,mean_width,3,-0.0016364232483104442,0.25,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,Residual window,winkler,3,-0.003266070011602488,0.25,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,ResCP matched ESN,coverage,3,0.00833333333333334,0.5,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,ResCP matched ESN,mean_width,3,-0.01678386972785808,0.25,1.0
+mackey-glass,1,main,0.95,QResCP fidelity,ResCP matched ESN,winkler,3,-0.017281429953826484,0.25,1.0

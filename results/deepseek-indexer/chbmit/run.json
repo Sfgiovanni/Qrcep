@@ -1,0 +1,71 @@
+{
+  "dataset": "chbmit",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    3.90625,
+    31.25,
+    125.0
+  ],
+  "horizon_unit": "ms",
+  "lookback": 12,
+  "memory_size": 512,
+  "development": [
+    "chb17",
+    "chb15",
+    "chb08",
+    "chb02",
+    "chb03",
+    "chb01",
+    "chb11",
+    "chb22",
+    "chb10"
+  ],
+  "test": [
+    "chb19",
+    "chb18",
+    "chb04",
+    "chb07",
+    "chb23",
+    "chb09",
+    "chb20",
+    "chb05",
+    "chb13"
+  ],
+  "indexer": {
+    "heads": 4,
+    "head_size": 8,
+    "epochs": 12,
+    "query_cap_per_record_and_seed": 32,
+    "candidate_cap": 64,
+    "training_target_fraction": [
+      0.5,
+      0.65
+    ],
+    "parameters": 896,
+    "training": [
+      {
+        "horizon": 3.90625,
+        "queries": 864,
+        "first_loss": 4.158696033336498,
+        "last_loss": 4.157844826027199
+      },
+      {
+        "horizon": 31.25,
+        "queries": 864,
+        "first_loss": 4.1589114754288286,
+        "last_loss": 4.158395378677933
+      },
+      {
+        "horizon": 125.0,
+        "queries": 864,
+        "first_loss": 4.158862272898356,
+        "last_loss": 4.158315870496962
+      }
+    ]
+  }
+}

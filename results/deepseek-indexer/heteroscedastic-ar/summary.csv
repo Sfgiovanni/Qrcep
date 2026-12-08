@@ -1,0 +1,73 @@
+model,memory,horizon,horizon_unit,representation,similarity,rmse,nrmse,dataset
+GRU,fixed,1,steps,GRU hidden,rbf,1.0245275926642663,0.8896735945866129,heteroscedastic-ar
+GRU,fixed,1,steps,Learned top-k,indexer + rbf,1.0240096445771505,0.8902977944114757,heteroscedastic-ar
+GRU,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.1450281356763663,1.001559803140524,heteroscedastic-ar
+GRU,fixed,1,steps,Observation window,rbf,1.027408097500161,0.8920442783204865,heteroscedastic-ar
+GRU,fixed,1,steps,none,none,1.0377689268794805,0.9006381364306172,heteroscedastic-ar
+GRU,fixed,1,steps,recent,recency,1.03971475590229,0.9026697262179803,heteroscedastic-ar
+GRU,online,1,steps,GRU hidden,rbf,1.0263996162120976,0.8922025975894571,heteroscedastic-ar
+GRU,online,1,steps,Learned top-k,indexer + rbf,1.037742489437316,0.9008590199097782,heteroscedastic-ar
+GRU,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.0725076776536968,0.9275972395431461,heteroscedastic-ar
+GRU,online,1,steps,Observation window,rbf,1.0350329021618137,0.8989005293951889,heteroscedastic-ar
+GRU,online,1,steps,none,none,1.0377689268794805,0.9006381364306172,heteroscedastic-ar
+GRU,online,1,steps,recent,recency,1.0377689268794805,0.9006381364306172,heteroscedastic-ar
+LSTM,fixed,1,steps,GRU hidden,rbf,1.0238797379184998,0.8905293899184198,heteroscedastic-ar
+LSTM,fixed,1,steps,Learned top-k,indexer + rbf,1.0229004347740827,0.8918616336388133,heteroscedastic-ar
+LSTM,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.0594687854777904,0.92377211117295,heteroscedastic-ar
+LSTM,fixed,1,steps,Observation window,rbf,1.0306554487861495,0.8967490204781496,heteroscedastic-ar
+LSTM,fixed,1,steps,none,none,1.0344180095924236,0.8995409890395362,heteroscedastic-ar
+LSTM,fixed,1,steps,recent,recency,1.0344180095924236,0.8995409890395362,heteroscedastic-ar
+LSTM,online,1,steps,GRU hidden,rbf,1.0353745117343462,0.9018627508120552,heteroscedastic-ar
+LSTM,online,1,steps,Learned top-k,indexer + rbf,1.0364453768966502,0.9019396423760148,heteroscedastic-ar
+LSTM,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.0391518079536386,0.9044496811265968,heteroscedastic-ar
+LSTM,online,1,steps,Observation window,rbf,1.035630390322935,0.9011400584843594,heteroscedastic-ar
+LSTM,online,1,steps,none,none,1.0344180095924236,0.8995409890395362,heteroscedastic-ar
+LSTM,online,1,steps,recent,recency,1.0344180095924236,0.8995409890395362,heteroscedastic-ar
+QLSTM,fixed,1,steps,GRU hidden,rbf,1.0388946894128728,0.903609705089336,heteroscedastic-ar
+QLSTM,fixed,1,steps,Learned top-k,indexer + rbf,1.0406030760110205,0.9073842802174127,heteroscedastic-ar
+QLSTM,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.0726337984568197,0.9364271757191243,heteroscedastic-ar
+QLSTM,fixed,1,steps,Observation window,rbf,1.048433002218519,0.9120087338181105,heteroscedastic-ar
+QLSTM,fixed,1,steps,none,none,1.0580012372439223,0.9186443227418147,heteroscedastic-ar
+QLSTM,fixed,1,steps,recent,recency,1.0578338571325674,0.9185088245488608,heteroscedastic-ar
+QLSTM,online,1,steps,GRU hidden,rbf,1.0474919372781792,0.9138977220538745,heteroscedastic-ar
+QLSTM,online,1,steps,Learned top-k,indexer + rbf,1.0627609464488976,0.9233543987375329,heteroscedastic-ar
+QLSTM,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.1613384117249639,1.0026780851130728,heteroscedastic-ar
+QLSTM,online,1,steps,Observation window,rbf,1.055792773844873,0.9185448360568461,heteroscedastic-ar
+QLSTM,online,1,steps,none,none,1.0580012372439223,0.9186443227418147,heteroscedastic-ar
+QLSTM,online,1,steps,recent,recency,1.0580012372439223,0.9186443227418147,heteroscedastic-ar
+QRC,fixed,1,steps,GRU hidden,rbf,1.0299177105758541,0.8937042789907265,heteroscedastic-ar
+QRC,fixed,1,steps,Learned top-k,indexer + rbf,1.0346552547698808,0.8987322382236268,heteroscedastic-ar
+QRC,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.1464179287962004,1.0013125515699128,heteroscedastic-ar
+QRC,fixed,1,steps,Observation window,rbf,1.0284861659915376,0.8928979120034174,heteroscedastic-ar
+QRC,fixed,1,steps,none,none,1.055852634631248,0.9163133994246403,heteroscedastic-ar
+QRC,fixed,1,steps,recent,recency,1.0480908706906387,0.9096091078764111,heteroscedastic-ar
+QRC,online,1,steps,GRU hidden,rbf,1.0332974389282985,0.897155811833664,heteroscedastic-ar
+QRC,online,1,steps,Learned top-k,indexer + rbf,1.0503836974395486,0.9103431600947575,heteroscedastic-ar
+QRC,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.0757404081454756,0.9296113901788803,heteroscedastic-ar
+QRC,online,1,steps,Observation window,rbf,1.0386225915376774,0.9015421139205504,heteroscedastic-ar
+QRC,online,1,steps,none,none,1.055852634631248,0.9163133994246403,heteroscedastic-ar
+QRC,online,1,steps,recent,recency,1.0468957585142118,0.9080652390581806,heteroscedastic-ar
+QuLTSF,fixed,1,steps,GRU hidden,rbf,1.2333406928925703,1.0714440285177085,heteroscedastic-ar
+QuLTSF,fixed,1,steps,Learned top-k,indexer + rbf,1.2231446499614516,1.0649270747580175,heteroscedastic-ar
+QuLTSF,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.3076905403820305,1.1407220502129902,heteroscedastic-ar
+QuLTSF,fixed,1,steps,Observation window,rbf,1.19373014975107,1.0372820002641336,heteroscedastic-ar
+QuLTSF,fixed,1,steps,none,none,1.252503061516351,1.0872876182499793,heteroscedastic-ar
+QuLTSF,fixed,1,steps,recent,recency,1.252503061516351,1.0872876182499793,heteroscedastic-ar
+QuLTSF,online,1,steps,GRU hidden,rbf,1.2488878052280967,1.0850843308031088,heteroscedastic-ar
+QuLTSF,online,1,steps,Learned top-k,indexer + rbf,1.2633327590121772,1.0949849381017873,heteroscedastic-ar
+QuLTSF,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.3768279160766175,1.2008633532187156,heteroscedastic-ar
+QuLTSF,online,1,steps,Observation window,rbf,1.2041083937459656,1.045733089429768,heteroscedastic-ar
+QuLTSF,online,1,steps,none,none,1.252503061516351,1.0872876182499793,heteroscedastic-ar
+QuLTSF,online,1,steps,recent,recency,1.2511104727776095,1.085820266255983,heteroscedastic-ar
+Ridge,fixed,1,steps,GRU hidden,rbf,1.0227386966365344,0.890053157795189,heteroscedastic-ar
+Ridge,fixed,1,steps,Learned top-k,indexer + rbf,1.0231360239346385,0.8920755073623591,heteroscedastic-ar
+Ridge,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,1.0231360239346385,0.8920755073623591,heteroscedastic-ar
+Ridge,fixed,1,steps,Observation window,rbf,1.018121226537243,0.8863427630616725,heteroscedastic-ar
+Ridge,fixed,1,steps,none,none,1.025761547383634,0.8930361548993621,heteroscedastic-ar
+Ridge,fixed,1,steps,recent,recency,1.025761547383634,0.8930361548993621,heteroscedastic-ar
+Ridge,online,1,steps,GRU hidden,rbf,1.0246992657422531,0.8924346483595099,heteroscedastic-ar
+Ridge,online,1,steps,Learned top-k,indexer + rbf,1.025761547383634,0.8930361548993621,heteroscedastic-ar
+Ridge,online,1,steps,"Learned top-k, matched settings",indexer + rbf,1.0341261199002492,0.9000922468892624,heteroscedastic-ar
+Ridge,online,1,steps,Observation window,rbf,1.0258133289151006,0.8932458173182486,heteroscedastic-ar
+Ridge,online,1,steps,none,none,1.025761547383634,0.8930361548993621,heteroscedastic-ar
+Ridge,online,1,steps,recent,recency,1.025761547383634,0.8930361548993621,heteroscedastic-ar

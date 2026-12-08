@@ -1,0 +1,16 @@
+{
+  "dataset": "regime-scale",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    1
+  ],
+  "horizon_unit": "steps",
+  "lookback": 12,
+  "memory_size": 300,
+  "length": 1800
+}

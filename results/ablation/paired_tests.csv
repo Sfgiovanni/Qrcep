@@ -1,0 +1,13 @@
+dataset,horizon,scenario,nominal,method,reference,metric,n_seeds,mean_paired_difference,p_value,p_holm
+paper-ar,1,coherence,0.8,QResCP coherent,QResCP dephased,coverage,5,-0.013699999999999957,0.0625,0.1875
+paper-ar,1,coherence,0.8,QResCP coherent,QResCP dephased,mean_width,5,-0.07779674978617956,0.0625,0.1875
+paper-ar,1,coherence,0.8,QResCP coherent,QResCP dephased,winkler,5,-0.045409496067403764,0.375,0.375
+paper-ar,1,coherence,0.85,QResCP coherent,QResCP dephased,coverage,5,-0.009499999999999998,0.0625,0.1875
+paper-ar,1,coherence,0.85,QResCP coherent,QResCP dephased,mean_width,5,-0.08608753203492396,0.0625,0.1875
+paper-ar,1,coherence,0.85,QResCP coherent,QResCP dephased,winkler,5,-0.05090774894477832,0.25,0.25
+paper-ar,1,coherence,0.9,QResCP coherent,QResCP dephased,coverage,5,-0.005599999999999983,0.125,0.25
+paper-ar,1,coherence,0.9,QResCP coherent,QResCP dephased,mean_width,5,-0.09202418817550537,0.0625,0.1875
+paper-ar,1,coherence,0.9,QResCP coherent,QResCP dephased,winkler,5,-0.05322007716726986,0.5,0.5
+paper-ar,1,coherence,0.95,QResCP coherent,QResCP dephased,coverage,5,-0.007400000000000006,0.0625,0.1875
+paper-ar,1,coherence,0.95,QResCP coherent,QResCP dephased,mean_width,5,-0.13007211908831415,0.0625,0.1875
+paper-ar,1,coherence,0.95,QResCP coherent,QResCP dephased,winkler,5,-0.0015067001029215987,0.9375,0.9375

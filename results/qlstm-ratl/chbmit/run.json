@@ -1,0 +1,45 @@
+{
+  "dataset": "chbmit",
+  "development": [
+    "chb17",
+    "chb15",
+    "chb08",
+    "chb02",
+    "chb03",
+    "chb01",
+    "chb11",
+    "chb22",
+    "chb10"
+  ],
+  "test": [
+    "chb19",
+    "chb18",
+    "chb04",
+    "chb07",
+    "chb23",
+    "chb09",
+    "chb20",
+    "chb05",
+    "chb13"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    3.90625,
+    31.25,
+    125.0
+  ],
+  "horizon_column": "horizon_ms",
+  "units": "ADC counts",
+  "memory_labels": 512,
+  "lookback": 12,
+  "epochs": 12,
+  "training_windows": 1728,
+  "batch_size": 144,
+  "device": "cpu",
+  "qubits_per_circuit": 3,
+  "circuits_per_cell": 4
+}

@@ -1,0 +1,69 @@
+{
+  "dataset": "bidmc",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    1,
+    10,
+    30
+  ],
+  "horizon_unit": "s",
+  "lookback": 12,
+  "memory_size": 200,
+  "development": [
+    "bidmc_37_Numerics",
+    "bidmc_40_Numerics",
+    "bidmc_22_Numerics",
+    "bidmc_02_Numerics",
+    "bidmc_03_Numerics",
+    "bidmc_01_Numerics",
+    "bidmc_34_Numerics",
+    "bidmc_46_Numerics"
+  ],
+  "test": [
+    "bidmc_29_Numerics",
+    "bidmc_45_Numerics",
+    "bidmc_07_Numerics",
+    "bidmc_14_Numerics",
+    "bidmc_48_Numerics",
+    "bidmc_26_Numerics",
+    "bidmc_12_Numerics",
+    "bidmc_36_Numerics"
+  ],
+  "indexer": {
+    "heads": 4,
+    "head_size": 8,
+    "epochs": 12,
+    "query_cap_per_record_and_seed": 32,
+    "candidate_cap": 64,
+    "training_target_fraction": [
+      0.5,
+      0.65
+    ],
+    "parameters": 896,
+    "training": [
+      {
+        "horizon": 1,
+        "queries": 768,
+        "first_loss": 4.122116168340047,
+        "last_loss": 4.114976803461711
+      },
+      {
+        "horizon": 10,
+        "queries": 768,
+        "first_loss": 3.9883201519648233,
+        "last_loss": 3.9834004640579224
+      },
+      {
+        "horizon": 30,
+        "queries": 768,
+        "first_loss": 3.0999874273935952,
+        "last_loss": 3.088766018549601
+      }
+    ]
+  }
+}

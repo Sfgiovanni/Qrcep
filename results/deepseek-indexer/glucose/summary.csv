@@ -1,0 +1,217 @@
+model,memory,horizon,horizon_unit,representation,similarity,rmse,nrmse,dataset
+GRU,fixed,5,min,GRU hidden,rbf,2.0726078908967023,0.10950345383925297,glucose
+GRU,fixed,5,min,Learned top-k,indexer + rbf,2.1756917633362938,0.11404331580891866,glucose
+GRU,fixed,5,min,"Learned top-k, matched settings",indexer + rbf,2.596376675587022,0.13317357531852125,glucose
+GRU,fixed,5,min,Observation window,rbf,2.078024806596867,0.10918615446881957,glucose
+GRU,fixed,5,min,none,none,3.0933997822774626,0.15793945947008323,glucose
+GRU,fixed,5,min,recent,recency,2.647908271901633,0.1349831994312733,glucose
+GRU,fixed,30,min,GRU hidden,rbf,13.425575455705815,0.6739744859581926,glucose
+GRU,fixed,30,min,Learned top-k,indexer + rbf,13.710155892729286,0.6895380755337646,glucose
+GRU,fixed,30,min,"Learned top-k, matched settings",indexer + rbf,13.553924780743959,0.681472642562941,glucose
+GRU,fixed,30,min,Observation window,rbf,13.466228397006915,0.6739154377513635,glucose
+GRU,fixed,30,min,none,none,14.019362219226824,0.7059071886784809,glucose
+GRU,fixed,30,min,recent,recency,13.708896140234845,0.6863038649748002,glucose
+GRU,fixed,60,min,GRU hidden,rbf,18.16092463759662,0.8871574275835287,glucose
+GRU,fixed,60,min,Learned top-k,indexer + rbf,18.322522572231147,0.896232422706164,glucose
+GRU,fixed,60,min,"Learned top-k, matched settings",indexer + rbf,18.337270299639634,0.895444169709778,glucose
+GRU,fixed,60,min,Observation window,rbf,18.199418068331266,0.890659349863938,glucose
+GRU,fixed,60,min,none,none,18.791383667702675,0.9261018648468047,glucose
+GRU,fixed,60,min,recent,recency,18.414783781779025,0.8993641852178796,glucose
+GRU,online,5,min,GRU hidden,rbf,2.078158784799052,0.11360867216579895,glucose
+GRU,online,5,min,Learned top-k,indexer + rbf,2.3062696779332326,0.12358934036051854,glucose
+GRU,online,5,min,"Learned top-k, matched settings",indexer + rbf,2.705304118707671,0.14411203671683112,glucose
+GRU,online,5,min,Observation window,rbf,1.874064976112634,0.099837305599835,glucose
+GRU,online,5,min,none,none,3.0933997822774626,0.15793945947008323,glucose
+GRU,online,5,min,recent,recency,2.270885823541458,0.11853370559221683,glucose
+GRU,online,30,min,GRU hidden,rbf,13.27694743133788,0.6714202993688907,glucose
+GRU,online,30,min,Learned top-k,indexer + rbf,13.637853526134192,0.686121889000955,glucose
+GRU,online,30,min,"Learned top-k, matched settings",indexer + rbf,13.705966331733737,0.6909162786437647,glucose
+GRU,online,30,min,Observation window,rbf,13.510461600755598,0.6815774880576575,glucose
+GRU,online,30,min,none,none,14.019362219226824,0.7059071886784809,glucose
+GRU,online,30,min,recent,recency,13.960966338796565,0.7024964036837934,glucose
+GRU,online,60,min,GRU hidden,rbf,18.105416330317347,0.8918481528405436,glucose
+GRU,online,60,min,Learned top-k,indexer + rbf,18.345767700967308,0.9004777056416797,glucose
+GRU,online,60,min,"Learned top-k, matched settings",indexer + rbf,18.52170959070602,0.9088594452617064,glucose
+GRU,online,60,min,Observation window,rbf,18.49494568756997,0.9131192436099019,glucose
+GRU,online,60,min,none,none,18.791383667702675,0.9261018648468047,glucose
+GRU,online,60,min,recent,recency,18.890263841862343,0.9278867978043775,glucose
+LSTM,fixed,5,min,GRU hidden,rbf,2.495910311286573,0.1298989432614084,glucose
+LSTM,fixed,5,min,Learned top-k,indexer + rbf,2.822045762239551,0.1464109399167834,glucose
+LSTM,fixed,5,min,"Learned top-k, matched settings",indexer + rbf,4.533053549309151,0.23094464440998025,glucose
+LSTM,fixed,5,min,Observation window,rbf,3.1946861742104087,0.1649277385886653,glucose
+LSTM,fixed,5,min,none,none,3.385485990191979,0.174347724266147,glucose
+LSTM,fixed,5,min,recent,recency,3.3605297012484505,0.17242135598492458,glucose
+LSTM,fixed,30,min,GRU hidden,rbf,13.916039617780735,0.6962420714535176,glucose
+LSTM,fixed,30,min,Learned top-k,indexer + rbf,14.15087073548224,0.706149199513527,glucose
+LSTM,fixed,30,min,"Learned top-k, matched settings",indexer + rbf,14.07189949993035,0.7034199114487905,glucose
+LSTM,fixed,30,min,Observation window,rbf,14.003938725259781,0.6977790627852409,glucose
+LSTM,fixed,30,min,none,none,14.356630898713348,0.7199837908912696,glucose
+LSTM,fixed,30,min,recent,recency,14.177266301561366,0.7064348324664779,glucose
+LSTM,fixed,60,min,GRU hidden,rbf,18.49041218174031,0.9070328602715408,glucose
+LSTM,fixed,60,min,Learned top-k,indexer + rbf,18.628869993684518,0.9142062592600412,glucose
+LSTM,fixed,60,min,"Learned top-k, matched settings",indexer + rbf,18.64668124733394,0.9148867740808716,glucose
+LSTM,fixed,60,min,Observation window,rbf,18.451734572559317,0.9049106299492897,glucose
+LSTM,fixed,60,min,none,none,18.945910435588328,0.9376125595634839,glucose
+LSTM,fixed,60,min,recent,recency,18.665841117821206,0.9157858968013978,glucose
+LSTM,online,5,min,GRU hidden,rbf,2.338716708885862,0.1255735677451357,glucose
+LSTM,online,5,min,Learned top-k,indexer + rbf,3.044521540718577,0.16023510710673156,glucose
+LSTM,online,5,min,"Learned top-k, matched settings",indexer + rbf,5.03742361305241,0.26223258019719853,glucose
+LSTM,online,5,min,Observation window,rbf,2.4514370507629177,0.13015580327909768,glucose
+LSTM,online,5,min,none,none,3.385485990191979,0.174347724266147,glucose
+LSTM,online,5,min,recent,recency,3.33765775870716,0.17176955394606142,glucose
+LSTM,online,30,min,GRU hidden,rbf,13.64031915439707,0.6876897298135841,glucose
+LSTM,online,30,min,Learned top-k,indexer + rbf,14.08563689000054,0.7051605253448343,glucose
+LSTM,online,30,min,"Learned top-k, matched settings",indexer + rbf,14.267655562459598,0.714054410680817,glucose
+LSTM,online,30,min,Observation window,rbf,14.00060497376997,0.703004832621422,glucose
+LSTM,online,30,min,none,none,14.356630898713348,0.7199837908912696,glucose
+LSTM,online,30,min,recent,recency,14.607661730173453,0.7272315768271166,glucose
+LSTM,online,60,min,GRU hidden,rbf,18.383532959196184,0.9076697291421877,glucose
+LSTM,online,60,min,Learned top-k,indexer + rbf,18.60572736026779,0.9158633184093898,glucose
+LSTM,online,60,min,"Learned top-k, matched settings",indexer + rbf,18.795761980214913,0.9253089895787903,glucose
+LSTM,online,60,min,Observation window,rbf,18.740063371408077,0.9278944986257923,glucose
+LSTM,online,60,min,none,none,18.945910435588328,0.9376125595634839,glucose
+LSTM,online,60,min,recent,recency,19.872665402608114,0.9778084851267805,glucose
+QLSTM,fixed,5,min,GRU hidden,rbf,2.522027938454362,0.1314483614548071,glucose
+QLSTM,fixed,5,min,Learned top-k,indexer + rbf,2.7806207777058063,0.14469410907016358,glucose
+QLSTM,fixed,5,min,"Learned top-k, matched settings",indexer + rbf,4.518476443835428,0.23096811030156716,glucose
+QLSTM,fixed,5,min,Observation window,rbf,3.1914364839540297,0.16449159338766492,glucose
+QLSTM,fixed,5,min,none,none,3.384286896016412,0.17358631784117728,glucose
+QLSTM,fixed,5,min,recent,recency,3.3748564627442104,0.1727215903213683,glucose
+QLSTM,fixed,30,min,GRU hidden,rbf,14.083638927070787,0.70710668757318,glucose
+QLSTM,fixed,30,min,Learned top-k,indexer + rbf,14.41783234513577,0.7205866204829802,glucose
+QLSTM,fixed,30,min,"Learned top-k, matched settings",indexer + rbf,14.28447703548208,0.7153976741235989,glucose
+QLSTM,fixed,30,min,Observation window,rbf,14.143643544089908,0.7060287182606824,glucose
+QLSTM,fixed,30,min,none,none,14.705601380776002,0.738777705411955,glucose
+QLSTM,fixed,30,min,recent,recency,14.568860284070666,0.7272240337777258,glucose
+QLSTM,fixed,60,min,GRU hidden,rbf,18.837742831597023,0.9304068990611964,glucose
+QLSTM,fixed,60,min,Learned top-k,indexer + rbf,18.917551318740497,0.9339828346591167,glucose
+QLSTM,fixed,60,min,"Learned top-k, matched settings",indexer + rbf,19.06007916636865,0.9420480042806572,glucose
+QLSTM,fixed,60,min,Observation window,rbf,18.819091780294556,0.9280600972417626,glucose
+QLSTM,fixed,60,min,none,none,19.504126357218855,0.97120697083931,glucose
+QLSTM,fixed,60,min,recent,recency,19.338472808998517,0.9552387546049654,glucose
+QLSTM,online,5,min,GRU hidden,rbf,2.3490252513222565,0.12614444581725884,glucose
+QLSTM,online,5,min,Learned top-k,indexer + rbf,2.9834857277221407,0.15758852938879947,glucose
+QLSTM,online,5,min,"Learned top-k, matched settings",indexer + rbf,4.9900355649526915,0.26048063333188765,glucose
+QLSTM,online,5,min,Observation window,rbf,2.4376399206916437,0.12937399838446084,glucose
+QLSTM,online,5,min,none,none,3.384286896016412,0.17358631784117728,glucose
+QLSTM,online,5,min,recent,recency,3.368404285809608,0.17272413117176907,glucose
+QLSTM,online,30,min,GRU hidden,rbf,13.787951321344885,0.6963174201661986,glucose
+QLSTM,online,30,min,Learned top-k,indexer + rbf,14.419321754173529,0.7228923632588977,glucose
+QLSTM,online,30,min,"Learned top-k, matched settings",indexer + rbf,14.470393972589054,0.7250674547591234,glucose
+QLSTM,online,30,min,Observation window,rbf,14.124587158697768,0.709661636806372,glucose
+QLSTM,online,30,min,none,none,14.705601380776002,0.738777705411955,glucose
+QLSTM,online,30,min,recent,recency,14.935376280085183,0.744227651828681,glucose
+QLSTM,online,60,min,GRU hidden,rbf,18.785047111336663,0.9315877023484384,glucose
+QLSTM,online,60,min,Learned top-k,indexer + rbf,19.071949472001663,0.9434241608357423,glucose
+QLSTM,online,60,min,"Learned top-k, matched settings",indexer + rbf,19.24521951721342,0.9517121517872483,glucose
+QLSTM,online,60,min,Observation window,rbf,19.06401100812765,0.9462962776060065,glucose
+QLSTM,online,60,min,none,none,19.504126357218855,0.97120697083931,glucose
+QLSTM,online,60,min,recent,recency,20.149709822402254,0.9944104225044925,glucose
+QRC,fixed,5,min,GRU hidden,rbf,4.526780158199779,0.2299352063468491,glucose
+QRC,fixed,5,min,Learned top-k,indexer + rbf,4.866851639715266,0.24960999292194552,glucose
+QRC,fixed,5,min,"Learned top-k, matched settings",indexer + rbf,11.9617311889027,0.557075942270167,glucose
+QRC,fixed,5,min,Observation window,rbf,6.392244707859563,0.3195742969761541,glucose
+QRC,fixed,5,min,none,none,7.634170742255831,0.3735880423370734,glucose
+QRC,fixed,5,min,recent,recency,7.592462770346618,0.37124213813021856,glucose
+QRC,fixed,30,min,GRU hidden,rbf,14.205766487897984,0.7117482935228688,glucose
+QRC,fixed,30,min,Learned top-k,indexer + rbf,14.380111553512304,0.7191915965632634,glucose
+QRC,fixed,30,min,"Learned top-k, matched settings",indexer + rbf,14.343623987974839,0.7170104816493963,glucose
+QRC,fixed,30,min,Observation window,rbf,14.523579400719484,0.7221399642435795,glucose
+QRC,fixed,30,min,none,none,14.690043471276056,0.7345805913622996,glucose
+QRC,fixed,30,min,recent,recency,14.569421011283794,0.7255228103553167,glucose
+QRC,fixed,60,min,GRU hidden,rbf,18.16567766400496,0.8908499233326408,glucose
+QRC,fixed,60,min,Learned top-k,indexer + rbf,18.492932474960984,0.9072358351025389,glucose
+QRC,fixed,60,min,"Learned top-k, matched settings",indexer + rbf,18.377223950833475,0.898682525882719,glucose
+QRC,fixed,60,min,Observation window,rbf,18.380656100349206,0.899071899806118,glucose
+QRC,fixed,60,min,none,none,18.532275831217206,0.9114672264782281,glucose
+QRC,fixed,60,min,recent,recency,18.601696048764772,0.9093818004544114,glucose
+QRC,online,5,min,GRU hidden,rbf,2.968407553037644,0.15490762981071401,glucose
+QRC,online,5,min,Learned top-k,indexer + rbf,4.0312753695906105,0.2126826118066026,glucose
+QRC,online,5,min,"Learned top-k, matched settings",indexer + rbf,20.41563093136121,1.02231178833358,glucose
+QRC,online,5,min,Observation window,rbf,3.2759507529485257,0.17122062705321883,glucose
+QRC,online,5,min,none,none,7.634170742255831,0.3735880423370734,glucose
+QRC,online,5,min,recent,recency,5.7371676439865285,0.28723237204801805,glucose
+QRC,online,30,min,GRU hidden,rbf,13.885646290308113,0.7004488152950124,glucose
+QRC,online,30,min,Learned top-k,indexer + rbf,14.339849955139279,0.7189922664040934,glucose
+QRC,online,30,min,"Learned top-k, matched settings",indexer + rbf,16.13686004208383,0.7991622663819452,glucose
+QRC,online,30,min,Observation window,rbf,14.650956294948983,0.7331986402501809,glucose
+QRC,online,30,min,none,none,14.690043471276056,0.7345805913622996,glucose
+QRC,online,30,min,recent,recency,14.793491376651664,0.7396610359078418,glucose
+QRC,online,60,min,GRU hidden,rbf,18.14123261572813,0.8912778864646451,glucose
+QRC,online,60,min,Learned top-k,indexer + rbf,18.39917829802623,0.9017942650082101,glucose
+QRC,online,60,min,"Learned top-k, matched settings",indexer + rbf,18.47930288724595,0.904773852519717,glucose
+QRC,online,60,min,Observation window,rbf,18.566912731594307,0.9155289103527223,glucose
+QRC,online,60,min,none,none,18.532275831217206,0.9114672264782281,glucose
+QRC,online,60,min,recent,recency,19.178822217829776,0.9385168354542117,glucose
+QuLTSF,fixed,5,min,GRU hidden,rbf,3.850964412140271,0.19653873600687854,glucose
+QuLTSF,fixed,5,min,Learned top-k,indexer + rbf,4.153138812671609,0.21184353352010768,glucose
+QuLTSF,fixed,5,min,"Learned top-k, matched settings",indexer + rbf,4.907150727622217,0.2431012595654764,glucose
+QuLTSF,fixed,5,min,Observation window,rbf,3.845847079360789,0.19460423939229357,glucose
+QuLTSF,fixed,5,min,none,none,5.6007709449700105,0.27893834500605014,glucose
+QuLTSF,fixed,5,min,recent,recency,5.316404173982564,0.26078398622089655,glucose
+QuLTSF,fixed,30,min,GRU hidden,rbf,13.81163895431171,0.689587963139462,glucose
+QuLTSF,fixed,30,min,Learned top-k,indexer + rbf,14.004467921531266,0.701235556208769,glucose
+QuLTSF,fixed,30,min,"Learned top-k, matched settings",indexer + rbf,13.934142928011589,0.6969927131216533,glucose
+QuLTSF,fixed,30,min,Observation window,rbf,13.835029663437728,0.690070433107852,glucose
+QuLTSF,fixed,30,min,none,none,14.196076964979754,0.7119364951182111,glucose
+QuLTSF,fixed,30,min,recent,recency,14.023437057442417,0.6992250512978587,glucose
+QuLTSF,fixed,60,min,GRU hidden,rbf,18.11951620147187,0.8836510167482804,glucose
+QuLTSF,fixed,60,min,Learned top-k,indexer + rbf,18.302902481184383,0.8929895172650638,glucose
+QuLTSF,fixed,60,min,"Learned top-k, matched settings",indexer + rbf,18.191716942155225,0.8874540697113524,glucose
+QuLTSF,fixed,60,min,Observation window,rbf,18.325775175751268,0.8957604787410909,glucose
+QuLTSF,fixed,60,min,none,none,18.815228022333336,0.9298752076065597,glucose
+QuLTSF,fixed,60,min,recent,recency,18.295469808265675,0.8902686405559284,glucose
+QuLTSF,online,5,min,GRU hidden,rbf,2.8974337965963506,0.1523421249992932,glucose
+QuLTSF,online,5,min,Learned top-k,indexer + rbf,3.9835664890733753,0.20465090240454192,glucose
+QuLTSF,online,5,min,"Learned top-k, matched settings",indexer + rbf,6.292339310568544,0.3117200319304625,glucose
+QuLTSF,online,5,min,Observation window,rbf,2.1970555815352557,0.11620476090287392,glucose
+QuLTSF,online,5,min,none,none,5.6007709449700105,0.27893834500605014,glucose
+QuLTSF,online,5,min,recent,recency,3.43959638294732,0.17586211488493939,glucose
+QuLTSF,online,30,min,GRU hidden,rbf,13.54448021057275,0.6838702888262805,glucose
+QuLTSF,online,30,min,Learned top-k,indexer + rbf,14.03630809029059,0.7019408347854234,glucose
+QuLTSF,online,30,min,"Learned top-k, matched settings",indexer + rbf,13.998997117937948,0.7050064641170575,glucose
+QuLTSF,online,30,min,Observation window,rbf,13.894887878547475,0.6988145231169829,glucose
+QuLTSF,online,30,min,none,none,14.196076964979754,0.7119364951182111,glucose
+QuLTSF,online,30,min,recent,recency,14.239254530996826,0.7142748270284092,glucose
+QuLTSF,online,60,min,GRU hidden,rbf,18.120307700926745,0.8906150111016777,glucose
+QuLTSF,online,60,min,Learned top-k,indexer + rbf,18.320404770824346,0.8969648928906646,glucose
+QuLTSF,online,60,min,"Learned top-k, matched settings",indexer + rbf,18.413689258116452,0.899765935763293,glucose
+QuLTSF,online,60,min,Observation window,rbf,18.43591460976773,0.9094297186669537,glucose
+QuLTSF,online,60,min,none,none,18.815228022333336,0.9298752076065597,glucose
+QuLTSF,online,60,min,recent,recency,18.891493268836726,0.9267644013359837,glucose
+Ridge,fixed,5,min,GRU hidden,rbf,1.6745048778904,0.08735759278018691,glucose
+Ridge,fixed,5,min,Learned top-k,indexer + rbf,1.6773607023447277,0.08755326878851004,glucose
+Ridge,fixed,5,min,"Learned top-k, matched settings",indexer + rbf,1.6773607023447277,0.08755326878851004,glucose
+Ridge,fixed,5,min,Observation window,rbf,1.668791817238103,0.08715023159375161,glucose
+Ridge,fixed,5,min,none,none,1.6823784118003418,0.08810230657093253,glucose
+Ridge,fixed,5,min,recent,recency,1.6710331092049162,0.08731240596159245,glucose
+Ridge,fixed,30,min,GRU hidden,rbf,12.594954228498855,0.6366405714533351,glucose
+Ridge,fixed,30,min,Learned top-k,indexer + rbf,12.653624030020918,0.6413027187520015,glucose
+Ridge,fixed,30,min,"Learned top-k, matched settings",indexer + rbf,12.643178980083144,0.6395936928500728,glucose
+Ridge,fixed,30,min,Observation window,rbf,12.602558289273688,0.6376143268205114,glucose
+Ridge,fixed,30,min,none,none,12.819587231338689,0.6535101184408256,glucose
+Ridge,fixed,30,min,recent,recency,12.63794576230091,0.6400249419237592,glucose
+Ridge,fixed,60,min,GRU hidden,rbf,17.614868945730386,0.8675353529840871,glucose
+Ridge,fixed,60,min,Learned top-k,indexer + rbf,17.738545866516773,0.874615330640771,glucose
+Ridge,fixed,60,min,"Learned top-k, matched settings",indexer + rbf,17.805948707958898,0.8754572512067416,glucose
+Ridge,fixed,60,min,Observation window,rbf,17.81474712313146,0.8784995644365547,glucose
+Ridge,fixed,60,min,none,none,18.153571656858816,0.9048784541526916,glucose
+Ridge,fixed,60,min,recent,recency,17.79360390517114,0.8748841454466075,glucose
+Ridge,online,5,min,GRU hidden,rbf,1.6769684963329285,0.08839833715256094,glucose
+Ridge,online,5,min,Learned top-k,indexer + rbf,1.6854412534841148,0.08840973664711528,glucose
+Ridge,online,5,min,"Learned top-k, matched settings",indexer + rbf,1.7244230256753166,0.09085584043953844,glucose
+Ridge,online,5,min,Observation window,rbf,1.5855582073025258,0.08367409266000747,glucose
+Ridge,online,5,min,none,none,1.6823784118003418,0.08810230657093253,glucose
+Ridge,online,5,min,recent,recency,1.6877232515857097,0.08814618219461279,glucose
+Ridge,online,30,min,GRU hidden,rbf,12.801762411934728,0.6509728291496415,glucose
+Ridge,online,30,min,Learned top-k,indexer + rbf,12.741737133940823,0.646326775175668,glucose
+Ridge,online,30,min,"Learned top-k, matched settings",indexer + rbf,12.994202006941448,0.6623899092130462,glucose
+Ridge,online,30,min,Observation window,rbf,12.71054365960326,0.6454203403051597,glucose
+Ridge,online,30,min,none,none,12.819587231338689,0.6535101184408256,glucose
+Ridge,online,30,min,recent,recency,12.892094352155254,0.6536171876298722,glucose
+Ridge,online,60,min,GRU hidden,rbf,17.74499211228376,0.87735728692407,glucose
+Ridge,online,60,min,Learned top-k,indexer + rbf,17.822072861656956,0.8809673875999816,glucose
+Ridge,online,60,min,"Learned top-k, matched settings",indexer + rbf,17.914017595468387,0.8836629896261625,glucose
+Ridge,online,60,min,Observation window,rbf,17.984680833339997,0.8925753641179568,glucose
+Ridge,online,60,min,none,none,18.153571656858816,0.9048784541526916,glucose
+Ridge,online,60,min,recent,recency,18.611196643115257,0.9206349410256117,glucose

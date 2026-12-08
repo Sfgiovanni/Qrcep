@@ -1,0 +1,49 @@
+horizon,memory,representation,similarity,model,gamma,neighbors,temperature,validation_mse,horizon_unit
+1,online,recent,recency,LSTM,0.0,8,,1.255009489463026,steps
+1,online,recent,recency,GRU,0.0,8,,1.2446229319544642,steps
+1,online,recent,recency,QLSTM,0.0,8,,1.3612616568590343,steps
+1,online,recent,recency,QuLTSF,0.25,16,,1.7006342289643122,steps
+1,online,recent,recency,Ridge,0.0,8,,1.202903645795591,steps
+1,online,recent,recency,QRC,0.5,128,,1.20700199790005,steps
+1,online,Observation window,rbf,LSTM,0.5,64,1.0,1.2508629435560128,steps
+1,online,Observation window,rbf,GRU,1.0,64,1.0,1.2077674725065302,steps
+1,online,Observation window,rbf,QLSTM,1.0,64,1.0,1.3454581011460778,steps
+1,online,Observation window,rbf,QuLTSF,1.0,16,0.2,1.499144130666305,steps
+1,online,Observation window,rbf,Ridge,1.0,64,1.0,1.1859800314750026,steps
+1,online,Observation window,rbf,QRC,1.0,64,1.0,1.1644439611621655,steps
+1,online,GRU hidden,rbf,LSTM,1.0,128,0.2,1.2236788377822794,steps
+1,online,GRU hidden,rbf,GRU,1.0,64,1.0,1.1845316796961682,steps
+1,online,GRU hidden,rbf,QLSTM,1.0,32,0.2,1.2656035343120602,steps
+1,online,GRU hidden,rbf,QuLTSF,1.0,32,1.0,1.5741847963658289,steps
+1,online,GRU hidden,rbf,Ridge,1.0,128,1.0,1.189687765381521,steps
+1,online,GRU hidden,rbf,QRC,1.0,64,1.0,1.1383631361792677,steps
+1,online,Learned top-k,indexer + rbf,LSTM,0.75,128,0.2,1.2447909132872617,steps
+1,online,Learned top-k,indexer + rbf,GRU,0.5,128,0.2,1.2315393168538333,steps
+1,online,Learned top-k,indexer + rbf,QLSTM,1.0,128,0.2,1.3277430276405278,steps
+1,online,Learned top-k,indexer + rbf,QuLTSF,0.5,128,0.05,1.6243877524913082,steps
+1,online,Learned top-k,indexer + rbf,Ridge,0.0,8,0.05,1.202903645795591,steps
+1,online,Learned top-k,indexer + rbf,QRC,0.5,128,0.2,1.1921772259037446,steps
+1,fixed,recent,recency,LSTM,0.0,8,,1.255009489463026,steps
+1,fixed,recent,recency,GRU,0.25,16,,1.2434424209444133,steps
+1,fixed,recent,recency,QLSTM,0.25,128,,1.3591784250763483,steps
+1,fixed,recent,recency,QuLTSF,0.0,8,,1.7044954302870803,steps
+1,fixed,recent,recency,Ridge,0.0,8,,1.202903645795591,steps
+1,fixed,recent,recency,QRC,0.5,128,,1.204842214345324,steps
+1,fixed,Observation window,rbf,LSTM,1.0,64,1.0,1.2465057982255108,steps
+1,fixed,Observation window,rbf,GRU,1.0,64,0.2,1.2085894643223407,steps
+1,fixed,Observation window,rbf,QLSTM,1.0,64,0.2,1.3389249268797345,steps
+1,fixed,Observation window,rbf,QuLTSF,1.0,16,0.2,1.5350603449052527,steps
+1,fixed,Observation window,rbf,Ridge,1.0,64,1.0,1.1857076987895796,steps
+1,fixed,Observation window,rbf,QRC,1.0,64,0.2,1.1616657987846104,steps
+1,fixed,GRU hidden,rbf,LSTM,1.0,32,0.2,1.1967158592865925,steps
+1,fixed,GRU hidden,rbf,GRU,1.0,32,1.0,1.180915792452633,steps
+1,fixed,GRU hidden,rbf,QLSTM,0.75,32,0.05,1.2411047027227515,steps
+1,fixed,GRU hidden,rbf,QuLTSF,0.75,32,0.05,1.5806047674004757,steps
+1,fixed,GRU hidden,rbf,Ridge,0.25,32,0.05,1.191479707890213,steps
+1,fixed,GRU hidden,rbf,QRC,1.0,32,1.0,1.1414244966556037,steps
+1,fixed,Learned top-k,indexer + rbf,LSTM,0.5,64,0.05,1.2234441657247597,steps
+1,fixed,Learned top-k,indexer + rbf,GRU,0.5,64,0.05,1.1993452551312151,steps
+1,fixed,Learned top-k,indexer + rbf,QLSTM,0.75,128,0.05,1.2855138173692473,steps
+1,fixed,Learned top-k,indexer + rbf,QuLTSF,0.75,128,0.05,1.6091877628680846,steps
+1,fixed,Learned top-k,indexer + rbf,Ridge,0.25,32,0.05,1.1923294886154987,steps
+1,fixed,Learned top-k,indexer + rbf,QRC,0.5,64,0.05,1.1691431761564244,steps

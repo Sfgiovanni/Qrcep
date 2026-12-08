@@ -1,0 +1,49 @@
+dataset,seed,horizon,method,scenario,temperature,decay_rate,spci_min_leaf,validation_winkler
+heteroscedastic-ar,11,1,NexCP,main,0.1,0.999,,6.629803129718535
+heteroscedastic-ar,11,1,NexCP,main,0.1,0.99,,6.877299765735431
+heteroscedastic-ar,11,1,NexCP,main,0.1,0.95,,7.162745409842598
+heteroscedastic-ar,11,1,NexCP,main,0.1,0.9,,inf
+heteroscedastic-ar,11,1,SPCI,main,0.1,0.99,5.0,8.53016226600339
+heteroscedastic-ar,11,1,SPCI,main,0.1,0.99,10.0,7.823580373151066
+heteroscedastic-ar,11,1,SPCI,main,0.1,0.99,20.0,7.991203496155761
+heteroscedastic-ar,11,1,SPCI,main,0.1,0.99,30.0,7.228939731636483
+heteroscedastic-ar,11,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,6.383708692152554
+heteroscedastic-ar,11,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,6.543599832157536
+heteroscedastic-ar,11,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,6.642674014874493
+heteroscedastic-ar,11,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,6.902484579202534
+heteroscedastic-ar,11,1,QResCP fidelity,main,0.05,0.99,,5.51124636210877
+heteroscedastic-ar,11,1,QResCP fidelity,main,0.1,0.99,,5.328048457002241
+heteroscedastic-ar,11,1,QResCP fidelity,main,0.25,0.99,,5.783569621599781
+heteroscedastic-ar,11,1,QResCP fidelity,main,1.0,0.99,,6.431955383150703
+heteroscedastic-ar,22,1,NexCP,main,0.1,0.999,,3.9993070989628436
+heteroscedastic-ar,22,1,NexCP,main,0.1,0.99,,3.9668525625234805
+heteroscedastic-ar,22,1,NexCP,main,0.1,0.95,,3.9912119845837135
+heteroscedastic-ar,22,1,NexCP,main,0.1,0.9,,inf
+heteroscedastic-ar,22,1,SPCI,main,0.1,0.99,5.0,6.406952748338032
+heteroscedastic-ar,22,1,SPCI,main,0.1,0.99,10.0,5.339914443550573
+heteroscedastic-ar,22,1,SPCI,main,0.1,0.99,20.0,5.099404706125044
+heteroscedastic-ar,22,1,SPCI,main,0.1,0.99,30.0,5.024227053600272
+heteroscedastic-ar,22,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,4.411357902329584
+heteroscedastic-ar,22,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,4.409673198196597
+heteroscedastic-ar,22,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,4.439806051713191
+heteroscedastic-ar,22,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,4.3747986310162235
+heteroscedastic-ar,22,1,QResCP fidelity,main,0.05,0.99,,3.867850862722945
+heteroscedastic-ar,22,1,QResCP fidelity,main,0.1,0.99,,4.2395822679942
+heteroscedastic-ar,22,1,QResCP fidelity,main,0.25,0.99,,4.211257856940483
+heteroscedastic-ar,22,1,QResCP fidelity,main,1.0,0.99,,4.451286483846985
+heteroscedastic-ar,33,1,NexCP,main,0.1,0.999,,5.325043558161471
+heteroscedastic-ar,33,1,NexCP,main,0.1,0.99,,5.3222599389911505
+heteroscedastic-ar,33,1,NexCP,main,0.1,0.95,,5.010996880151197
+heteroscedastic-ar,33,1,NexCP,main,0.1,0.9,,inf
+heteroscedastic-ar,33,1,SPCI,main,0.1,0.99,5.0,7.316165832604739
+heteroscedastic-ar,33,1,SPCI,main,0.1,0.99,10.0,6.435774509369415
+heteroscedastic-ar,33,1,SPCI,main,0.1,0.99,20.0,6.853536811600487
+heteroscedastic-ar,33,1,SPCI,main,0.1,0.99,30.0,6.614813464252381
+heteroscedastic-ar,33,1,QResCP Hilbert-Schmidt,main,0.05,0.99,,5.442030431742579
+heteroscedastic-ar,33,1,QResCP Hilbert-Schmidt,main,0.1,0.99,,5.741869734599812
+heteroscedastic-ar,33,1,QResCP Hilbert-Schmidt,main,0.25,0.99,,5.985459776719806
+heteroscedastic-ar,33,1,QResCP Hilbert-Schmidt,main,1.0,0.99,,6.275683494367614
+heteroscedastic-ar,33,1,QResCP fidelity,main,0.05,0.99,,5.166580411001269
+heteroscedastic-ar,33,1,QResCP fidelity,main,0.1,0.99,,5.381631126952402
+heteroscedastic-ar,33,1,QResCP fidelity,main,0.25,0.99,,5.56949066865891
+heteroscedastic-ar,33,1,QResCP fidelity,main,1.0,0.99,,6.031054636103441

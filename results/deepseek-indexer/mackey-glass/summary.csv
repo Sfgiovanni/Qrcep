@@ -1,0 +1,73 @@
+model,memory,horizon,horizon_unit,representation,similarity,rmse,nrmse,dataset
+GRU,fixed,1,steps,GRU hidden,rbf,0.007807972075674949,0.035335279137752536,mackey-glass
+GRU,fixed,1,steps,Learned top-k,indexer + rbf,0.008805708187072438,0.039818385402576484,mackey-glass
+GRU,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,0.009757312851133723,0.044125173403369605,mackey-glass
+GRU,fixed,1,steps,Observation window,rbf,0.0067497038499105535,0.030565226511612576,mackey-glass
+GRU,fixed,1,steps,none,none,0.009400310547005344,0.042497140172964194,mackey-glass
+GRU,fixed,1,steps,recent,recency,0.009111524690205155,0.04118626347561438,mackey-glass
+GRU,online,1,steps,GRU hidden,rbf,0.007157709126942867,0.03235656581838405,mackey-glass
+GRU,online,1,steps,Learned top-k,indexer + rbf,0.00895014964136741,0.04045392900103938,mackey-glass
+GRU,online,1,steps,"Learned top-k, matched settings",indexer + rbf,0.011198844791984588,0.05067163932505565,mackey-glass
+GRU,online,1,steps,Observation window,rbf,0.004741298590440104,0.021436064636777052,mackey-glass
+GRU,online,1,steps,none,none,0.009400310547005344,0.042497140172964194,mackey-glass
+GRU,online,1,steps,recent,recency,0.009158974905493748,0.041398330520717126,mackey-glass
+LSTM,fixed,1,steps,GRU hidden,rbf,0.013298833728052123,0.060127277421717334,mackey-glass
+LSTM,fixed,1,steps,Learned top-k,indexer + rbf,0.01754506065351795,0.07930948507126494,mackey-glass
+LSTM,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,0.023904089759461667,0.10804095137806707,mackey-glass
+LSTM,fixed,1,steps,Observation window,rbf,0.012048449503936331,0.054585517847940274,mackey-glass
+LSTM,fixed,1,steps,none,none,0.021449157712354772,0.09694183281812396,mackey-glass
+LSTM,fixed,1,steps,recent,recency,0.021060035818892656,0.09518614046427164,mackey-glass
+LSTM,online,1,steps,GRU hidden,rbf,0.012519245907530905,0.05653525112632796,mackey-glass
+LSTM,online,1,steps,Learned top-k,indexer + rbf,0.019972976977598762,0.09028394015585871,mackey-glass
+LSTM,online,1,steps,"Learned top-k, matched settings",indexer + rbf,0.025186055372249234,0.11380653385779875,mackey-glass
+LSTM,online,1,steps,Observation window,rbf,0.008423628531026423,0.038069848807679746,mackey-glass
+LSTM,online,1,steps,none,none,0.021449157712354772,0.09694183281812396,mackey-glass
+LSTM,online,1,steps,recent,recency,0.020013781575243073,0.09045671783687435,mackey-glass
+QLSTM,fixed,1,steps,GRU hidden,rbf,0.012487321516925463,0.056424436624479574,mackey-glass
+QLSTM,fixed,1,steps,Learned top-k,indexer + rbf,0.015338950430565344,0.06930315148597255,mackey-glass
+QLSTM,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,0.019534389876297287,0.08837915874199391,mackey-glass
+QLSTM,fixed,1,steps,Observation window,rbf,0.012176730110998726,0.05509127388874447,mackey-glass
+QLSTM,fixed,1,steps,none,none,0.016934691740488745,0.0765106796038372,mackey-glass
+QLSTM,fixed,1,steps,recent,recency,0.016961017043371596,0.07663126210336589,mackey-glass
+QLSTM,online,1,steps,GRU hidden,rbf,0.011784015061904704,0.05322682663928091,mackey-glass
+QLSTM,online,1,steps,Learned top-k,indexer + rbf,0.015803690380813033,0.07142363547451681,mackey-glass
+QLSTM,online,1,steps,"Learned top-k, matched settings",indexer + rbf,0.021840713244734633,0.09889665154859367,mackey-glass
+QLSTM,online,1,steps,Observation window,rbf,0.008411563519577947,0.03802468731831637,mackey-glass
+QLSTM,online,1,steps,none,none,0.016934691740488745,0.0765106796038372,mackey-glass
+QLSTM,online,1,steps,recent,recency,0.016773929673831907,0.0757812395392236,mackey-glass
+QRC,fixed,1,steps,GRU hidden,rbf,0.015012420525161774,0.06785564384062272,mackey-glass
+QRC,fixed,1,steps,Learned top-k,indexer + rbf,0.02683057601899472,0.12120305711279346,mackey-glass
+QRC,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,0.05692716007680149,0.25713309336637735,mackey-glass
+QRC,fixed,1,steps,Observation window,rbf,0.024578394567981384,0.11129721791356377,mackey-glass
+QRC,fixed,1,steps,none,none,0.0473361547617368,0.21401786392468056,mackey-glass
+QRC,fixed,1,steps,recent,recency,0.0473361547617368,0.21401786392468056,mackey-glass
+QRC,online,1,steps,GRU hidden,rbf,0.011486478086747775,0.05191928697136789,mackey-glass
+QRC,online,1,steps,Learned top-k,indexer + rbf,0.03613302819281423,0.16361540965321597,mackey-glass
+QRC,online,1,steps,"Learned top-k, matched settings",indexer + rbf,0.09447423469471754,0.42638831222790036,mackey-glass
+QRC,online,1,steps,Observation window,rbf,0.01641933540360528,0.07424428203198252,mackey-glass
+QRC,online,1,steps,none,none,0.0473361547617368,0.21401786392468056,mackey-glass
+QRC,online,1,steps,recent,recency,0.04590083799353931,0.2075421900067025,mackey-glass
+QuLTSF,fixed,1,steps,GRU hidden,rbf,0.017861364189438702,0.08079845770306175,mackey-glass
+QuLTSF,fixed,1,steps,Learned top-k,indexer + rbf,0.020813241839406832,0.09409270967058136,mackey-glass
+QuLTSF,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,0.03167965563565455,0.1431045022433558,mackey-glass
+QuLTSF,fixed,1,steps,Observation window,rbf,0.017976151674232624,0.08132923034010554,mackey-glass
+QuLTSF,fixed,1,steps,none,none,0.02573358221569183,0.11619332897051173,mackey-glass
+QuLTSF,fixed,1,steps,recent,recency,0.025718251347078332,0.11614210707864235,mackey-glass
+QuLTSF,online,1,steps,GRU hidden,rbf,0.015236494043635676,0.06885832470473562,mackey-glass
+QuLTSF,online,1,steps,Learned top-k,indexer + rbf,0.021056629622989962,0.09515029414637131,mackey-glass
+QuLTSF,online,1,steps,"Learned top-k, matched settings",indexer + rbf,0.04965663566124756,0.2244605352881158,mackey-glass
+QuLTSF,online,1,steps,Observation window,rbf,0.011765604408206403,0.053197092861147675,mackey-glass
+QuLTSF,online,1,steps,none,none,0.02573358221569183,0.11619332897051173,mackey-glass
+QuLTSF,online,1,steps,recent,recency,0.020908067836519478,0.09448085762114555,mackey-glass
+Ridge,fixed,1,steps,GRU hidden,rbf,0.006243153964343874,0.028258507675512728,mackey-glass
+Ridge,fixed,1,steps,Learned top-k,indexer + rbf,0.007006839272920076,0.03170949322767692,mackey-glass
+Ridge,fixed,1,steps,"Learned top-k, matched settings",indexer + rbf,0.00847574575765535,0.038336712558625065,mackey-glass
+Ridge,fixed,1,steps,Observation window,rbf,0.004878363487138135,0.02208423174733208,mackey-glass
+Ridge,fixed,1,steps,none,none,0.007409753579315766,0.033508900956746364,mackey-glass
+Ridge,fixed,1,steps,recent,recency,0.0074102613267974056,0.0335112125609091,mackey-glass
+Ridge,online,1,steps,GRU hidden,rbf,0.005710557740751969,0.02580546004801863,mackey-glass
+Ridge,online,1,steps,Learned top-k,indexer + rbf,0.007049732390256676,0.03188161851586462,mackey-glass
+Ridge,online,1,steps,"Learned top-k, matched settings",indexer + rbf,0.008569668243162291,0.038764985829762746,mackey-glass
+Ridge,online,1,steps,Observation window,rbf,0.003591354066224606,0.01623556011269495,mackey-glass
+Ridge,online,1,steps,none,none,0.007409753579315766,0.033508900956746364,mackey-glass
+Ridge,online,1,steps,recent,recency,0.007308291180407007,0.033051716740456746,mackey-glass

@@ -1,0 +1,60 @@
+{
+  "dataset": "glucose",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    5,
+    30,
+    60
+  ],
+  "horizon_unit": "min",
+  "lookback": 12,
+  "memory_size": 576,
+  "development": [
+    "Dexcom_001",
+    "Dexcom_003",
+    "Dexcom_004"
+  ],
+  "test": [
+    "Dexcom_005",
+    "Dexcom_006",
+    "Dexcom_008",
+    "Dexcom_009"
+  ],
+  "indexer": {
+    "heads": 4,
+    "head_size": 8,
+    "epochs": 12,
+    "query_cap_per_record_and_seed": 32,
+    "candidate_cap": 64,
+    "training_target_fraction": [
+      0.5,
+      0.65
+    ],
+    "parameters": 896,
+    "training": [
+      {
+        "horizon": 5,
+        "queries": 288,
+        "first_loss": 4.156807899475098,
+        "last_loss": 4.143696837955051
+      },
+      {
+        "horizon": 30,
+        "queries": 288,
+        "first_loss": 4.15877299838596,
+        "last_loss": 4.157485008239746
+      },
+      {
+        "horizon": 60,
+        "queries": 288,
+        "first_loss": 4.158898618486193,
+        "last_loss": 4.15823851691352
+      }
+    ]
+  }
+}

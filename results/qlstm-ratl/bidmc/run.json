@@ -1,0 +1,43 @@
+{
+  "dataset": "bidmc",
+  "development": [
+    "bidmc_37_Numerics",
+    "bidmc_40_Numerics",
+    "bidmc_22_Numerics",
+    "bidmc_02_Numerics",
+    "bidmc_03_Numerics",
+    "bidmc_01_Numerics",
+    "bidmc_34_Numerics",
+    "bidmc_46_Numerics"
+  ],
+  "test": [
+    "bidmc_29_Numerics",
+    "bidmc_45_Numerics",
+    "bidmc_07_Numerics",
+    "bidmc_14_Numerics",
+    "bidmc_48_Numerics",
+    "bidmc_26_Numerics",
+    "bidmc_12_Numerics",
+    "bidmc_36_Numerics"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    1,
+    10,
+    30
+  ],
+  "horizon_column": "horizon_s",
+  "units": "breaths/min",
+  "memory_labels": 200,
+  "lookback": 12,
+  "epochs": 12,
+  "training_windows": 1208,
+  "batch_size": 100,
+  "device": "cpu",
+  "qubits_per_circuit": 3,
+  "circuits_per_cell": 4
+}
