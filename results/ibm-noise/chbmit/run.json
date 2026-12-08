@@ -1,0 +1,66 @@
+{
+  "dataset": "chbmit",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    3.90625,
+    31.25,
+    125.0
+  ],
+  "horizon_unit": "ms",
+  "lookback": 12,
+  "memory_size": 512,
+  "development": [
+    "chb17",
+    "chb15",
+    "chb08",
+    "chb02",
+    "chb03",
+    "chb01",
+    "chb11",
+    "chb22",
+    "chb10"
+  ],
+  "test": [
+    "chb19",
+    "chb18",
+    "chb04",
+    "chb07",
+    "chb23",
+    "chb09",
+    "chb20",
+    "chb05",
+    "chb13"
+  ],
+  "backend": "fake_sherbrooke",
+  "calibration": "2025-02-26T14:43:10-05:00",
+  "physical_qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "shots_per_observable": 1024,
+  "matched_reference": "ideal_exact",
+  "conditions": [
+    "ideal_exact",
+    "ideal_shots",
+    "ibm_exact",
+    "ibm_shots"
+  ],
+  "qiskit_versions": {
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-ibm-runtime": "0.52.1"
+  }
+}

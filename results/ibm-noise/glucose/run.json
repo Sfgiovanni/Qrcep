@@ -1,0 +1,55 @@
+{
+  "dataset": "glucose",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "epochs": 12,
+  "horizons": [
+    5,
+    30,
+    60
+  ],
+  "horizon_unit": "min",
+  "lookback": 12,
+  "memory_size": 576,
+  "development": [
+    "Dexcom_001",
+    "Dexcom_003",
+    "Dexcom_004"
+  ],
+  "test": [
+    "Dexcom_005",
+    "Dexcom_006",
+    "Dexcom_008",
+    "Dexcom_009"
+  ],
+  "backend": "fake_sherbrooke",
+  "calibration": "2025-02-26T14:43:10-05:00",
+  "physical_qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "shots_per_observable": 1024,
+  "matched_reference": "ideal_exact",
+  "conditions": [
+    "ideal_exact",
+    "ideal_shots",
+    "ibm_exact",
+    "ibm_shots"
+  ],
+  "qiskit_versions": {
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-ibm-runtime": "0.52.1"
+  }
+}

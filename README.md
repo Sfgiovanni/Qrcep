@@ -996,3 +996,42 @@ python delayed_cue_experiments.py --report results/delayed-cue
 [Results by delay and condition](results/delayed-cue/summary.csv) ·
 [Paired NRMSE contrasts](results/delayed-cue/paired_intervals.csv) ·
 [Figure](results/delayed-cue/delayed_cue.pdf)
+
+### FakeSherbrooke noise and finite-shot retrieval
+
+The four physiological cohorts use the original splits, model seeds, point
+forecasts and causal archives. RBF similarity acts on the Pauli-Z keys.
+The four conditions cross ideal versus calibrated device noise with exact
+expectations versus 1,024 measurements per observable. For QLSTM, the
+estimated expectations also feed the recurrence. For QRC, noise in the
+compiled evolution accumulates throughout the reservoir trajectory.
+
+The noise model uses the archived IBM FakeSherbrooke calibration, with
+native-gate errors, relaxation during gates, and measurement errors.
+Each circuit is compiled to a connected subset of the first ten physical
+qubits. State preparation is idealized in all architectures. The QRC
+input replacement channel is also idealized. The simulation samples
+separate measurement batches for each Pauli-Z observable, so the shot
+count applies per observable. The reported field of study is retrieval
+with Pauli-Z keys and frozen point forecasts.
+
+The primary comparison uses the same correction settings selected with
+the ideal exact readout. A second analysis retunes the settings on
+validation for each simulation condition. Paired bootstrap intervals
+resample participants within each dataset and give equal weight to all
+four datasets. The run manifests record the backend calibration date,
+package versions, shot budget, and compiled gate counts.
+
+```bash
+python -m pip install qiskit==2.6.3 qiskit-aer==0.18.4 qiskit-ibm-runtime==0.52.1
+for dataset in glucose ptb-xl bidmc chbmit; do
+  python ibm_noise_experiments.py --dataset "$dataset" --bundles /tmp/qrescp-qlstm \
+    --output "results/ibm-noise/$dataset"
+done
+python ibm_noise_experiments.py --report results/ibm-noise
+```
+
+[NRMSE by condition](results/ibm-noise/comparison.csv) ·
+[Paired contrasts](results/ibm-noise/paired_intervals.csv) ·
+[Neighbor overlap](results/ibm-noise/neighbor_summary.csv) ·
+[Figure](results/ibm-noise/ibm_noise.pdf)
