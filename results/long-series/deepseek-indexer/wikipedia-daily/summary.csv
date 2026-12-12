@@ -1,0 +1,217 @@
+model,horizon,memory,representation,similarity,rmse,nrmse,dataset
+GRU,1,fixed,GRU hidden,rbf,2.5449833269610562,1.40322040416722,wikipedia-daily
+GRU,1,fixed,Learned top-k,indexer + rbf,2.4927554384460255,1.5420099508251102,wikipedia-daily
+GRU,1,fixed,"Learned top-k, matched settings",indexer + rbf,3.0715962600643842,2.3581174291485256,wikipedia-daily
+GRU,1,fixed,Observation window,rbf,2.5314817644322423,1.5480938729311375,wikipedia-daily
+GRU,1,fixed,none,none,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,fixed,recent,recency,4.199535847334473,3.801231577443133,wikipedia-daily
+GRU,1,online,GRU hidden,rbf,2.491671846742574,1.2955098983492659,wikipedia-daily
+GRU,1,online,Learned top-k,indexer + rbf,2.5176947506721774,1.3818698303766475,wikipedia-daily
+GRU,1,online,"Learned top-k, matched settings",indexer + rbf,2.882729714892119,1.7942438061899664,wikipedia-daily
+GRU,1,online,Observation window,rbf,2.345567609986459,1.3007096350829028,wikipedia-daily
+GRU,1,online,none,none,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,online,recent,recency,2.07632734744188,0.9634625954989422,wikipedia-daily
+GRU,7,fixed,GRU hidden,rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,Learned top-k,indexer + rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,"Learned top-k, matched settings",indexer + rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,Observation window,rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,none,none,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,recent,recency,3.130353827188041,2.805554504417822,wikipedia-daily
+GRU,7,online,GRU hidden,rbf,2.9363858637932685,1.852509718181901,wikipedia-daily
+GRU,7,online,Learned top-k,indexer + rbf,3.51067602209225,2.396557684386865,wikipedia-daily
+GRU,7,online,"Learned top-k, matched settings",indexer + rbf,2.931336229092462,1.8935886157388226,wikipedia-daily
+GRU,7,online,Observation window,rbf,3.0324315179456645,1.9547205201670532,wikipedia-daily
+GRU,7,online,none,none,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,online,recent,recency,2.241718823414842,1.1981850985910445,wikipedia-daily
+GRU,14,fixed,GRU hidden,rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,Learned top-k,indexer + rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,"Learned top-k, matched settings",indexer + rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,Observation window,rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,none,none,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,recent,recency,3.1994925249656196,3.0962504320078676,wikipedia-daily
+GRU,14,online,GRU hidden,rbf,2.700568008517047,2.2506456664203442,wikipedia-daily
+GRU,14,online,Learned top-k,indexer + rbf,2.6807263560529684,2.2505641255354134,wikipedia-daily
+GRU,14,online,"Learned top-k, matched settings",indexer + rbf,2.6807263560529684,2.2505641255354134,wikipedia-daily
+GRU,14,online,Observation window,rbf,3.2368946959796676,2.3824367192407214,wikipedia-daily
+GRU,14,online,none,none,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,online,recent,recency,2.3364778365375973,1.4253442000694403,wikipedia-daily
+LSTM,1,fixed,GRU hidden,rbf,2.1820547719381014,1.381578218884728,wikipedia-daily
+LSTM,1,fixed,Learned top-k,indexer + rbf,2.091856998636949,1.3387552549751451,wikipedia-daily
+LSTM,1,fixed,"Learned top-k, matched settings",indexer + rbf,2.2248938725652923,1.4837765405143064,wikipedia-daily
+LSTM,1,fixed,Observation window,rbf,2.0389360557067278,1.272358644258197,wikipedia-daily
+LSTM,1,fixed,none,none,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,fixed,recent,recency,2.0517903390667978,1.2919495824718725,wikipedia-daily
+LSTM,1,online,GRU hidden,rbf,2.7393413115235035,1.689909418519738,wikipedia-daily
+LSTM,1,online,Learned top-k,indexer + rbf,2.282198718632535,1.2990165596288747,wikipedia-daily
+LSTM,1,online,"Learned top-k, matched settings",indexer + rbf,4.114192766345565,3.992098794540059,wikipedia-daily
+LSTM,1,online,Observation window,rbf,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,online,none,none,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,online,recent,recency,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,7,fixed,GRU hidden,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,Learned top-k,indexer + rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,"Learned top-k, matched settings",indexer + rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,Observation window,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,none,none,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,recent,recency,2.8241139632833625,1.8029445545959384,wikipedia-daily
+LSTM,7,online,GRU hidden,rbf,4.267926532555394,2.7006737445960476,wikipedia-daily
+LSTM,7,online,Learned top-k,indexer + rbf,3.959642968084324,2.434896374417436,wikipedia-daily
+LSTM,7,online,"Learned top-k, matched settings",indexer + rbf,3.6612389669307293,2.623330060741553,wikipedia-daily
+LSTM,7,online,Observation window,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,online,none,none,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,online,recent,recency,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,14,fixed,GRU hidden,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,Learned top-k,indexer + rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,"Learned top-k, matched settings",indexer + rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,Observation window,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,none,none,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,recent,recency,2.9344713757282754,2.1156398988164438,wikipedia-daily
+LSTM,14,online,GRU hidden,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,Learned top-k,indexer + rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,"Learned top-k, matched settings",indexer + rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,Observation window,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,none,none,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,recent,recency,2.855744891810056,2.156001364949262,wikipedia-daily
+QLSTM,1,fixed,GRU hidden,rbf,2.1906725197362826,1.3860590151177261,wikipedia-daily
+QLSTM,1,fixed,Learned top-k,indexer + rbf,2.100041758038048,1.339628954408142,wikipedia-daily
+QLSTM,1,fixed,"Learned top-k, matched settings",indexer + rbf,2.233494638242263,1.4869240875271024,wikipedia-daily
+QLSTM,1,fixed,Observation window,rbf,2.047330095449634,1.2724849671850944,wikipedia-daily
+QLSTM,1,fixed,none,none,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,fixed,recent,recency,2.059367505471381,1.2949282907895532,wikipedia-daily
+QLSTM,1,online,GRU hidden,rbf,2.7446968544980086,1.6961713881965372,wikipedia-daily
+QLSTM,1,online,Learned top-k,indexer + rbf,2.2880061951584634,1.2988541257533048,wikipedia-daily
+QLSTM,1,online,"Learned top-k, matched settings",indexer + rbf,4.1243003939801035,4.0075531942521945,wikipedia-daily
+QLSTM,1,online,Observation window,rbf,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,online,none,none,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,online,recent,recency,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,7,fixed,GRU hidden,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,Learned top-k,indexer + rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,"Learned top-k, matched settings",indexer + rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,Observation window,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,none,none,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,recent,recency,2.835929499336709,1.834608768549837,wikipedia-daily
+QLSTM,7,online,GRU hidden,rbf,4.276283649892706,2.7441759072264653,wikipedia-daily
+QLSTM,7,online,Learned top-k,indexer + rbf,3.9686204875900737,2.476816063253668,wikipedia-daily
+QLSTM,7,online,"Learned top-k, matched settings",indexer + rbf,3.669555400343594,2.648949848984193,wikipedia-daily
+QLSTM,7,online,Observation window,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,online,none,none,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,online,recent,recency,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,14,fixed,GRU hidden,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,Learned top-k,indexer + rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,"Learned top-k, matched settings",indexer + rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,Observation window,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,none,none,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,recent,recency,2.9479268304721935,2.189374896859497,wikipedia-daily
+QLSTM,14,online,GRU hidden,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,Learned top-k,indexer + rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,"Learned top-k, matched settings",indexer + rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,Observation window,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,none,none,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,recent,recency,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QRC,1,fixed,GRU hidden,rbf,2.8212851835574253,1.9550381059574269,wikipedia-daily
+QRC,1,fixed,Learned top-k,indexer + rbf,2.629934262865792,2.137830345887869,wikipedia-daily
+QRC,1,fixed,"Learned top-k, matched settings",indexer + rbf,3.6220959075578216,3.6026470338276506,wikipedia-daily
+QRC,1,fixed,Observation window,rbf,2.655109944522157,2.0428904596119395,wikipedia-daily
+QRC,1,fixed,none,none,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,fixed,recent,recency,3.1011502118111,2.975449446946893,wikipedia-daily
+QRC,1,online,GRU hidden,rbf,2.5356813272519565,1.4599489192900579,wikipedia-daily
+QRC,1,online,Learned top-k,indexer + rbf,2.5712130796160717,1.6270186851910171,wikipedia-daily
+QRC,1,online,"Learned top-k, matched settings",indexer + rbf,2.9871877473676047,2.1318668395956815,wikipedia-daily
+QRC,1,online,Observation window,rbf,2.5056952239176074,1.51374278430282,wikipedia-daily
+QRC,1,online,none,none,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,online,recent,recency,2.145827450090016,1.2299272650633073,wikipedia-daily
+QRC,7,fixed,GRU hidden,rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,Learned top-k,indexer + rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,"Learned top-k, matched settings",indexer + rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,Observation window,rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,none,none,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,recent,recency,3.1966673389254976,3.355064840422483,wikipedia-daily
+QRC,7,online,GRU hidden,rbf,2.956252066721966,2.082223522179943,wikipedia-daily
+QRC,7,online,Learned top-k,indexer + rbf,2.9542157904806174,2.141809020262206,wikipedia-daily
+QRC,7,online,"Learned top-k, matched settings",indexer + rbf,2.9542157904806174,2.141809020262206,wikipedia-daily
+QRC,7,online,Observation window,rbf,3.05140620347657,2.167292595223306,wikipedia-daily
+QRC,7,online,none,none,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,online,recent,recency,2.2588143836652117,1.3878362962960458,wikipedia-daily
+QRC,14,fixed,GRU hidden,rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,Learned top-k,indexer + rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,"Learned top-k, matched settings",indexer + rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,Observation window,rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,none,none,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,recent,recency,3.2550590948291607,3.7022614792054824,wikipedia-daily
+QRC,14,online,GRU hidden,rbf,2.7400323889908527,2.5929104205341744,wikipedia-daily
+QRC,14,online,Learned top-k,indexer + rbf,2.719592541705215,2.602543716537329,wikipedia-daily
+QRC,14,online,"Learned top-k, matched settings",indexer + rbf,2.719592541705215,2.602543716537329,wikipedia-daily
+QRC,14,online,Observation window,rbf,3.257853612000844,2.601061336605933,wikipedia-daily
+QRC,14,online,none,none,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,online,recent,recency,2.3527276339204213,1.5826346494465375,wikipedia-daily
+QuLTSF,1,fixed,GRU hidden,rbf,2.792626411222393,1.5959287786475536,wikipedia-daily
+QuLTSF,1,fixed,Learned top-k,indexer + rbf,2.5858321244752283,1.6619617600110894,wikipedia-daily
+QuLTSF,1,fixed,"Learned top-k, matched settings",indexer + rbf,3.5940435317732518,3.1868565648248017,wikipedia-daily
+QuLTSF,1,fixed,Observation window,rbf,2.6135948888726106,1.6204802748934657,wikipedia-daily
+QuLTSF,1,fixed,none,none,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,fixed,recent,recency,3.0632904044534244,2.577005052931631,wikipedia-daily
+QuLTSF,1,online,GRU hidden,rbf,2.526914852532621,1.3329713177218638,wikipedia-daily
+QuLTSF,1,online,Learned top-k,indexer + rbf,2.5580961328065657,1.4334262800279012,wikipedia-daily
+QuLTSF,1,online,"Learned top-k, matched settings",indexer + rbf,2.9683583119865844,1.9262480846935446,wikipedia-daily
+QuLTSF,1,online,Observation window,rbf,2.4909486408240613,1.392517084471123,wikipedia-daily
+QuLTSF,1,online,none,none,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,online,recent,recency,2.1210249914226917,1.0111745375298051,wikipedia-daily
+QuLTSF,7,fixed,GRU hidden,rbf,2.35766450285147,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,Learned top-k,indexer + rbf,2.35766450285147,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,"Learned top-k, matched settings",indexer + rbf,2.35766450285147,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,Observation window,rbf,2.35766450285147,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,none,none,2.35766450285147,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,recent,recency,3.1471346116040912,2.7944194487833887,wikipedia-daily
+QuLTSF,7,online,GRU hidden,rbf,2.9413918068786744,1.822903932057335,wikipedia-daily
+QuLTSF,7,online,Learned top-k,indexer + rbf,2.937826296100978,1.864999754778507,wikipedia-daily
+QuLTSF,7,online,"Learned top-k, matched settings",indexer + rbf,2.937826296100978,1.864999754778507,wikipedia-daily
+QuLTSF,7,online,Observation window,rbf,3.035385173273793,1.925688408016129,wikipedia-daily
+QuLTSF,7,online,none,none,2.35766450285147,1.7306177674810308,wikipedia-daily
+QuLTSF,7,online,recent,recency,2.248567861953278,1.1824076061121678,wikipedia-daily
+QuLTSF,14,fixed,GRU hidden,rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,Learned top-k,indexer + rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,"Learned top-k, matched settings",indexer + rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,Observation window,rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,none,none,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,recent,recency,3.1877740521467834,3.0116738429502554,wikipedia-daily
+QuLTSF,14,online,GRU hidden,rbf,2.69178917163891,2.104403637690099,wikipedia-daily
+QuLTSF,14,online,Learned top-k,indexer + rbf,2.6711130575256363,2.1024748701017817,wikipedia-daily
+QuLTSF,14,online,"Learned top-k, matched settings",indexer + rbf,2.6711130575256363,2.1024748701017817,wikipedia-daily
+QuLTSF,14,online,Observation window,rbf,3.232830402291597,2.317097022779706,wikipedia-daily
+QuLTSF,14,online,none,none,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,online,recent,recency,2.3361753166730623,1.3703688004394936,wikipedia-daily
+Ridge,1,fixed,GRU hidden,rbf,2.2028666844176783,1.3825215705019518,wikipedia-daily
+Ridge,1,fixed,Learned top-k,indexer + rbf,2.1022172143864726,1.3758748166346906,wikipedia-daily
+Ridge,1,fixed,"Learned top-k, matched settings",indexer + rbf,2.2938054214524315,1.601384152678369,wikipedia-daily
+Ridge,1,fixed,Observation window,rbf,2.328122018665292,1.5069560880268684,wikipedia-daily
+Ridge,1,fixed,none,none,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,recent,recency,2.300948963107492,1.5254172521953682,wikipedia-daily
+Ridge,1,online,GRU hidden,rbf,2.3212243581016256,1.2395015961501308,wikipedia-daily
+Ridge,1,online,Learned top-k,indexer + rbf,2.2881367629651006,1.3383409507164445,wikipedia-daily
+Ridge,1,online,"Learned top-k, matched settings",indexer + rbf,2.3514065156593706,1.3330945773133682,wikipedia-daily
+Ridge,1,online,Observation window,rbf,2.220984147574402,1.2657296184381115,wikipedia-daily
+Ridge,1,online,none,none,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,online,recent,recency,2.0825304561871167,1.0799442287437255,wikipedia-daily
+Ridge,7,fixed,GRU hidden,rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,Learned top-k,indexer + rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,"Learned top-k, matched settings",indexer + rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,Observation window,rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,none,none,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,recent,recency,3.007323498298164,2.454510575475762,wikipedia-daily
+Ridge,7,online,GRU hidden,rbf,3.047994225502708,1.9286866119176922,wikipedia-daily
+Ridge,7,online,Learned top-k,indexer + rbf,3.623591542369451,2.5103463291531507,wikipedia-daily
+Ridge,7,online,"Learned top-k, matched settings",indexer + rbf,3.0250705023200926,1.982922496942317,wikipedia-daily
+Ridge,7,online,Observation window,rbf,3.1560520061498036,2.015894097515975,wikipedia-daily
+Ridge,7,online,none,none,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,online,recent,recency,2.3831146481064307,1.3056479577956084,wikipedia-daily
+Ridge,14,fixed,GRU hidden,rbf,2.476755463732353,2.4409310811342917,wikipedia-daily
+Ridge,14,fixed,Learned top-k,indexer + rbf,2.476755463732353,2.4409310811342917,wikipedia-daily
+Ridge,14,fixed,"Learned top-k, matched settings",indexer + rbf,2.476755463732353,2.4409310811342917,wikipedia-daily
+Ridge,14,fixed,Observation window,rbf,2.476755463732353,2.4409310811342917,wikipedia-daily
+Ridge,14,fixed,none,none,2.476755463732353,2.4409310811342917,wikipedia-daily
+Ridge,14,fixed,recent,recency,4.461548869367864,4.366598842366071,wikipedia-daily
+Ridge,14,online,GRU hidden,rbf,2.8001687199173793,2.1823579823615042,wikipedia-daily
+Ridge,14,online,Learned top-k,indexer + rbf,2.7631313861635793,2.1878162397088357,wikipedia-daily
+Ridge,14,online,"Learned top-k, matched settings",indexer + rbf,2.7631313861635793,2.1878162397088357,wikipedia-daily
+Ridge,14,online,Observation window,rbf,3.3567582548486383,2.36890224346435,wikipedia-daily
+Ridge,14,online,none,none,2.476755463732353,2.4409310811342917,wikipedia-daily
+Ridge,14,online,recent,recency,2.5847079816832945,1.5499391388220813,wikipedia-daily

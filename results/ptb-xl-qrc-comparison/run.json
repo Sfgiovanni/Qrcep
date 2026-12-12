@@ -1,6 +1,6 @@
 {
   "dataset": "ptb-xl",
-  "root": "/home/franco/heatmap/data/ptb-xl",
+  "root": "/path/to/ptb-xl",
   "output": null,
   "records": 64,
   "cohort_seed": 2026,

@@ -4,3 +4,19 @@ __pycache__/
 .venv/
 
 .ruff_cache/
+
+# Local credentials, raw inputs, trained weights and generated analysis
+.env
+.env.*
+*.pem
+*.key
+data/
+work/
+build/
+*.npz
+*.pkl
+*.pt
+results/expanded/*/*/metrics.csv*
+results/expanded/*/*/neighbors.csv
+results/long-series/*/*/metrics.csv*
+results/long-series/*/*/neighbors.csv

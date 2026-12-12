@@ -1,0 +1,26 @@
+{
+  "dataset": "bidmc",
+  "test_participants": 42,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    1,
+    10,
+    30
+  ],
+  "horizon_unit": "s",
+  "memory": "online",
+  "neighbors": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "selection": "Vary K alone; freeze gamma and temperature selected on development for each method.",
+  "archive": "results/expanded/similarity-ablation/bidmc",
+  "max_abs_nrmse_delta_at_validation_selected_k": 0.004572303166128888
+}

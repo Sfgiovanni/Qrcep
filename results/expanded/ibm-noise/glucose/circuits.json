@@ -1,0 +1,320 @@
+{
+  "11": {
+    "QRC": [
+      {
+        "configuration": "QuantumConfig(qubits=4, virtual_nodes=2, coupling=1.0, evolution_time=1.0, encoding='amplitude', observables='Z', correlations=False)",
+        "qubits": 4,
+        "depth": 855,
+        "gates": {
+          "rz": 796,
+          "sx": 530,
+          "ecr": 170,
+          "x": 11
+        }
+      },
+      {
+        "configuration": "QuantumConfig(qubits=3, virtual_nodes=2, coupling=1.0, evolution_time=0.5, encoding='amplitude', observables='Z', correlations=False)",
+        "qubits": 3,
+        "depth": 167,
+        "gates": {
+          "rz": 157,
+          "sx": 103,
+          "ecr": 32,
+          "x": 3
+        }
+      }
+    ],
+    "QLSTM": [
+      {
+        "qubits": 3,
+        "depth": 28,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 27,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 28,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 27,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      }
+    ],
+    "QuLTSF": {
+      "qubits": 10,
+      "depth": 322,
+      "gates": {
+        "rz": 555,
+        "sx": 396,
+        "ecr": 170,
+        "x": 6
+      },
+      "logical_to_physical": [
+        3,
+        4,
+        8,
+        6,
+        0,
+        9,
+        1,
+        2,
+        5,
+        7
+      ]
+    }
+  },
+  "22": {
+    "QRC": [
+      {
+        "configuration": "QuantumConfig(qubits=4, virtual_nodes=2, coupling=1.0, evolution_time=1.0, encoding='amplitude', observables='Z', correlations=False)",
+        "qubits": 4,
+        "depth": 852,
+        "gates": {
+          "rz": 792,
+          "sx": 529,
+          "ecr": 170,
+          "x": 12
+        }
+      },
+      {
+        "configuration": "QuantumConfig(qubits=3, virtual_nodes=2, coupling=1.0, evolution_time=0.5, encoding='amplitude', observables='Z', correlations=False)",
+        "qubits": 3,
+        "depth": 143,
+        "gates": {
+          "rz": 132,
+          "sx": 93,
+          "ecr": 30,
+          "x": 2
+        }
+      }
+    ],
+    "QLSTM": [
+      {
+        "qubits": 3,
+        "depth": 28,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 28,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 27,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 27,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      }
+    ],
+    "QuLTSF": {
+      "qubits": 10,
+      "depth": 322,
+      "gates": {
+        "rz": 559,
+        "sx": 398,
+        "ecr": 170,
+        "x": 5
+      },
+      "logical_to_physical": [
+        3,
+        4,
+        8,
+        6,
+        0,
+        9,
+        1,
+        2,
+        5,
+        7
+      ]
+    }
+  },
+  "33": {
+    "QRC": [
+      {
+        "configuration": "QuantumConfig(qubits=4, virtual_nodes=2, coupling=1.0, evolution_time=1.0, encoding='amplitude', observables='Z', correlations=False)",
+        "qubits": 4,
+        "depth": 848,
+        "gates": {
+          "rz": 797,
+          "sx": 528,
+          "ecr": 170,
+          "x": 10
+        }
+      },
+      {
+        "configuration": "QuantumConfig(qubits=3, virtual_nodes=2, coupling=1.0, evolution_time=0.5, encoding='amplitude', observables='Z', correlations=False)",
+        "qubits": 3,
+        "depth": 142,
+        "gates": {
+          "rz": 131,
+          "sx": 92,
+          "ecr": 30,
+          "x": 3
+        }
+      }
+    ],
+    "QLSTM": [
+      {
+        "qubits": 3,
+        "depth": 27,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 27,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 28,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "qubits": 3,
+        "depth": 28,
+        "gates": {
+          "rz": 26,
+          "sx": 20,
+          "ecr": 6
+        },
+        "logical_to_physical": [
+          1,
+          0,
+          2
+        ]
+      }
+    ],
+    "QuLTSF": {
+      "qubits": 10,
+      "depth": 321,
+      "gates": {
+        "rz": 559,
+        "sx": 398,
+        "ecr": 170,
+        "x": 5
+      },
+      "logical_to_physical": [
+        3,
+        4,
+        8,
+        6,
+        0,
+        9,
+        1,
+        2,
+        5,
+        7
+      ]
+    }
+  }
+}

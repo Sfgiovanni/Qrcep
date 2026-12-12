@@ -1,0 +1,26 @@
+{
+  "dataset": "ptb-xl",
+  "test_participants": 1904,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    10,
+    50,
+    100
+  ],
+  "horizon_unit": "ms",
+  "memory": "online",
+  "neighbors": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "selection": "Vary K alone; freeze gamma and temperature selected on development for each method.",
+  "archive": "results/expanded/similarity-ablation/ptb-xl",
+  "max_abs_nrmse_delta_at_validation_selected_k": 4.440892098500626e-16
+}

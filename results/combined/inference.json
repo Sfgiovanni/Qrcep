@@ -1,0 +1,31 @@
+{
+  "datasets": [
+    "glucose",
+    "ptb-xl",
+    "bidmc",
+    "chbmit",
+    "m4-daily",
+    "m5-daily",
+    "wikipedia-daily",
+    "aus-weather"
+  ],
+  "metric": "NRMSE, online memory, validation-selected settings",
+  "unit": "Participant or series, averaged across paired seeds and horizons. Equal dataset weights.",
+  "effect": "Mean reference minus mean corrected NRMSE. Positive values favor correction.",
+  "gain_pct": "100 * effect / mean reference NRMSE",
+  "macro_pct": "Mean of eight within-dataset percentage reductions",
+  "intervals": "Pointwise 95% paired bootstrap within datasets, conditional on these datasets",
+  "bootstrap_draws": 10000,
+  "seed": 20261208,
+  "p_raw": "Two-sided paired sign-flip test of weighted NRMSE differences by participant or series",
+  "monte_carlo_draws": 49999,
+  "exact_threshold": 16,
+  "dataset_effect_p_raw": "Sensitivity: exact sign flips of eight dataset mean NRMSE differences",
+  "dataset_gain_pct_p_raw": "Sensitivity: exact sign flips of eight within-dataset percentage reductions",
+  "adjustment": "Holm by family and analysis. Six gains, six controls. Separate per-dataset families of 48.",
+  "limitations": "Related daily series may be dependent. Dataset tests assume independent, sign-symmetric differences under the null.",
+  "conditions": {
+    "architecture-ablation": "ideal fidelity",
+    "ibm-noise": "simulated FakeSherbrooke Pauli Z with 1024 shots"
+  }
+}

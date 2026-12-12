@@ -1,0 +1,26 @@
+{
+  "dataset": "glucose",
+  "test_participants": 13,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    5,
+    30,
+    60
+  ],
+  "horizon_unit": "min",
+  "memory": "online",
+  "neighbors": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "selection": "Vary K alone; freeze gamma and temperature selected on development for each method.",
+  "archive": "results/expanded/similarity-ablation/glucose",
+  "max_abs_nrmse_delta_at_validation_selected_k": 2.220446049250313e-16
+}

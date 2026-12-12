@@ -1,0 +1,217 @@
+model,horizon,horizon_unit,memory,representation,similarity,rmse,nrmse,dataset
+GRU,1,s,fixed,GRU hidden,rbf,0.45931986345565406,0.48561506654242753,bidmc
+GRU,1,s,fixed,Learned top-k,indexer + rbf,0.4595398061215426,0.48708815024305174,bidmc
+GRU,1,s,fixed,"Learned top-k, matched settings",indexer + rbf,0.45931986345565406,0.48561506654242753,bidmc
+GRU,1,s,fixed,Observation window,rbf,0.4480415794267869,0.46994570438302014,bidmc
+GRU,1,s,fixed,none,none,0.4500856403991531,0.4713696145627108,bidmc
+GRU,1,s,fixed,recent,recency,0.4499492978262558,0.47973678554041604,bidmc
+GRU,1,s,online,GRU hidden,rbf,0.3656350441290593,0.4175919143096216,bidmc
+GRU,1,s,online,Learned top-k,indexer + rbf,0.37649704848693616,0.4181363020966378,bidmc
+GRU,1,s,online,"Learned top-k, matched settings",indexer + rbf,0.4735213888550452,0.5869694788503143,bidmc
+GRU,1,s,online,Observation window,rbf,0.38032977507952676,0.4296265013195487,bidmc
+GRU,1,s,online,none,none,0.4500856403991531,0.4713696145627108,bidmc
+GRU,1,s,online,recent,recency,0.3816444191694642,0.4330977721774702,bidmc
+GRU,10,s,fixed,GRU hidden,rbf,1.1889570168463692,1.2031111814141533,bidmc
+GRU,10,s,fixed,Learned top-k,indexer + rbf,1.1889570168463692,1.2031111814141533,bidmc
+GRU,10,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.1889570168463692,1.2031111814141533,bidmc
+GRU,10,s,fixed,Observation window,rbf,1.1889570168463692,1.2031111814141533,bidmc
+GRU,10,s,fixed,none,none,1.1889570168463692,1.2031111814141533,bidmc
+GRU,10,s,fixed,recent,recency,1.1889570168463692,1.2031111814141533,bidmc
+GRU,10,s,online,GRU hidden,rbf,1.0917768536862396,1.10159025771144,bidmc
+GRU,10,s,online,Learned top-k,indexer + rbf,1.1035918573889663,1.104642862374107,bidmc
+GRU,10,s,online,"Learned top-k, matched settings",indexer + rbf,1.113410348652025,1.1183101715756452,bidmc
+GRU,10,s,online,Observation window,rbf,1.105033943104822,1.1020162808001916,bidmc
+GRU,10,s,online,none,none,1.1889570168463692,1.2031111814141533,bidmc
+GRU,10,s,online,recent,recency,1.089677277284078,1.1076802958500243,bidmc
+GRU,30,s,fixed,GRU hidden,rbf,1.77531193081263,1.8237101828788358,bidmc
+GRU,30,s,fixed,Learned top-k,indexer + rbf,1.77531193081263,1.8237101828788358,bidmc
+GRU,30,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.77531193081263,1.8237101828788358,bidmc
+GRU,30,s,fixed,Observation window,rbf,1.77531193081263,1.8237101828788358,bidmc
+GRU,30,s,fixed,none,none,1.77531193081263,1.8237101828788358,bidmc
+GRU,30,s,fixed,recent,recency,1.77531193081263,1.8237101828788358,bidmc
+GRU,30,s,online,GRU hidden,rbf,1.5877956148956311,1.575868459444604,bidmc
+GRU,30,s,online,Learned top-k,indexer + rbf,1.6034827025354754,1.6020816472335764,bidmc
+GRU,30,s,online,"Learned top-k, matched settings",indexer + rbf,1.6034827025354754,1.6020816472335764,bidmc
+GRU,30,s,online,Observation window,rbf,1.6361467825889282,1.6351859212005397,bidmc
+GRU,30,s,online,none,none,1.77531193081263,1.8237101828788358,bidmc
+GRU,30,s,online,recent,recency,1.6385093679135248,1.5652186326030464,bidmc
+LSTM,1,s,fixed,GRU hidden,rbf,0.34433829174249847,0.3879920013971315,bidmc
+LSTM,1,s,fixed,Learned top-k,indexer + rbf,0.34433829174249847,0.3879920013971315,bidmc
+LSTM,1,s,fixed,"Learned top-k, matched settings",indexer + rbf,0.34433829174249847,0.3879920013971315,bidmc
+LSTM,1,s,fixed,Observation window,rbf,0.34433829174249847,0.3879920013971315,bidmc
+LSTM,1,s,fixed,none,none,0.34433829174249847,0.3879920013971315,bidmc
+LSTM,1,s,fixed,recent,recency,0.34433829174249847,0.3879920013971315,bidmc
+LSTM,1,s,online,GRU hidden,rbf,0.34243515062270957,0.38605355696588717,bidmc
+LSTM,1,s,online,Learned top-k,indexer + rbf,0.34145709717307904,0.3848209745189891,bidmc
+LSTM,1,s,online,"Learned top-k, matched settings",indexer + rbf,0.34593790033148253,0.39022547869148266,bidmc
+LSTM,1,s,online,Observation window,rbf,0.3418591043613517,0.38550781828574976,bidmc
+LSTM,1,s,online,none,none,0.34433829174249847,0.3879920013971315,bidmc
+LSTM,1,s,online,recent,recency,0.3426060420947079,0.38855373567993906,bidmc
+LSTM,10,s,fixed,GRU hidden,rbf,1.1356373580108534,1.1792861580591023,bidmc
+LSTM,10,s,fixed,Learned top-k,indexer + rbf,1.1356373580108534,1.1792861580591023,bidmc
+LSTM,10,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.1356373580108534,1.1792861580591023,bidmc
+LSTM,10,s,fixed,Observation window,rbf,1.1356373580108534,1.1792861580591023,bidmc
+LSTM,10,s,fixed,none,none,1.1356373580108534,1.1792861580591023,bidmc
+LSTM,10,s,fixed,recent,recency,1.1356373580108534,1.1792861580591023,bidmc
+LSTM,10,s,online,GRU hidden,rbf,1.0903843843099161,1.1112572058638126,bidmc
+LSTM,10,s,online,Learned top-k,indexer + rbf,1.0857251456577373,1.107402082787043,bidmc
+LSTM,10,s,online,"Learned top-k, matched settings",indexer + rbf,1.0994183293671091,1.1246903143093765,bidmc
+LSTM,10,s,online,Observation window,rbf,1.0900928976594582,1.1052847546230005,bidmc
+LSTM,10,s,online,none,none,1.1356373580108534,1.1792861580591023,bidmc
+LSTM,10,s,online,recent,recency,1.1096214899211045,1.1145861760818343,bidmc
+LSTM,30,s,fixed,GRU hidden,rbf,1.736294656972017,1.78488117393368,bidmc
+LSTM,30,s,fixed,Learned top-k,indexer + rbf,1.736294656972017,1.78488117393368,bidmc
+LSTM,30,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.736294656972017,1.78488117393368,bidmc
+LSTM,30,s,fixed,Observation window,rbf,1.736294656972017,1.78488117393368,bidmc
+LSTM,30,s,fixed,none,none,1.736294656972017,1.78488117393368,bidmc
+LSTM,30,s,fixed,recent,recency,1.736294656972017,1.78488117393368,bidmc
+LSTM,30,s,online,GRU hidden,rbf,1.6145893749666866,1.6339213550392337,bidmc
+LSTM,30,s,online,Learned top-k,indexer + rbf,1.6287191916352572,1.6544049972865849,bidmc
+LSTM,30,s,online,"Learned top-k, matched settings",indexer + rbf,1.6287191916352572,1.6544049972865849,bidmc
+LSTM,30,s,online,Observation window,rbf,1.6370447782557394,1.7333352196389553,bidmc
+LSTM,30,s,online,none,none,1.736294656972017,1.78488117393368,bidmc
+LSTM,30,s,online,recent,recency,1.6421867570131905,1.6052283676614814,bidmc
+QLSTM,1,s,fixed,GRU hidden,rbf,0.3460050190310535,0.3894216935451541,bidmc
+QLSTM,1,s,fixed,Learned top-k,indexer + rbf,0.3460050190310535,0.3894216935451541,bidmc
+QLSTM,1,s,fixed,"Learned top-k, matched settings",indexer + rbf,0.3460050190310535,0.3894216935451541,bidmc
+QLSTM,1,s,fixed,Observation window,rbf,0.3460050190310535,0.3894216935451541,bidmc
+QLSTM,1,s,fixed,none,none,0.3460050190310535,0.3894216935451541,bidmc
+QLSTM,1,s,fixed,recent,recency,0.3460050190310535,0.3894216935451541,bidmc
+QLSTM,1,s,online,GRU hidden,rbf,0.3432047542289138,0.3854199400453734,bidmc
+QLSTM,1,s,online,Learned top-k,indexer + rbf,0.34726276188234045,0.39115108230673573,bidmc
+QLSTM,1,s,online,"Learned top-k, matched settings",indexer + rbf,0.3430536446765993,0.3856731058808992,bidmc
+QLSTM,1,s,online,Observation window,rbf,0.34329610891656226,0.3870098917926275,bidmc
+QLSTM,1,s,online,none,none,0.3460050190310535,0.3894216935451541,bidmc
+QLSTM,1,s,online,recent,recency,0.3437753094535776,0.38932084385477655,bidmc
+QLSTM,10,s,fixed,GRU hidden,rbf,1.1624602961411226,1.1986915623097971,bidmc
+QLSTM,10,s,fixed,Learned top-k,indexer + rbf,1.1624602961411226,1.1986915623097971,bidmc
+QLSTM,10,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.1624602961411226,1.1986915623097971,bidmc
+QLSTM,10,s,fixed,Observation window,rbf,1.1624602961411226,1.1986915623097971,bidmc
+QLSTM,10,s,fixed,none,none,1.1624602961411226,1.1986915623097971,bidmc
+QLSTM,10,s,fixed,recent,recency,1.1624602961411226,1.1986915623097971,bidmc
+QLSTM,10,s,online,GRU hidden,rbf,1.1248036693465089,1.1379504893362127,bidmc
+QLSTM,10,s,online,Learned top-k,indexer + rbf,1.1151559035726446,1.132581418267165,bidmc
+QLSTM,10,s,online,"Learned top-k, matched settings",indexer + rbf,1.131156767101311,1.1538863383879845,bidmc
+QLSTM,10,s,online,Observation window,rbf,1.1431783696816233,1.1811309804211536,bidmc
+QLSTM,10,s,online,none,none,1.1624602961411226,1.1986915623097971,bidmc
+QLSTM,10,s,online,recent,recency,1.102593777185057,1.1025022649148453,bidmc
+QLSTM,30,s,fixed,GRU hidden,rbf,1.7876685171554112,1.8419249525936014,bidmc
+QLSTM,30,s,fixed,Learned top-k,indexer + rbf,1.7876685171554112,1.8419249525936014,bidmc
+QLSTM,30,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.7876685171554112,1.8419249525936014,bidmc
+QLSTM,30,s,fixed,Observation window,rbf,1.7876685171554112,1.8419249525936014,bidmc
+QLSTM,30,s,fixed,none,none,1.7876685171554112,1.8419249525936014,bidmc
+QLSTM,30,s,fixed,recent,recency,1.7876685171554112,1.8419249525936014,bidmc
+QLSTM,30,s,online,GRU hidden,rbf,1.6650528636309583,1.7008923811192596,bidmc
+QLSTM,30,s,online,Learned top-k,indexer + rbf,1.6839170829684622,1.725961067714622,bidmc
+QLSTM,30,s,online,"Learned top-k, matched settings",indexer + rbf,1.6839170829684622,1.725961067714622,bidmc
+QLSTM,30,s,online,Observation window,rbf,1.714899834675334,1.751368480009048,bidmc
+QLSTM,30,s,online,none,none,1.7876685171554112,1.8419249525936014,bidmc
+QLSTM,30,s,online,recent,recency,1.7121103319437765,1.693241290292249,bidmc
+QRC,1,s,fixed,GRU hidden,rbf,0.8700358062673049,0.7980597005313883,bidmc
+QRC,1,s,fixed,Learned top-k,indexer + rbf,0.8700358062673049,0.7980597005313883,bidmc
+QRC,1,s,fixed,"Learned top-k, matched settings",indexer + rbf,0.8700358062673049,0.7980597005313883,bidmc
+QRC,1,s,fixed,Observation window,rbf,0.8750103730555419,0.7908006802440035,bidmc
+QRC,1,s,fixed,none,none,0.8750103730555419,0.7908006802440035,bidmc
+QRC,1,s,fixed,recent,recency,0.8754215251212228,0.8086400263634898,bidmc
+QRC,1,s,online,GRU hidden,rbf,0.38446377775059365,0.4325438785103587,bidmc
+QRC,1,s,online,Learned top-k,indexer + rbf,0.4019216777483563,0.4513338001800517,bidmc
+QRC,1,s,online,"Learned top-k, matched settings",indexer + rbf,0.4729565501483139,0.5213817051613907,bidmc
+QRC,1,s,online,Observation window,rbf,0.4500057643089976,0.49839070168191946,bidmc
+QRC,1,s,online,none,none,0.8750103730555419,0.7908006802440035,bidmc
+QRC,1,s,online,recent,recency,0.4986619598204708,0.5127014286597795,bidmc
+QRC,10,s,fixed,GRU hidden,rbf,1.4300167801852135,1.3654550231652436,bidmc
+QRC,10,s,fixed,Learned top-k,indexer + rbf,1.4289282629572848,1.3644347295882375,bidmc
+QRC,10,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.4300167801852135,1.3654550231652436,bidmc
+QRC,10,s,fixed,Observation window,rbf,1.4494354905057765,1.386665680420428,bidmc
+QRC,10,s,fixed,none,none,1.4294827342857737,1.363716675718188,bidmc
+QRC,10,s,fixed,recent,recency,1.65170051558905,1.756336899425458,bidmc
+QRC,10,s,online,GRU hidden,rbf,1.1534384477753972,1.108818667168608,bidmc
+QRC,10,s,online,Learned top-k,indexer + rbf,1.2159085040854187,1.1755136730786424,bidmc
+QRC,10,s,online,"Learned top-k, matched settings",indexer + rbf,1.2159085040854187,1.1755136730786424,bidmc
+QRC,10,s,online,Observation window,rbf,1.178273239218027,1.1287440784456682,bidmc
+QRC,10,s,online,none,none,1.4294827342857737,1.363716675718188,bidmc
+QRC,10,s,online,recent,recency,1.1352314289685732,1.0999655399692527,bidmc
+QRC,30,s,fixed,GRU hidden,rbf,2.0380446006103923,2.039663980490113,bidmc
+QRC,30,s,fixed,Learned top-k,indexer + rbf,1.9947492098653727,2.0518334353282546,bidmc
+QRC,30,s,fixed,"Learned top-k, matched settings",indexer + rbf,2.0380446006103923,2.039663980490113,bidmc
+QRC,30,s,fixed,Observation window,rbf,2.0358134478036582,2.035576444661621,bidmc
+QRC,30,s,fixed,none,none,1.9612765802055996,1.9203204147288315,bidmc
+QRC,30,s,fixed,recent,recency,2.2103107657455574,2.2802143925246376,bidmc
+QRC,30,s,online,GRU hidden,rbf,1.5761145294019745,1.667936769327063,bidmc
+QRC,30,s,online,Learned top-k,indexer + rbf,1.5758075495530781,1.662154864529671,bidmc
+QRC,30,s,online,"Learned top-k, matched settings",indexer + rbf,1.5758075495530781,1.662154864529671,bidmc
+QRC,30,s,online,Observation window,rbf,1.5880788477506218,1.6880112213134173,bidmc
+QRC,30,s,online,none,none,1.9612765802055996,1.9203204147288315,bidmc
+QRC,30,s,online,recent,recency,1.491794281908917,1.4983006087811364,bidmc
+QuLTSF,1,s,fixed,GRU hidden,rbf,0.9182442208984257,0.8789974481152625,bidmc
+QuLTSF,1,s,fixed,Learned top-k,indexer + rbf,0.9182442208984257,0.8789974481152625,bidmc
+QuLTSF,1,s,fixed,"Learned top-k, matched settings",indexer + rbf,0.9182442208984257,0.8789974481152625,bidmc
+QuLTSF,1,s,fixed,Observation window,rbf,0.9182442208984257,0.8789974481152625,bidmc
+QuLTSF,1,s,fixed,none,none,0.9182442208984257,0.8789974481152625,bidmc
+QuLTSF,1,s,fixed,recent,recency,0.9182442208984257,0.8789974481152625,bidmc
+QuLTSF,1,s,online,GRU hidden,rbf,0.38424015053293314,0.4413882034523295,bidmc
+QuLTSF,1,s,online,Learned top-k,indexer + rbf,0.4052708495616026,0.45966287454707844,bidmc
+QuLTSF,1,s,online,"Learned top-k, matched settings",indexer + rbf,0.6339016192854855,0.6891919458704192,bidmc
+QuLTSF,1,s,online,Observation window,rbf,0.44158935671662874,0.5008419899475596,bidmc
+QuLTSF,1,s,online,none,none,0.9182442208984257,0.8789974481152625,bidmc
+QuLTSF,1,s,online,recent,recency,0.45972703757566014,0.5033972763596404,bidmc
+QuLTSF,10,s,fixed,GRU hidden,rbf,1.3542603283814156,1.3582345016139659,bidmc
+QuLTSF,10,s,fixed,Learned top-k,indexer + rbf,1.3542603283814156,1.3582345016139659,bidmc
+QuLTSF,10,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.3542603283814156,1.3582345016139659,bidmc
+QuLTSF,10,s,fixed,Observation window,rbf,1.3542603283814156,1.3582345016139659,bidmc
+QuLTSF,10,s,fixed,none,none,1.3542603283814156,1.3582345016139659,bidmc
+QuLTSF,10,s,fixed,recent,recency,1.3542603283814156,1.3582345016139659,bidmc
+QuLTSF,10,s,online,GRU hidden,rbf,1.1297693835043339,1.1264339503943663,bidmc
+QuLTSF,10,s,online,Learned top-k,indexer + rbf,1.2134513850898656,1.2013769369589355,bidmc
+QuLTSF,10,s,online,"Learned top-k, matched settings",indexer + rbf,1.2362800402247096,1.231859644268559,bidmc
+QuLTSF,10,s,online,Observation window,rbf,1.15308749328252,1.1344184652898561,bidmc
+QuLTSF,10,s,online,none,none,1.3542603283814156,1.3582345016139659,bidmc
+QuLTSF,10,s,online,recent,recency,1.083949985332859,1.0900070974485974,bidmc
+QuLTSF,30,s,fixed,GRU hidden,rbf,1.723322650648459,1.7480679045382306,bidmc
+QuLTSF,30,s,fixed,Learned top-k,indexer + rbf,1.723322650648459,1.7480679045382306,bidmc
+QuLTSF,30,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.723322650648459,1.7480679045382306,bidmc
+QuLTSF,30,s,fixed,Observation window,rbf,1.723322650648459,1.7480679045382306,bidmc
+QuLTSF,30,s,fixed,none,none,1.723322650648459,1.7480679045382306,bidmc
+QuLTSF,30,s,fixed,recent,recency,1.723322650648459,1.7480679045382306,bidmc
+QuLTSF,30,s,online,GRU hidden,rbf,1.5659043192178128,1.5458432159504534,bidmc
+QuLTSF,30,s,online,Learned top-k,indexer + rbf,1.5760032939118265,1.563955505618505,bidmc
+QuLTSF,30,s,online,"Learned top-k, matched settings",indexer + rbf,1.5760032939118265,1.563955505618505,bidmc
+QuLTSF,30,s,online,Observation window,rbf,1.571237239100112,1.6291648520142035,bidmc
+QuLTSF,30,s,online,none,none,1.723322650648459,1.7480679045382306,bidmc
+QuLTSF,30,s,online,recent,recency,1.605886402774932,1.514198357304813,bidmc
+Ridge,1,s,fixed,GRU hidden,rbf,0.388677294865119,0.4449980615337882,bidmc
+Ridge,1,s,fixed,Learned top-k,indexer + rbf,0.388677294865119,0.4449980615337882,bidmc
+Ridge,1,s,fixed,"Learned top-k, matched settings",indexer + rbf,0.388677294865119,0.4449980615337882,bidmc
+Ridge,1,s,fixed,Observation window,rbf,0.388677294865119,0.4449980615337882,bidmc
+Ridge,1,s,fixed,none,none,0.388677294865119,0.4449980615337882,bidmc
+Ridge,1,s,fixed,recent,recency,0.388677294865119,0.4449980615337882,bidmc
+Ridge,1,s,online,GRU hidden,rbf,0.3669615556485258,0.4174916988073889,bidmc
+Ridge,1,s,online,Learned top-k,indexer + rbf,0.3740452127028731,0.4340301588042753,bidmc
+Ridge,1,s,online,"Learned top-k, matched settings",indexer + rbf,0.37539140481647204,0.4453066231222235,bidmc
+Ridge,1,s,online,Observation window,rbf,0.3672255621228871,0.4191614711485719,bidmc
+Ridge,1,s,online,none,none,0.388677294865119,0.4449980615337882,bidmc
+Ridge,1,s,online,recent,recency,0.38192961261015934,0.44929024288856756,bidmc
+Ridge,10,s,fixed,GRU hidden,rbf,1.2443511225845618,1.2571444977510073,bidmc
+Ridge,10,s,fixed,Learned top-k,indexer + rbf,1.2443511225845618,1.2571444977510073,bidmc
+Ridge,10,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.2443511225845618,1.2571444977510073,bidmc
+Ridge,10,s,fixed,Observation window,rbf,1.2443511225845618,1.2571444977510073,bidmc
+Ridge,10,s,fixed,none,none,1.2443511225845618,1.2571444977510073,bidmc
+Ridge,10,s,fixed,recent,recency,1.2443511225845618,1.2571444977510073,bidmc
+Ridge,10,s,online,GRU hidden,rbf,1.1257940787576697,1.1242372239220333,bidmc
+Ridge,10,s,online,Learned top-k,indexer + rbf,1.1391522841582213,1.1346847385223693,bidmc
+Ridge,10,s,online,"Learned top-k, matched settings",indexer + rbf,1.1753115173243118,1.1703181866240562,bidmc
+Ridge,10,s,online,Observation window,rbf,1.119694799650325,1.1084996787556805,bidmc
+Ridge,10,s,online,none,none,1.2443511225845618,1.2571444977510073,bidmc
+Ridge,10,s,online,recent,recency,1.1612049956277672,1.1491098889089213,bidmc
+Ridge,30,s,fixed,GRU hidden,rbf,1.7423530856461815,1.7373768347607932,bidmc
+Ridge,30,s,fixed,Learned top-k,indexer + rbf,1.7423530856461815,1.7373768347607932,bidmc
+Ridge,30,s,fixed,"Learned top-k, matched settings",indexer + rbf,1.7423530856461815,1.7373768347607932,bidmc
+Ridge,30,s,fixed,Observation window,rbf,1.7423530856461815,1.7373768347607932,bidmc
+Ridge,30,s,fixed,none,none,1.7423530856461815,1.7373768347607932,bidmc
+Ridge,30,s,fixed,recent,recency,1.7423530856461815,1.7373768347607932,bidmc
+Ridge,30,s,online,GRU hidden,rbf,1.567483754100735,1.572799583938335,bidmc
+Ridge,30,s,online,Learned top-k,indexer + rbf,1.5844954237262747,1.5699190829346754,bidmc
+Ridge,30,s,online,"Learned top-k, matched settings",indexer + rbf,1.5844954237262747,1.5699190829346754,bidmc
+Ridge,30,s,online,Observation window,rbf,1.572135930245918,1.5729450546820354,bidmc
+Ridge,30,s,online,none,none,1.7423530856461815,1.7373768347607932,bidmc
+Ridge,30,s,online,recent,recency,1.6288526644298476,1.5746667258653706,bidmc

@@ -1,0 +1,18 @@
+{
+  "datasets": [
+    "m4-daily",
+    "m5-daily",
+    "wikipedia-daily",
+    "aus-weather"
+  ],
+  "metric": "NRMSE",
+  "primary_memory": "online",
+  "dataset_weights": "equal",
+  "unit": "held-out series, averaged over seeds and horizons",
+  "interval": "95% bootstrap by series within dataset",
+  "bootstrap_draws": 10000,
+  "test": "two-sided paired sign flip",
+  "monte_carlo_draws": 49999,
+  "adjustment": "Holm within each family, scope, memory, setting and metric",
+  "seed": 20261208
+}

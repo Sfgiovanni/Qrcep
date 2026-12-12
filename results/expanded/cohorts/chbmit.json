@@ -1,0 +1,66 @@
+{
+  "dataset": "chbmit",
+  "development": [
+    "chb17",
+    "chb15",
+    "chb08",
+    "chb02",
+    "chb03",
+    "chb01",
+    "chb11",
+    "chb22",
+    "chb10"
+  ],
+  "original_test": [
+    "chb19",
+    "chb18",
+    "chb04",
+    "chb07",
+    "chb23",
+    "chb09",
+    "chb20",
+    "chb05",
+    "chb13"
+  ],
+  "new_test": [
+    "chb06",
+    "chb14",
+    "chb16"
+  ],
+  "excluded": {
+    "chb12": {
+      "reason": "source unavailable or ineligible",
+      "source": "no eligible interictal FP1-F7 segment"
+    },
+    "chb24": {
+      "reason": "source unavailable or ineligible",
+      "source": "no eligible interictal FP1-F7 segment"
+    }
+  },
+  "new_record_provenance": {
+    "chb06": {
+      "source": {
+        "record": "chb06/chb06_02.edf",
+        "start_sample": 3456024
+      },
+      "length": 3072,
+      "sha256": "06ec4b0d6b6452ffe37342eefdd35ea69425be2982b400e5276d7aa1943f6ef9"
+    },
+    "chb14": {
+      "source": {
+        "record": "chb14/chb14_22.edf",
+        "start_sample": 265848
+      },
+      "length": 3072,
+      "sha256": "b2109e3aa7190c5aa6fc6e57c861f938aa34bf23375f10305d53571300edb96f"
+    },
+    "chb16": {
+      "source": {
+        "record": "chb16/chb16_01.edf",
+        "start_sample": 0
+      },
+      "length": 3072,
+      "sha256": "34f7ea6a572e4aee77b93b8674f0b144589ce425ecc5cec716af916f3a250802"
+    }
+  }
+}

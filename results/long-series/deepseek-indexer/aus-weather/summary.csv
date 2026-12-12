@@ -1,0 +1,217 @@
+model,horizon,memory,representation,similarity,rmse,nrmse,dataset
+GRU,1,fixed,GRU hidden,rbf,0.6233230308220681,0.8120507410462043,aus-weather
+GRU,1,fixed,Learned top-k,indexer + rbf,0.6233230308220681,0.8120507410462043,aus-weather
+GRU,1,fixed,"Learned top-k, matched settings",indexer + rbf,0.6233230308220681,0.8120507410462043,aus-weather
+GRU,1,fixed,Observation window,rbf,0.6233230308220681,0.8120507410462043,aus-weather
+GRU,1,fixed,none,none,0.6233230308220681,0.8120507410462043,aus-weather
+GRU,1,fixed,recent,recency,0.6233230308220681,0.8120507410462043,aus-weather
+GRU,1,online,GRU hidden,rbf,0.6172261803772251,0.8042200385512116,aus-weather
+GRU,1,online,Learned top-k,indexer + rbf,0.6177665180150244,0.8049787200340527,aus-weather
+GRU,1,online,"Learned top-k, matched settings",indexer + rbf,0.6293367566263749,0.8237810718020894,aus-weather
+GRU,1,online,Observation window,rbf,0.6187744693367961,0.8066918442949982,aus-weather
+GRU,1,online,none,none,0.6233230308220681,0.8120507410462043,aus-weather
+GRU,1,online,recent,recency,0.6214268702855119,0.8104724493864358,aus-weather
+GRU,7,fixed,GRU hidden,rbf,0.7363759393456408,0.9632022431258865,aus-weather
+GRU,7,fixed,Learned top-k,indexer + rbf,0.7363759393456408,0.9632022431258865,aus-weather
+GRU,7,fixed,"Learned top-k, matched settings",indexer + rbf,0.7363759393456408,0.9632022431258865,aus-weather
+GRU,7,fixed,Observation window,rbf,0.7363759393456408,0.9632022431258865,aus-weather
+GRU,7,fixed,none,none,0.7363759393456408,0.9632022431258865,aus-weather
+GRU,7,fixed,recent,recency,0.7363759393456408,0.9632022431258865,aus-weather
+GRU,7,online,GRU hidden,rbf,0.7289956577421544,0.9533155565115898,aus-weather
+GRU,7,online,Learned top-k,indexer + rbf,0.7296546564853279,0.9525536176325584,aus-weather
+GRU,7,online,"Learned top-k, matched settings",indexer + rbf,0.7310640847984844,0.954119996625513,aus-weather
+GRU,7,online,Observation window,rbf,0.7288351131468603,0.9530910996004631,aus-weather
+GRU,7,online,none,none,0.7363759393456408,0.9632022431258865,aus-weather
+GRU,7,online,recent,recency,0.7208038860002123,0.9396136287265956,aus-weather
+GRU,14,fixed,GRU hidden,rbf,0.7955425488111297,1.064006803746405,aus-weather
+GRU,14,fixed,Learned top-k,indexer + rbf,0.7955425488111297,1.064006803746405,aus-weather
+GRU,14,fixed,"Learned top-k, matched settings",indexer + rbf,0.7955425488111297,1.064006803746405,aus-weather
+GRU,14,fixed,Observation window,rbf,0.7955425488111297,1.064006803746405,aus-weather
+GRU,14,fixed,none,none,0.7955425488111297,1.064006803746405,aus-weather
+GRU,14,fixed,recent,recency,0.7955425488111297,1.064006803746405,aus-weather
+GRU,14,online,GRU hidden,rbf,0.780328596348008,1.0410099174630874,aus-weather
+GRU,14,online,Learned top-k,indexer + rbf,0.7811302204091739,1.0406857876660585,aus-weather
+GRU,14,online,"Learned top-k, matched settings",indexer + rbf,0.7836179472303264,1.0448709492596497,aus-weather
+GRU,14,online,Observation window,rbf,0.7778625141370701,1.0372658442856002,aus-weather
+GRU,14,online,none,none,0.7955425488111297,1.064006803746405,aus-weather
+GRU,14,online,recent,recency,0.7622222255900514,1.0104085238421456,aus-weather
+LSTM,1,fixed,GRU hidden,rbf,0.65353321659951,0.8388428420901979,aus-weather
+LSTM,1,fixed,Learned top-k,indexer + rbf,0.65353321659951,0.8388428420901979,aus-weather
+LSTM,1,fixed,"Learned top-k, matched settings",indexer + rbf,0.65353321659951,0.8388428420901979,aus-weather
+LSTM,1,fixed,Observation window,rbf,0.65353321659951,0.8388428420901979,aus-weather
+LSTM,1,fixed,none,none,0.65353321659951,0.8388428420901979,aus-weather
+LSTM,1,fixed,recent,recency,0.65353321659951,0.8388428420901979,aus-weather
+LSTM,1,online,GRU hidden,rbf,0.6370205398793728,0.819465127432092,aus-weather
+LSTM,1,online,Learned top-k,indexer + rbf,0.6434128650565598,0.8297833161482744,aus-weather
+LSTM,1,online,"Learned top-k, matched settings",indexer + rbf,0.6532217915187108,0.8450061686711472,aus-weather
+LSTM,1,online,Observation window,rbf,0.6461226567691581,0.8305621136964402,aus-weather
+LSTM,1,online,none,none,0.65353321659951,0.8388428420901979,aus-weather
+LSTM,1,online,recent,recency,0.6477779837789112,0.8307195309395429,aus-weather
+LSTM,7,fixed,GRU hidden,rbf,0.7751900055033899,1.0004768005519813,aus-weather
+LSTM,7,fixed,Learned top-k,indexer + rbf,0.7751900055033899,1.0004768005519813,aus-weather
+LSTM,7,fixed,"Learned top-k, matched settings",indexer + rbf,0.7751900055033899,1.0004768005519813,aus-weather
+LSTM,7,fixed,Observation window,rbf,0.7751900055033899,1.0004768005519813,aus-weather
+LSTM,7,fixed,none,none,0.7751900055033899,1.0004768005519813,aus-weather
+LSTM,7,fixed,recent,recency,0.7751900055033899,1.0004768005519813,aus-weather
+LSTM,7,online,GRU hidden,rbf,0.7626654875757931,0.9842513494696109,aus-weather
+LSTM,7,online,Learned top-k,indexer + rbf,0.7617934025760964,0.9834516357817507,aus-weather
+LSTM,7,online,"Learned top-k, matched settings",indexer + rbf,0.7733299580219987,1.0023756595569602,aus-weather
+LSTM,7,online,Observation window,rbf,0.7647609947727659,0.985950069518774,aus-weather
+LSTM,7,online,none,none,0.7751900055033899,1.0004768005519813,aus-weather
+LSTM,7,online,recent,recency,0.7540119604233081,0.9671436589500547,aus-weather
+LSTM,14,fixed,GRU hidden,rbf,0.8085494768932157,1.057089886844694,aus-weather
+LSTM,14,fixed,Learned top-k,indexer + rbf,0.8085494768932157,1.057089886844694,aus-weather
+LSTM,14,fixed,"Learned top-k, matched settings",indexer + rbf,0.8085494768932157,1.057089886844694,aus-weather
+LSTM,14,fixed,Observation window,rbf,0.8085494768932157,1.057089886844694,aus-weather
+LSTM,14,fixed,none,none,0.8085494768932157,1.057089886844694,aus-weather
+LSTM,14,fixed,recent,recency,0.8085494768932157,1.057089886844694,aus-weather
+LSTM,14,online,GRU hidden,rbf,0.7996416175407541,1.0519568399300478,aus-weather
+LSTM,14,online,Learned top-k,indexer + rbf,0.803248403238994,1.051337081683519,aus-weather
+LSTM,14,online,"Learned top-k, matched settings",indexer + rbf,0.8104872592205324,1.0641349147998993,aus-weather
+LSTM,14,online,Observation window,rbf,0.8005858470781537,1.046601101033256,aus-weather
+LSTM,14,online,none,none,0.8085494768932157,1.057089886844694,aus-weather
+LSTM,14,online,recent,recency,0.7762275124061316,1.0058617753972816,aus-weather
+QLSTM,1,fixed,GRU hidden,rbf,0.6676590376149139,0.8568682055036067,aus-weather
+QLSTM,1,fixed,Learned top-k,indexer + rbf,0.6676590376149139,0.8568682055036067,aus-weather
+QLSTM,1,fixed,"Learned top-k, matched settings",indexer + rbf,0.6676590376149139,0.8568682055036067,aus-weather
+QLSTM,1,fixed,Observation window,rbf,0.6676590376149139,0.8568682055036067,aus-weather
+QLSTM,1,fixed,none,none,0.6676590376149139,0.8568682055036067,aus-weather
+QLSTM,1,fixed,recent,recency,0.6676590376149139,0.8568682055036067,aus-weather
+QLSTM,1,online,GRU hidden,rbf,0.6509400989516217,0.837974220626947,aus-weather
+QLSTM,1,online,Learned top-k,indexer + rbf,0.6544505527517616,0.8446204694830655,aus-weather
+QLSTM,1,online,"Learned top-k, matched settings",indexer + rbf,0.7089000314294913,0.9313556749557018,aus-weather
+QLSTM,1,online,Observation window,rbf,0.6572892481961845,0.8447229454790633,aus-weather
+QLSTM,1,online,none,none,0.6676590376149139,0.8568682055036067,aus-weather
+QLSTM,1,online,recent,recency,0.6601133628367425,0.8460061519002138,aus-weather
+QLSTM,7,fixed,GRU hidden,rbf,0.7955142382656761,1.025181992015926,aus-weather
+QLSTM,7,fixed,Learned top-k,indexer + rbf,0.7955142382656761,1.025181992015926,aus-weather
+QLSTM,7,fixed,"Learned top-k, matched settings",indexer + rbf,0.7955142382656761,1.025181992015926,aus-weather
+QLSTM,7,fixed,Observation window,rbf,0.7955142382656761,1.025181992015926,aus-weather
+QLSTM,7,fixed,none,none,0.7955142382656761,1.025181992015926,aus-weather
+QLSTM,7,fixed,recent,recency,0.7955142382656761,1.025181992015926,aus-weather
+QLSTM,7,online,GRU hidden,rbf,0.7810959115627,1.0079925555303046,aus-weather
+QLSTM,7,online,Learned top-k,indexer + rbf,0.7836808581551953,1.009457847698883,aus-weather
+QLSTM,7,online,"Learned top-k, matched settings",indexer + rbf,0.790116274633884,1.0198524245076745,aus-weather
+QLSTM,7,online,Observation window,rbf,0.7849846852837764,1.010705140074759,aus-weather
+QLSTM,7,online,none,none,0.7955142382656761,1.025181992015926,aus-weather
+QLSTM,7,online,recent,recency,0.7814308876874677,1.0034033630380101,aus-weather
+QLSTM,14,fixed,GRU hidden,rbf,0.8301255755736406,1.0862702235188673,aus-weather
+QLSTM,14,fixed,Learned top-k,indexer + rbf,0.8301255755736406,1.0862702235188673,aus-weather
+QLSTM,14,fixed,"Learned top-k, matched settings",indexer + rbf,0.8301255755736406,1.0862702235188673,aus-weather
+QLSTM,14,fixed,Observation window,rbf,0.8301255755736406,1.0862702235188673,aus-weather
+QLSTM,14,fixed,none,none,0.8301255755736406,1.0862702235188673,aus-weather
+QLSTM,14,fixed,recent,recency,0.8301255755736406,1.0862702235188673,aus-weather
+QLSTM,14,online,GRU hidden,rbf,0.8159402507119192,1.0709819524512791,aus-weather
+QLSTM,14,online,Learned top-k,indexer + rbf,0.8187713566433338,1.0718336120902732,aus-weather
+QLSTM,14,online,"Learned top-k, matched settings",indexer + rbf,0.8312346034141942,1.0905325827913992,aus-weather
+QLSTM,14,online,Observation window,rbf,0.8197142057981386,1.072271745862388,aus-weather
+QLSTM,14,online,none,none,0.8301255755736406,1.0862702235188673,aus-weather
+QLSTM,14,online,recent,recency,0.8076264099656921,1.0502684978691756,aus-weather
+QRC,1,fixed,GRU hidden,rbf,0.7544189120460149,1.0079666379506897,aus-weather
+QRC,1,fixed,Learned top-k,indexer + rbf,0.7544189120460149,1.0079666379506897,aus-weather
+QRC,1,fixed,"Learned top-k, matched settings",indexer + rbf,0.7544189120460149,1.0079666379506897,aus-weather
+QRC,1,fixed,Observation window,rbf,0.7544189120460149,1.0079666379506897,aus-weather
+QRC,1,fixed,none,none,0.7544189120460149,1.0079666379506897,aus-weather
+QRC,1,fixed,recent,recency,0.7544189120460149,1.0079666379506897,aus-weather
+QRC,1,online,GRU hidden,rbf,0.6635082838305945,0.87263277253366,aus-weather
+QRC,1,online,Learned top-k,indexer + rbf,0.6562736379975751,0.8649440120862882,aus-weather
+QRC,1,online,"Learned top-k, matched settings",indexer + rbf,0.7306270171139343,0.9796229196029826,aus-weather
+QRC,1,online,Observation window,rbf,0.6706774573499776,0.8809607166977462,aus-weather
+QRC,1,online,none,none,0.7544189120460149,1.0079666379506897,aus-weather
+QRC,1,online,recent,recency,0.6633240654776879,0.8715815254843401,aus-weather
+QRC,7,fixed,GRU hidden,rbf,0.9782648150266896,1.3255402978031658,aus-weather
+QRC,7,fixed,Learned top-k,indexer + rbf,0.9782648150266896,1.3255402978031658,aus-weather
+QRC,7,fixed,"Learned top-k, matched settings",indexer + rbf,0.9782648150266896,1.3255402978031658,aus-weather
+QRC,7,fixed,Observation window,rbf,0.9782648150266896,1.3255402978031658,aus-weather
+QRC,7,fixed,none,none,0.9782648150266896,1.3255402978031658,aus-weather
+QRC,7,fixed,recent,recency,0.9782648150266896,1.3255402978031658,aus-weather
+QRC,7,online,GRU hidden,rbf,0.8330100820836925,1.1110577823636196,aus-weather
+QRC,7,online,Learned top-k,indexer + rbf,0.8391264508859061,1.1226181223589888,aus-weather
+QRC,7,online,"Learned top-k, matched settings",indexer + rbf,0.8442702931451366,1.1305351076794683,aus-weather
+QRC,7,online,Observation window,rbf,0.8404733184588599,1.1188115723016614,aus-weather
+QRC,7,online,none,none,0.9782648150266896,1.3255402978031658,aus-weather
+QRC,7,online,recent,recency,0.8065875860795743,1.069153820259931,aus-weather
+QRC,14,fixed,GRU hidden,rbf,1.0377393773474466,1.405402077480068,aus-weather
+QRC,14,fixed,Learned top-k,indexer + rbf,1.0377393773474466,1.405402077480068,aus-weather
+QRC,14,fixed,"Learned top-k, matched settings",indexer + rbf,1.0377393773474466,1.405402077480068,aus-weather
+QRC,14,fixed,Observation window,rbf,1.0377393773474466,1.405402077480068,aus-weather
+QRC,14,fixed,none,none,1.0377393773474466,1.405402077480068,aus-weather
+QRC,14,fixed,recent,recency,1.0377393773474466,1.405402077480068,aus-weather
+QRC,14,online,GRU hidden,rbf,0.882981515769175,1.1870620275720605,aus-weather
+QRC,14,online,Learned top-k,indexer + rbf,0.8902997778654099,1.1961484338845596,aus-weather
+QRC,14,online,"Learned top-k, matched settings",indexer + rbf,0.8872755767782878,1.1939631879142416,aus-weather
+QRC,14,online,Observation window,rbf,0.8920472059004477,1.1960233131702893,aus-weather
+QRC,14,online,none,none,1.0377393773474466,1.405402077480068,aus-weather
+QRC,14,online,recent,recency,0.8439839622687059,1.1222577340128945,aus-weather
+QuLTSF,1,fixed,GRU hidden,rbf,0.6415829304325771,0.8303706142683864,aus-weather
+QuLTSF,1,fixed,Learned top-k,indexer + rbf,0.6415829304325771,0.8303706142683864,aus-weather
+QuLTSF,1,fixed,"Learned top-k, matched settings",indexer + rbf,0.6415829304325771,0.8303706142683864,aus-weather
+QuLTSF,1,fixed,Observation window,rbf,0.6415829304325771,0.8303706142683864,aus-weather
+QuLTSF,1,fixed,none,none,0.6415829304325771,0.8303706142683864,aus-weather
+QuLTSF,1,fixed,recent,recency,0.6415829304325771,0.8303706142683864,aus-weather
+QuLTSF,1,online,GRU hidden,rbf,0.6235253792796239,0.8101747736131035,aus-weather
+QuLTSF,1,online,Learned top-k,indexer + rbf,0.6292317319040258,0.8180810802005795,aus-weather
+QuLTSF,1,online,"Learned top-k, matched settings",indexer + rbf,0.6620537762067847,0.8697052547463493,aus-weather
+QuLTSF,1,online,Observation window,rbf,0.628223780412445,0.8171437964063676,aus-weather
+QuLTSF,1,online,none,none,0.6415829304325771,0.8303706142683864,aus-weather
+QuLTSF,1,online,recent,recency,0.6345152856096233,0.8260731543297012,aus-weather
+QuLTSF,7,fixed,GRU hidden,rbf,0.7635745677825985,1.0061295218323865,aus-weather
+QuLTSF,7,fixed,Learned top-k,indexer + rbf,0.7635745677825985,1.0061295218323865,aus-weather
+QuLTSF,7,fixed,"Learned top-k, matched settings",indexer + rbf,0.7635745677825985,1.0061295218323865,aus-weather
+QuLTSF,7,fixed,Observation window,rbf,0.7635745677825985,1.0061295218323865,aus-weather
+QuLTSF,7,fixed,none,none,0.7635745677825985,1.0061295218323865,aus-weather
+QuLTSF,7,fixed,recent,recency,0.7635745677825985,1.0061295218323865,aus-weather
+QuLTSF,7,online,GRU hidden,rbf,0.7471756282433784,0.9821357711186464,aus-weather
+QuLTSF,7,online,Learned top-k,indexer + rbf,0.7486811712033571,0.9825172255027438,aus-weather
+QuLTSF,7,online,"Learned top-k, matched settings",indexer + rbf,0.7509074262413029,0.9860491213081628,aus-weather
+QuLTSF,7,online,Observation window,rbf,0.7472505026543528,0.98247459832708,aus-weather
+QuLTSF,7,online,none,none,0.7635745677825985,1.0061295218323865,aus-weather
+QuLTSF,7,online,recent,recency,0.7360843288533025,0.9643242645429353,aus-weather
+QuLTSF,14,fixed,GRU hidden,rbf,0.7928555882653785,1.0565672587555899,aus-weather
+QuLTSF,14,fixed,Learned top-k,indexer + rbf,0.7928555882653785,1.0565672587555899,aus-weather
+QuLTSF,14,fixed,"Learned top-k, matched settings",indexer + rbf,0.7928555882653785,1.0565672587555899,aus-weather
+QuLTSF,14,fixed,Observation window,rbf,0.7928555882653785,1.0565672587555899,aus-weather
+QuLTSF,14,fixed,none,none,0.7928555882653785,1.0565672587555899,aus-weather
+QuLTSF,14,fixed,recent,recency,0.7928555882653785,1.0565672587555899,aus-weather
+QuLTSF,14,online,GRU hidden,rbf,0.7799796893221141,1.0383653247330085,aus-weather
+QuLTSF,14,online,Learned top-k,indexer + rbf,0.7801274450626775,1.036761843071246,aus-weather
+QuLTSF,14,online,"Learned top-k, matched settings",indexer + rbf,0.7841286271642772,1.0444334562796016,aus-weather
+QuLTSF,14,online,Observation window,rbf,0.7782844896767085,1.0362060449322739,aus-weather
+QuLTSF,14,online,none,none,0.7928555882653785,1.0565672587555899,aus-weather
+QuLTSF,14,online,recent,recency,0.7618586477079882,1.0083649178012142,aus-weather
+Ridge,1,fixed,GRU hidden,rbf,0.6293392168633846,0.830131121599004,aus-weather
+Ridge,1,fixed,Learned top-k,indexer + rbf,0.6293392168633846,0.830131121599004,aus-weather
+Ridge,1,fixed,"Learned top-k, matched settings",indexer + rbf,0.6293392168633846,0.830131121599004,aus-weather
+Ridge,1,fixed,Observation window,rbf,0.6293392168633846,0.830131121599004,aus-weather
+Ridge,1,fixed,none,none,0.6293392168633846,0.830131121599004,aus-weather
+Ridge,1,fixed,recent,recency,0.6293392168633846,0.830131121599004,aus-weather
+Ridge,1,online,GRU hidden,rbf,0.6240037044874666,0.8193218213045252,aus-weather
+Ridge,1,online,Learned top-k,indexer + rbf,0.6265151941365267,0.8246424737238683,aus-weather
+Ridge,1,online,"Learned top-k, matched settings",indexer + rbf,0.6332997060484339,0.8362739368934308,aus-weather
+Ridge,1,online,Observation window,rbf,0.6215759003836749,0.8129078556164321,aus-weather
+Ridge,1,online,none,none,0.6293392168633846,0.830131121599004,aus-weather
+Ridge,1,online,recent,recency,0.6209809211994192,0.8114310143909951,aus-weather
+Ridge,7,fixed,GRU hidden,rbf,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,fixed,Learned top-k,indexer + rbf,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,fixed,"Learned top-k, matched settings",indexer + rbf,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,fixed,Observation window,rbf,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,fixed,none,none,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,fixed,recent,recency,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,online,GRU hidden,rbf,0.7494836481619859,0.992488745535075,aus-weather
+Ridge,7,online,Learned top-k,indexer + rbf,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,online,"Learned top-k, matched settings",indexer + rbf,0.7522939252774156,0.9970684008760755,aus-weather
+Ridge,7,online,Observation window,rbf,0.747158273329087,0.9877588820624249,aus-weather
+Ridge,7,online,none,none,0.7604565001438179,1.0127313672370526,aus-weather
+Ridge,7,online,recent,recency,0.739566280314271,0.9756910079272212,aus-weather
+Ridge,14,fixed,GRU hidden,rbf,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,fixed,Learned top-k,indexer + rbf,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,fixed,"Learned top-k, matched settings",indexer + rbf,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,fixed,Observation window,rbf,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,fixed,none,none,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,fixed,recent,recency,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,online,GRU hidden,rbf,0.797737553982639,1.0686257822211613,aus-weather
+Ridge,14,online,Learned top-k,indexer + rbf,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,online,"Learned top-k, matched settings",indexer + rbf,0.8006409848063621,1.073845519565238,aus-weather
+Ridge,14,online,Observation window,rbf,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,online,none,none,0.8121665318072592,1.092025777537834,aus-weather
+Ridge,14,online,recent,recency,0.777645119404332,1.0345267169951997,aus-weather

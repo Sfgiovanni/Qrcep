@@ -1,0 +1,245 @@
+{
+  "dataset": "bidmc",
+  "development": [
+    "bidmc_37_Numerics",
+    "bidmc_40_Numerics",
+    "bidmc_22_Numerics",
+    "bidmc_02_Numerics",
+    "bidmc_03_Numerics",
+    "bidmc_01_Numerics",
+    "bidmc_34_Numerics",
+    "bidmc_46_Numerics"
+  ],
+  "original_test": [
+    "bidmc_29_Numerics",
+    "bidmc_45_Numerics",
+    "bidmc_07_Numerics",
+    "bidmc_14_Numerics",
+    "bidmc_48_Numerics",
+    "bidmc_26_Numerics",
+    "bidmc_12_Numerics",
+    "bidmc_36_Numerics"
+  ],
+  "new_test": [
+    "bidmc_04_Numerics",
+    "bidmc_05_Numerics",
+    "bidmc_06_Numerics",
+    "bidmc_08_Numerics",
+    "bidmc_10_Numerics",
+    "bidmc_11_Numerics",
+    "bidmc_15_Numerics",
+    "bidmc_16_Numerics",
+    "bidmc_17_Numerics",
+    "bidmc_18_Numerics",
+    "bidmc_19_Numerics",
+    "bidmc_20_Numerics",
+    "bidmc_21_Numerics",
+    "bidmc_23_Numerics",
+    "bidmc_24_Numerics",
+    "bidmc_25_Numerics",
+    "bidmc_27_Numerics",
+    "bidmc_28_Numerics",
+    "bidmc_30_Numerics",
+    "bidmc_31_Numerics",
+    "bidmc_32_Numerics",
+    "bidmc_33_Numerics",
+    "bidmc_35_Numerics",
+    "bidmc_38_Numerics",
+    "bidmc_39_Numerics",
+    "bidmc_41_Numerics",
+    "bidmc_42_Numerics",
+    "bidmc_43_Numerics",
+    "bidmc_44_Numerics",
+    "bidmc_49_Numerics",
+    "bidmc_50_Numerics",
+    "bidmc_51_Numerics",
+    "bidmc_52_Numerics",
+    "bidmc_53_Numerics"
+  ],
+  "excluded": {
+    "bidmc_09_Numerics": {
+      "reason": "insufficient test variation",
+      "source": "bidmc_csv/bidmc_09_Numerics.csv"
+    },
+    "bidmc_13_Numerics": {
+      "reason": "empty calibration archive",
+      "source": "bidmc_csv/bidmc_13_Numerics.csv"
+    },
+    "bidmc_47_Numerics": {
+      "reason": "insufficient test variation",
+      "source": "bidmc_csv/bidmc_47_Numerics.csv"
+    }
+  },
+  "new_record_provenance": {
+    "bidmc_04_Numerics": {
+      "source": "bidmc_csv/bidmc_04_Numerics.csv",
+      "length": 481,
+      "sha256": "fc5a73df436a0820ff6903144a1ec90e35eb7ca48889297f532177e85ae1e6c8"
+    },
+    "bidmc_05_Numerics": {
+      "source": "bidmc_csv/bidmc_05_Numerics.csv",
+      "length": 481,
+      "sha256": "e29ef5c6143236e251bde0437b1db107c6e405e751a2009d6c0c607a4e82f427"
+    },
+    "bidmc_06_Numerics": {
+      "source": "bidmc_csv/bidmc_06_Numerics.csv",
+      "length": 481,
+      "sha256": "6393dd71d1a5678736cdeaa699c0ee24343acaf3d8707863313db1893b19ddf2"
+    },
+    "bidmc_08_Numerics": {
+      "source": "bidmc_csv/bidmc_08_Numerics.csv",
+      "length": 481,
+      "sha256": "3e1ff910689eecf132e1679b7a9c7801a7d898fc16a54eec4e274f8c1ba28809"
+    },
+    "bidmc_10_Numerics": {
+      "source": "bidmc_csv/bidmc_10_Numerics.csv",
+      "length": 481,
+      "sha256": "22c75d84428cce342e5869e1590b8acac4220a613e7f630d4b3c9b79575cf28a"
+    },
+    "bidmc_11_Numerics": {
+      "source": "bidmc_csv/bidmc_11_Numerics.csv",
+      "length": 481,
+      "sha256": "9c1600702c7079761184a805eb1dab9423eae675280a3f87150e450bc5e701ea"
+    },
+    "bidmc_15_Numerics": {
+      "source": "bidmc_csv/bidmc_15_Numerics.csv",
+      "length": 481,
+      "sha256": "69e723ac7aa0f37facac36179768ff4b96af04a70f5c2e00556388c6fefb3258"
+    },
+    "bidmc_16_Numerics": {
+      "source": "bidmc_csv/bidmc_16_Numerics.csv",
+      "length": 481,
+      "sha256": "2f8a6d83b6128e7ec564d5b0ab7f98c3e7a67adbd6d55322db0be4aff4ca1234"
+    },
+    "bidmc_17_Numerics": {
+      "source": "bidmc_csv/bidmc_17_Numerics.csv",
+      "length": 481,
+      "sha256": "934835866a76ab3cd1486914b7de17d162b5e6364de32a2e187213a9654e3107"
+    },
+    "bidmc_18_Numerics": {
+      "source": "bidmc_csv/bidmc_18_Numerics.csv",
+      "length": 481,
+      "sha256": "d9c5806a9018bd513ad98b3dc1f84180be5bd1f697f29f2cd36bc321c7d1fdb4"
+    },
+    "bidmc_19_Numerics": {
+      "source": "bidmc_csv/bidmc_19_Numerics.csv",
+      "length": 481,
+      "sha256": "50f12ac1cdcc4746c8ec43de579a8cb47a05eda22c4a62445e6baeee3c5c1090"
+    },
+    "bidmc_20_Numerics": {
+      "source": "bidmc_csv/bidmc_20_Numerics.csv",
+      "length": 481,
+      "sha256": "ac97a68c0a096ba7d55636fd027d9650af1edb791f1858df4dcabbc05d5fe469"
+    },
+    "bidmc_21_Numerics": {
+      "source": "bidmc_csv/bidmc_21_Numerics.csv",
+      "length": 481,
+      "sha256": "840162fdffd5d801483632ed43a54306c2a02148d5bc4757024959512e76dde9"
+    },
+    "bidmc_23_Numerics": {
+      "source": "bidmc_csv/bidmc_23_Numerics.csv",
+      "length": 481,
+      "sha256": "31fa8a249edbc29f9c74e25c73109bd40b125c09ff1a94704053ec3bdfc0d32e"
+    },
+    "bidmc_24_Numerics": {
+      "source": "bidmc_csv/bidmc_24_Numerics.csv",
+      "length": 481,
+      "sha256": "3b276951c902208d7dae8a2d5fc34f245810caa3fdefafaf275ed62574696c20"
+    },
+    "bidmc_25_Numerics": {
+      "source": "bidmc_csv/bidmc_25_Numerics.csv",
+      "length": 481,
+      "sha256": "f5a2e7a5ac2e853b350022988d442ff98de6731a58fb5849036bf51ef53811b1"
+    },
+    "bidmc_27_Numerics": {
+      "source": "bidmc_csv/bidmc_27_Numerics.csv",
+      "length": 481,
+      "sha256": "bbad4eae320da6525a0e6b8c05172cd4f622113a41ac6927bd9f04b22dc555cb"
+    },
+    "bidmc_28_Numerics": {
+      "source": "bidmc_csv/bidmc_28_Numerics.csv",
+      "length": 481,
+      "sha256": "391aa653301789546a9b2692c8f281f17eb5a68b8709c864e960781646e2d3ec"
+    },
+    "bidmc_30_Numerics": {
+      "source": "bidmc_csv/bidmc_30_Numerics.csv",
+      "length": 481,
+      "sha256": "316fda0bf06249309283416c38a16a91d5c89348824416a5f5e2dcf3662f2472"
+    },
+    "bidmc_31_Numerics": {
+      "source": "bidmc_csv/bidmc_31_Numerics.csv",
+      "length": 481,
+      "sha256": "7455f12bd14400fb51931270eaf6ac5aaa201a7a94acccfd1e18da05be45fc46"
+    },
+    "bidmc_32_Numerics": {
+      "source": "bidmc_csv/bidmc_32_Numerics.csv",
+      "length": 481,
+      "sha256": "c6c69e2ada51d88a7af6ac61b4be53be783f5807f347d289c20ef8d6aa5b8b84"
+    },
+    "bidmc_33_Numerics": {
+      "source": "bidmc_csv/bidmc_33_Numerics.csv",
+      "length": 481,
+      "sha256": "9dbc241cba54d5cdbc4e858026f67ceac833d47dd776512dc907c6615a207063"
+    },
+    "bidmc_35_Numerics": {
+      "source": "bidmc_csv/bidmc_35_Numerics.csv",
+      "length": 481,
+      "sha256": "ccace66f7944ea9e57f925ad55cbd299f215ea12cfe4e8cb2efdc2b76fb9f9be"
+    },
+    "bidmc_38_Numerics": {
+      "source": "bidmc_csv/bidmc_38_Numerics.csv",
+      "length": 481,
+      "sha256": "dcadb47e20746c67c75b6d8fd771dc3bac0eebee60844d2ab1fe06087c7d874f"
+    },
+    "bidmc_39_Numerics": {
+      "source": "bidmc_csv/bidmc_39_Numerics.csv",
+      "length": 481,
+      "sha256": "b6234ee19ec2fb5f8df7fd1ac87e6b2532cc4713aa4ad670df16e4e5510f923f"
+    },
+    "bidmc_41_Numerics": {
+      "source": "bidmc_csv/bidmc_41_Numerics.csv",
+      "length": 481,
+      "sha256": "2efe1b6d64668219b7bc00ed81e680d89ac268f06dd9ca6ac2a07a6f0ee7e169"
+    },
+    "bidmc_42_Numerics": {
+      "source": "bidmc_csv/bidmc_42_Numerics.csv",
+      "length": 481,
+      "sha256": "b537fb0f1232639fed07425fe88fbddabbfa212608308e6cc59ab1207bea9cb2"
+    },
+    "bidmc_43_Numerics": {
+      "source": "bidmc_csv/bidmc_43_Numerics.csv",
+      "length": 481,
+      "sha256": "7a14d137bd788963f0399791a946602f7e05b80b3c3b935f999620508564dacd"
+    },
+    "bidmc_44_Numerics": {
+      "source": "bidmc_csv/bidmc_44_Numerics.csv",
+      "length": 481,
+      "sha256": "becb5f2d5f8b913211c98be6e2938700ef337fc7b3b48b1f4e2ed5fda240a3c0"
+    },
+    "bidmc_49_Numerics": {
+      "source": "bidmc_csv/bidmc_49_Numerics.csv",
+      "length": 481,
+      "sha256": "4bfc5f2254bcaef9b70ac66b3d2bbe766b02b7c5265f213601476cd267556865"
+    },
+    "bidmc_50_Numerics": {
+      "source": "bidmc_csv/bidmc_50_Numerics.csv",
+      "length": 481,
+      "sha256": "c50aea823fa12b8a1a2a24b95f2cb0fa34ff9a2b82a0787ae4bdaedade56d1ab"
+    },
+    "bidmc_51_Numerics": {
+      "source": "bidmc_csv/bidmc_51_Numerics.csv",
+      "length": 481,
+      "sha256": "fa735eeedc6e93824bb23689a52258d5f261ceb37048104c6ca11441c83220c7"
+    },
+    "bidmc_52_Numerics": {
+      "source": "bidmc_csv/bidmc_52_Numerics.csv",
+      "length": 481,
+      "sha256": "0576ea10c4d04e67fb34c66829b002e4150cf80731aa07dcb28dd5b9f118346c"
+    },
+    "bidmc_53_Numerics": {
+      "source": "bidmc_csv/bidmc_53_Numerics.csv",
+      "length": 481,
+      "sha256": "568bf867628a4856b7d5ed425dd4ec5628286099d84b8bf305813558635f1428"
+    }
+  }
+}

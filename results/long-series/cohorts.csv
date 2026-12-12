@@ -1,0 +1,5 @@
+dataset,source_series,source_observations,eligible_series,development_series,test_series,days_per_series,test_target_dates_per_series,max_selected_k_nrmse_difference
+m4-daily,4227,10023836,2722,48,2048,768,154,0.0
+m5-daily,3049,5918109,3042,48,2048,768,154,0.0
+wikipedia-daily,145063,116485589,116125,48,2048,768,154,0.0
+aus-weather,3010,43032000,2974,48,2048,768,154,0.0

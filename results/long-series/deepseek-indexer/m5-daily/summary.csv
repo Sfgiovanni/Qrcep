@@ -1,0 +1,217 @@
+model,horizon,memory,representation,similarity,rmse,nrmse,dataset
+GRU,1,fixed,GRU hidden,rbf,1.2698080620916798,0.9710203538442639,m5-daily
+GRU,1,fixed,Learned top-k,indexer + rbf,1.2698080620916798,0.9710203538442639,m5-daily
+GRU,1,fixed,"Learned top-k, matched settings",indexer + rbf,1.2698080620916798,0.9710203538442639,m5-daily
+GRU,1,fixed,Observation window,rbf,1.275466291102074,0.9759891634451204,m5-daily
+GRU,1,fixed,none,none,1.3473033343126242,0.9855788209140318,m5-daily
+GRU,1,fixed,recent,recency,1.2494475516847914,0.9736314517980148,m5-daily
+GRU,1,online,GRU hidden,rbf,1.100830980121347,0.9348962966193286,m5-daily
+GRU,1,online,Learned top-k,indexer + rbf,1.111634949480301,0.9403319859347176,m5-daily
+GRU,1,online,"Learned top-k, matched settings",indexer + rbf,1.111634949480301,0.9403319859347176,m5-daily
+GRU,1,online,Observation window,rbf,1.1158700115414617,0.9390148174157594,m5-daily
+GRU,1,online,none,none,1.3473033343126242,0.9855788209140318,m5-daily
+GRU,1,online,recent,recency,1.125554999708292,0.9477664397897517,m5-daily
+GRU,7,fixed,GRU hidden,rbf,1.2965359009514459,1.0072178068893134,m5-daily
+GRU,7,fixed,Learned top-k,indexer + rbf,1.3147428166698871,1.0102574867919427,m5-daily
+GRU,7,fixed,"Learned top-k, matched settings",indexer + rbf,1.2965359009514459,1.0072178068893134,m5-daily
+GRU,7,fixed,Observation window,rbf,1.2999156941986325,1.0083760157053514,m5-daily
+GRU,7,fixed,none,none,1.3870353098141506,1.0241202724562672,m5-daily
+GRU,7,fixed,recent,recency,1.309238240564395,1.0092056209635627,m5-daily
+GRU,7,online,GRU hidden,rbf,1.149744058044405,0.9702285724910431,m5-daily
+GRU,7,online,Learned top-k,indexer + rbf,1.1574992913729418,0.9746523832305144,m5-daily
+GRU,7,online,"Learned top-k, matched settings",indexer + rbf,1.1574992913729418,0.9746523832305144,m5-daily
+GRU,7,online,Observation window,rbf,1.1592233238931555,0.9746025691703569,m5-daily
+GRU,7,online,none,none,1.3870353098141506,1.0241202724562672,m5-daily
+GRU,7,online,recent,recency,1.16345168336556,0.9799813071415765,m5-daily
+GRU,14,fixed,GRU hidden,rbf,1.3977524382680213,1.0507660037018003,m5-daily
+GRU,14,fixed,Learned top-k,indexer + rbf,1.3658606840278191,1.0469904589494936,m5-daily
+GRU,14,fixed,"Learned top-k, matched settings",indexer + rbf,1.3956794672475004,1.0517547317084877,m5-daily
+GRU,14,fixed,Observation window,rbf,1.3441558011952648,1.045611865041263,m5-daily
+GRU,14,fixed,none,none,1.4368711112961041,1.060738670976587,m5-daily
+GRU,14,fixed,recent,recency,1.3538399915031147,1.0441735117146542,m5-daily
+GRU,14,online,GRU hidden,rbf,1.1924646116518864,1.0045382715289,m5-daily
+GRU,14,online,Learned top-k,indexer + rbf,1.1985368554569251,1.0088092699967746,m5-daily
+GRU,14,online,"Learned top-k, matched settings",indexer + rbf,1.1985368554569251,1.0088092699967746,m5-daily
+GRU,14,online,Observation window,rbf,1.198061862135592,1.0081497756293654,m5-daily
+GRU,14,online,none,none,1.4368711112961041,1.060738670976587,m5-daily
+GRU,14,online,recent,recency,1.2055064961743862,1.016161057488917,m5-daily
+LSTM,1,fixed,GRU hidden,rbf,1.2132513731203576,1.017928135215905,m5-daily
+LSTM,1,fixed,Learned top-k,indexer + rbf,1.2132513731203576,1.017928135215905,m5-daily
+LSTM,1,fixed,"Learned top-k, matched settings",indexer + rbf,1.2132513731203576,1.017928135215905,m5-daily
+LSTM,1,fixed,Observation window,rbf,1.2194043000994175,1.0212969894593555,m5-daily
+LSTM,1,fixed,none,none,1.2553587336915797,1.05229302604536,m5-daily
+LSTM,1,fixed,recent,recency,1.2360722265121955,1.0359658004410985,m5-daily
+LSTM,1,online,GRU hidden,rbf,1.1291892779705965,0.9537643630119101,m5-daily
+LSTM,1,online,Learned top-k,indexer + rbf,1.148701580913359,0.9628928116865526,m5-daily
+LSTM,1,online,"Learned top-k, matched settings",indexer + rbf,1.1716258644389408,0.9792059998055178,m5-daily
+LSTM,1,online,Observation window,rbf,1.1458071766792683,0.9572713107654255,m5-daily
+LSTM,1,online,none,none,1.2553587336915797,1.05229302604536,m5-daily
+LSTM,1,online,recent,recency,1.1738821959991976,0.9812722580473257,m5-daily
+LSTM,7,fixed,GRU hidden,rbf,1.2453357454634435,1.0373182379110177,m5-daily
+LSTM,7,fixed,Learned top-k,indexer + rbf,1.2536012867299673,1.0412454010101828,m5-daily
+LSTM,7,fixed,"Learned top-k, matched settings",indexer + rbf,1.2455219808100402,1.0370826890714802,m5-daily
+LSTM,7,fixed,Observation window,rbf,1.2552143269736868,1.0424604050215838,m5-daily
+LSTM,7,fixed,none,none,1.2715621524741447,1.0594669246525263,m5-daily
+LSTM,7,fixed,recent,recency,1.255230653973503,1.0411587445053094,m5-daily
+LSTM,7,online,GRU hidden,rbf,1.1749637326578348,0.9840657219251152,m5-daily
+LSTM,7,online,Learned top-k,indexer + rbf,1.1876361783272824,0.9902316416649687,m5-daily
+LSTM,7,online,"Learned top-k, matched settings",indexer + rbf,1.1876361783272824,0.9902316416649687,m5-daily
+LSTM,7,online,Observation window,rbf,1.1890237238021277,0.9868725788419255,m5-daily
+LSTM,7,online,none,none,1.2715621524741447,1.0594669246525263,m5-daily
+LSTM,7,online,recent,recency,1.2001259459474771,0.9950200455341439,m5-daily
+LSTM,14,fixed,GRU hidden,rbf,1.3047523349485945,1.0756156714694316,m5-daily
+LSTM,14,fixed,Learned top-k,indexer + rbf,1.305287533308815,1.0736300710379678,m5-daily
+LSTM,14,fixed,"Learned top-k, matched settings",indexer + rbf,1.3109370875253898,1.077759906623297,m5-daily
+LSTM,14,fixed,Observation window,rbf,1.305625128147933,1.0748737467650593,m5-daily
+LSTM,14,fixed,none,none,1.3193553712046868,1.0883368804722116,m5-daily
+LSTM,14,fixed,recent,recency,1.304294065198006,1.07245168024502,m5-daily
+LSTM,14,online,GRU hidden,rbf,1.2268965994711012,1.0206898411830976,m5-daily
+LSTM,14,online,Learned top-k,indexer + rbf,1.2415699301732106,1.0258282576301692,m5-daily
+LSTM,14,online,"Learned top-k, matched settings",indexer + rbf,1.2415699301732106,1.0258282576301692,m5-daily
+LSTM,14,online,Observation window,rbf,1.2477872079449308,1.0241293889505718,m5-daily
+LSTM,14,online,none,none,1.3193553712046868,1.0883368804722116,m5-daily
+LSTM,14,online,recent,recency,1.2585310263406944,1.0317902185485435,m5-daily
+QLSTM,1,fixed,GRU hidden,rbf,1.2041349829442725,1.0081064651334801,m5-daily
+QLSTM,1,fixed,Learned top-k,indexer + rbf,1.2041349829442725,1.0081064651334801,m5-daily
+QLSTM,1,fixed,"Learned top-k, matched settings",indexer + rbf,1.2041349829442725,1.0081064651334801,m5-daily
+QLSTM,1,fixed,Observation window,rbf,1.2119860141568755,1.0127957224720945,m5-daily
+QLSTM,1,fixed,none,none,1.236095667039734,1.0331890214783461,m5-daily
+QLSTM,1,fixed,recent,recency,1.2222497038389124,1.0223373392875617,m5-daily
+QLSTM,1,online,GRU hidden,rbf,1.1356752207175187,0.9593474399661329,m5-daily
+QLSTM,1,online,Learned top-k,indexer + rbf,1.154456059404251,0.9675990641552482,m5-daily
+QLSTM,1,online,"Learned top-k, matched settings",indexer + rbf,1.1762903223061516,0.9824124812131372,m5-daily
+QLSTM,1,online,Observation window,rbf,1.1501631924975726,0.9607674313940556,m5-daily
+QLSTM,1,online,none,none,1.236095667039734,1.0331890214783461,m5-daily
+QLSTM,1,online,recent,recency,1.1744954295031906,0.9815400423645976,m5-daily
+QLSTM,7,fixed,GRU hidden,rbf,1.2381680823525578,1.0299457790714759,m5-daily
+QLSTM,7,fixed,Learned top-k,indexer + rbf,1.2493231491524308,1.0368527551877926,m5-daily
+QLSTM,7,fixed,"Learned top-k, matched settings",indexer + rbf,1.2381680823525578,1.0299457790714759,m5-daily
+QLSTM,7,fixed,Observation window,rbf,1.241103544534376,1.0324030964480637,m5-daily
+QLSTM,7,fixed,none,none,1.2586399507617125,1.0471923513735883,m5-daily
+QLSTM,7,fixed,recent,recency,1.243850235843116,1.035437162894302,m5-daily
+QLSTM,7,online,GRU hidden,rbf,1.1812476767700464,0.9894944847043319,m5-daily
+QLSTM,7,online,Learned top-k,indexer + rbf,1.1930561993217101,0.9949302863274615,m5-daily
+QLSTM,7,online,"Learned top-k, matched settings",indexer + rbf,1.1930561993217101,0.9949302863274615,m5-daily
+QLSTM,7,online,Observation window,rbf,1.193957481126329,0.9910239382941212,m5-daily
+QLSTM,7,online,none,none,1.2586399507617125,1.0471923513735883,m5-daily
+QLSTM,7,online,recent,recency,1.2063737864086954,1.0009083399894798,m5-daily
+QLSTM,14,fixed,GRU hidden,rbf,1.2997185050472557,1.071492634229962,m5-daily
+QLSTM,14,fixed,Learned top-k,indexer + rbf,1.29526299303127,1.0656107311425986,m5-daily
+QLSTM,14,fixed,"Learned top-k, matched settings",indexer + rbf,1.308605688185182,1.0755148672491346,m5-daily
+QLSTM,14,fixed,Observation window,rbf,1.2931098081030978,1.065590185201085,m5-daily
+QLSTM,14,fixed,none,none,1.308780707771584,1.0787862257802465,m5-daily
+QLSTM,14,fixed,recent,recency,1.297318913057419,1.0700789945115068,m5-daily
+QLSTM,14,online,GRU hidden,rbf,1.2323796364026076,1.0254601572619058,m5-daily
+QLSTM,14,online,Learned top-k,indexer + rbf,1.2474169436456335,1.0307650136225928,m5-daily
+QLSTM,14,online,"Learned top-k, matched settings",indexer + rbf,1.2474169436456335,1.0307650136225928,m5-daily
+QLSTM,14,online,Observation window,rbf,1.2525743865606025,1.0281353451742923,m5-daily
+QLSTM,14,online,none,none,1.308780707771584,1.0787862257802465,m5-daily
+QLSTM,14,online,recent,recency,1.2669981980006386,1.0395105953038355,m5-daily
+QRC,1,fixed,GRU hidden,rbf,1.318402674283807,1.0396668599716357,m5-daily
+QRC,1,fixed,Learned top-k,indexer + rbf,1.3295235631852511,1.0472679972864294,m5-daily
+QRC,1,fixed,"Learned top-k, matched settings",indexer + rbf,1.318402674283807,1.0396668599716357,m5-daily
+QRC,1,fixed,Observation window,rbf,1.3173484354608165,1.040462173666976,m5-daily
+QRC,1,fixed,none,none,1.4392213300731171,1.078892350898869,m5-daily
+QRC,1,fixed,recent,recency,1.3480275173491434,1.0508350477486221,m5-daily
+QRC,1,online,GRU hidden,rbf,1.110828762122165,0.948103611665666,m5-daily
+QRC,1,online,Learned top-k,indexer + rbf,1.1275497369056666,0.9577813803776081,m5-daily
+QRC,1,online,"Learned top-k, matched settings",indexer + rbf,1.144337823362113,0.9731050839879233,m5-daily
+QRC,1,online,Observation window,rbf,1.1265156810673445,0.9517263520123711,m5-daily
+QRC,1,online,none,none,1.4392213300731171,1.078892350898869,m5-daily
+QRC,1,online,recent,recency,1.1477990294315081,0.970046617689946,m5-daily
+QRC,7,fixed,GRU hidden,rbf,1.3768086467895648,1.0786196806549904,m5-daily
+QRC,7,fixed,Learned top-k,indexer + rbf,1.3768086467895648,1.0786196806549904,m5-daily
+QRC,7,fixed,"Learned top-k, matched settings",indexer + rbf,1.3768086467895648,1.0786196806549904,m5-daily
+QRC,7,fixed,Observation window,rbf,1.3806776259679483,1.0798007135784855,m5-daily
+QRC,7,fixed,none,none,1.4894170679843752,1.11958334187085,m5-daily
+QRC,7,fixed,recent,recency,1.3815514608763544,1.0804263396857614,m5-daily
+QRC,7,online,GRU hidden,rbf,1.1626717855971012,0.9831419811315949,m5-daily
+QRC,7,online,Learned top-k,indexer + rbf,1.1746904416844848,0.9910371347769853,m5-daily
+QRC,7,online,"Learned top-k, matched settings",indexer + rbf,1.1746904416844848,0.9910371347769853,m5-daily
+QRC,7,online,Observation window,rbf,1.1706007235234486,0.9862516362815055,m5-daily
+QRC,7,online,none,none,1.4894170679843752,1.11958334187085,m5-daily
+QRC,7,online,recent,recency,1.1764282308711647,0.9910508101961322,m5-daily
+QRC,14,fixed,GRU hidden,rbf,1.4151777350793546,1.1164994830301398,m5-daily
+QRC,14,fixed,Learned top-k,indexer + rbf,1.4196801790309985,1.1210947060813254,m5-daily
+QRC,14,fixed,"Learned top-k, matched settings",indexer + rbf,1.4151777350793546,1.1164994830301398,m5-daily
+QRC,14,fixed,Observation window,rbf,1.4058532762010023,1.1204073015546656,m5-daily
+QRC,14,fixed,none,none,1.5360666106298455,1.1669881710515722,m5-daily
+QRC,14,fixed,recent,recency,1.4065481264389,1.1192714010559124,m5-daily
+QRC,14,online,GRU hidden,rbf,1.206849435837405,1.0196742010627218,m5-daily
+QRC,14,online,Learned top-k,indexer + rbf,1.2149219358557077,1.0255573153437423,m5-daily
+QRC,14,online,"Learned top-k, matched settings",indexer + rbf,1.2149219358557077,1.0255573153437423,m5-daily
+QRC,14,online,Observation window,rbf,1.212256715049429,1.022225036100711,m5-daily
+QRC,14,online,none,none,1.5360666106298455,1.1669881710515722,m5-daily
+QRC,14,online,recent,recency,1.2145023567177935,1.0237472272937802,m5-daily
+QuLTSF,1,fixed,GRU hidden,rbf,1.2821300384343577,0.998394245476026,m5-daily
+QuLTSF,1,fixed,Learned top-k,indexer + rbf,1.2821300384343577,0.998394245476026,m5-daily
+QuLTSF,1,fixed,"Learned top-k, matched settings",indexer + rbf,1.2821300384343577,0.998394245476026,m5-daily
+QuLTSF,1,fixed,Observation window,rbf,1.285334526068841,1.001394542002261,m5-daily
+QuLTSF,1,fixed,none,none,1.4041508899967075,1.0239061318038838,m5-daily
+QuLTSF,1,fixed,recent,recency,1.2812401648775853,1.0089967449471815,m5-daily
+QuLTSF,1,online,GRU hidden,rbf,1.1037560425373985,0.937994623868397,m5-daily
+QuLTSF,1,online,Learned top-k,indexer + rbf,1.1163877630550696,0.9444068222723936,m5-daily
+QuLTSF,1,online,"Learned top-k, matched settings",indexer + rbf,1.1163877630550696,0.9444068222723936,m5-daily
+QuLTSF,1,online,Observation window,rbf,1.121782447800647,0.9433046522549313,m5-daily
+QuLTSF,1,online,none,none,1.4041508899967075,1.0239061318038838,m5-daily
+QuLTSF,1,online,recent,recency,1.129616625642161,0.9502320588447116,m5-daily
+QuLTSF,7,fixed,GRU hidden,rbf,1.3160399380994325,1.0316838061437241,m5-daily
+QuLTSF,7,fixed,Learned top-k,indexer + rbf,1.325097637213518,1.0343391415557557,m5-daily
+QuLTSF,7,fixed,"Learned top-k, matched settings",indexer + rbf,1.3160399380994325,1.0316838061437241,m5-daily
+QuLTSF,7,fixed,Observation window,rbf,1.3194456617611428,1.0327197082408244,m5-daily
+QuLTSF,7,fixed,none,none,1.4300974254739038,1.051108047363135,m5-daily
+QuLTSF,7,fixed,recent,recency,1.3167469221109476,1.0317551322773022,m5-daily
+QuLTSF,7,online,GRU hidden,rbf,1.1596932830298452,0.9771971225956696,m5-daily
+QuLTSF,7,online,Learned top-k,indexer + rbf,1.171342271825605,0.9844895462277593,m5-daily
+QuLTSF,7,online,"Learned top-k, matched settings",indexer + rbf,1.171342271825605,0.9844895462277593,m5-daily
+QuLTSF,7,online,Observation window,rbf,1.165159282132717,0.9786560087764447,m5-daily
+QuLTSF,7,online,none,none,1.4300974254739038,1.051108047363135,m5-daily
+QuLTSF,7,online,recent,recency,1.1650993922435116,0.9807946693715912,m5-daily
+QuLTSF,14,fixed,GRU hidden,rbf,1.3565593882048435,1.0581586485132126,m5-daily
+QuLTSF,14,fixed,Learned top-k,indexer + rbf,1.365547557811839,1.0672020754292968,m5-daily
+QuLTSF,14,fixed,"Learned top-k, matched settings",indexer + rbf,1.3565593882048435,1.0581586485132126,m5-daily
+QuLTSF,14,fixed,Observation window,rbf,1.3588351877446148,1.0595546848050035,m5-daily
+QuLTSF,14,fixed,none,none,1.461197260716942,1.0812243256520313,m5-daily
+QuLTSF,14,fixed,recent,recency,1.3495591926612784,1.0638853751442061,m5-daily
+QuLTSF,14,online,GRU hidden,rbf,1.1967345357669128,1.0091363640475208,m5-daily
+QuLTSF,14,online,Learned top-k,indexer + rbf,1.2042537564824556,1.0137950543928473,m5-daily
+QuLTSF,14,online,"Learned top-k, matched settings",indexer + rbf,1.203035546289535,1.0135456980035276,m5-daily
+QuLTSF,14,online,Observation window,rbf,1.2013131959646919,1.0107770886926561,m5-daily
+QuLTSF,14,online,none,none,1.461197260716942,1.0812243256520313,m5-daily
+QuLTSF,14,online,recent,recency,1.2050278005748778,1.0159853134882835,m5-daily
+Ridge,1,fixed,GRU hidden,rbf,1.2590978793002585,0.9947730830262198,m5-daily
+Ridge,1,fixed,Learned top-k,indexer + rbf,1.2590978793002585,0.9947730830262198,m5-daily
+Ridge,1,fixed,"Learned top-k, matched settings",indexer + rbf,1.2590978793002585,0.9947730830262198,m5-daily
+Ridge,1,fixed,Observation window,rbf,1.2587241952396135,0.993772080350503,m5-daily
+Ridge,1,fixed,none,none,1.3156227012987258,1.0070892823887299,m5-daily
+Ridge,1,fixed,recent,recency,1.2628882472113987,0.9973004877512311,m5-daily
+Ridge,1,online,GRU hidden,rbf,1.1387066953887397,0.9527234473291741,m5-daily
+Ridge,1,online,Learned top-k,indexer + rbf,1.1490413054788549,0.9579267928773503,m5-daily
+Ridge,1,online,"Learned top-k, matched settings",indexer + rbf,1.1490413054788549,0.9579267928773503,m5-daily
+Ridge,1,online,Observation window,rbf,1.1440118312146146,0.950767862218543,m5-daily
+Ridge,1,online,none,none,1.3156227012987258,1.0070892823887299,m5-daily
+Ridge,1,online,recent,recency,1.1567945726063167,0.9615917245039041,m5-daily
+Ridge,7,fixed,GRU hidden,rbf,1.3488483406657363,1.0528142290091453,m5-daily
+Ridge,7,fixed,Learned top-k,indexer + rbf,1.3667770674102153,1.0532541266000415,m5-daily
+Ridge,7,fixed,"Learned top-k, matched settings",indexer + rbf,1.3488483406657363,1.0528142290091453,m5-daily
+Ridge,7,fixed,Observation window,rbf,1.3530970144273562,1.0544587616601984,m5-daily
+Ridge,7,fixed,none,none,1.4438017516901036,1.0690427005854495,m5-daily
+Ridge,7,fixed,recent,recency,1.3673518897653874,1.0562598743415814,m5-daily
+Ridge,7,online,GRU hidden,rbf,1.1748629471765804,0.9907986537062153,m5-daily
+Ridge,7,online,Learned top-k,indexer + rbf,1.1857601615628017,0.998817219450944,m5-daily
+Ridge,7,online,"Learned top-k, matched settings",indexer + rbf,1.1857601615628017,0.998817219450944,m5-daily
+Ridge,7,online,Observation window,rbf,1.1734401325289956,0.9879030551692142,m5-daily
+Ridge,7,online,none,none,1.4438017516901036,1.0690427005854495,m5-daily
+Ridge,7,online,recent,recency,1.1869228839193038,0.9981888672335756,m5-daily
+Ridge,14,fixed,GRU hidden,rbf,1.4164321698883464,1.0963918774654176,m5-daily
+Ridge,14,fixed,Learned top-k,indexer + rbf,1.4170043563168482,1.1013433678065894,m5-daily
+Ridge,14,fixed,"Learned top-k, matched settings",indexer + rbf,1.4170043563168482,1.1013433678065894,m5-daily
+Ridge,14,fixed,Observation window,rbf,1.40326758950988,1.093723503244731,m5-daily
+Ridge,14,fixed,none,none,1.48972836312958,1.1138442359920102,m5-daily
+Ridge,14,fixed,recent,recency,1.4064998625660767,1.096412978685997,m5-daily
+Ridge,14,online,GRU hidden,rbf,1.2348077413650362,1.0309607509581864,m5-daily
+Ridge,14,online,Learned top-k,indexer + rbf,1.2468536108164603,1.040401013953228,m5-daily
+Ridge,14,online,"Learned top-k, matched settings",indexer + rbf,1.2468536108164603,1.040401013953228,m5-daily
+Ridge,14,online,Observation window,rbf,1.235416311635943,1.031127396353363,m5-daily
+Ridge,14,online,none,none,1.48972836312958,1.1138442359920102,m5-daily
+Ridge,14,online,recent,recency,1.2465753900751395,1.0387422832635875,m5-daily

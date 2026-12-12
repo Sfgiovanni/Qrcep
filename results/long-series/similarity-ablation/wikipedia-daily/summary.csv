@@ -1,0 +1,721 @@
+model,horizon,memory,representation,similarity,rmse,nrmse,dataset
+GRU,1,fixed,GRU hidden,cosine,2.3631038271195224,1.43163635727063,wikipedia-daily
+GRU,1,fixed,GRU hidden,cosine_squared,2.3414115970234506,1.439446147599511,wikipedia-daily
+GRU,1,fixed,GRU hidden,rbf,2.544983326961056,1.40322040416722,wikipedia-daily
+GRU,1,fixed,LSTM hidden,cosine,2.9533622475500443,1.508716935420206,wikipedia-daily
+GRU,1,fixed,LSTM hidden,cosine_squared,2.98612850980442,1.53407696129515,wikipedia-daily
+GRU,1,fixed,LSTM hidden,rbf,2.69114144987406,1.3923948325538487,wikipedia-daily
+GRU,1,fixed,QLSTM Z,cosine,2.521272969398846,1.4229645443304437,wikipedia-daily
+GRU,1,fixed,QLSTM Z,cosine_squared,2.5038956789574023,1.4356325984992582,wikipedia-daily
+GRU,1,fixed,QLSTM Z,rbf,2.5448745883731982,1.3468093523563487,wikipedia-daily
+GRU,1,fixed,QLSTM state,fidelity,2.579163978705286,1.3648101368747458,wikipedia-daily
+GRU,1,fixed,QRC Z,cosine,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,fixed,QRC Z,cosine_squared,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,fixed,QRC Z,rbf,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,fixed,QRC state,fidelity,2.315070673378726,1.3128516475341208,wikipedia-daily
+GRU,1,fixed,QuLTSF Z,cosine,2.509867550676896,1.4927946517238415,wikipedia-daily
+GRU,1,fixed,QuLTSF Z,cosine_squared,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,fixed,QuLTSF Z,rbf,2.8762622320245694,1.735344252489749,wikipedia-daily
+GRU,1,fixed,QuLTSF state,fidelity,2.3645530930164544,1.3320061165696904,wikipedia-daily
+GRU,1,fixed,none,none,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,fixed,recent,recency,4.199535847334473,3.801231577443133,wikipedia-daily
+GRU,1,online,GRU hidden,cosine,2.650407994041183,1.4338257017718956,wikipedia-daily
+GRU,1,online,GRU hidden,cosine_squared,2.667402923332655,1.4838012384380577,wikipedia-daily
+GRU,1,online,GRU hidden,rbf,2.491671846742574,1.2955098983492659,wikipedia-daily
+GRU,1,online,LSTM hidden,cosine,2.800621607748076,1.4335404572946637,wikipedia-daily
+GRU,1,online,LSTM hidden,cosine_squared,2.815694202001008,1.4375044631482463,wikipedia-daily
+GRU,1,online,LSTM hidden,rbf,2.771024563721967,1.3948920628122483,wikipedia-daily
+GRU,1,online,QLSTM Z,cosine,2.6989991086766043,1.4240751466580013,wikipedia-daily
+GRU,1,online,QLSTM Z,cosine_squared,2.663779521423268,1.4121815648157943,wikipedia-daily
+GRU,1,online,QLSTM Z,rbf,2.509919048179285,1.2774784813614366,wikipedia-daily
+GRU,1,online,QLSTM state,fidelity,2.556324093286699,1.376193981919136,wikipedia-daily
+GRU,1,online,QRC Z,cosine,2.581044951172394,1.4993789772606423,wikipedia-daily
+GRU,1,online,QRC Z,cosine_squared,2.723797426632081,1.6508478509377391,wikipedia-daily
+GRU,1,online,QRC Z,rbf,2.4700916005245688,1.463070704402081,wikipedia-daily
+GRU,1,online,QRC state,fidelity,2.6009937361652566,1.469781195457614,wikipedia-daily
+GRU,1,online,QuLTSF Z,cosine,2.5839665214712846,1.3167673458713978,wikipedia-daily
+GRU,1,online,QuLTSF Z,cosine_squared,2.5678624280284015,1.348308318586583,wikipedia-daily
+GRU,1,online,QuLTSF Z,rbf,2.7062721929412663,1.34523787494609,wikipedia-daily
+GRU,1,online,QuLTSF state,fidelity,2.6311007483403994,1.3075259925311462,wikipedia-daily
+GRU,1,online,none,none,2.1789655771213337,1.2476890360363033,wikipedia-daily
+GRU,1,online,recent,recency,2.07632734744188,0.9634625954989422,wikipedia-daily
+GRU,7,fixed,GRU hidden,cosine,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,GRU hidden,cosine_squared,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,GRU hidden,rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,LSTM hidden,cosine,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,LSTM hidden,cosine_squared,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,LSTM hidden,rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QLSTM Z,cosine,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QLSTM Z,cosine_squared,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QLSTM Z,rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QLSTM state,fidelity,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QRC Z,cosine,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QRC Z,cosine_squared,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QRC Z,rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QRC state,fidelity,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QuLTSF Z,cosine,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QuLTSF Z,cosine_squared,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QuLTSF Z,rbf,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,QuLTSF state,fidelity,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,none,none,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,fixed,recent,recency,3.130353827188041,2.805554504417822,wikipedia-daily
+GRU,7,online,GRU hidden,cosine,4.1443674983038985,2.6830768622185692,wikipedia-daily
+GRU,7,online,GRU hidden,cosine_squared,2.9673695240543796,1.906340296856751,wikipedia-daily
+GRU,7,online,GRU hidden,rbf,2.9363858637932685,1.852509718181901,wikipedia-daily
+GRU,7,online,LSTM hidden,cosine,3.2937801047671997,2.1761372160144443,wikipedia-daily
+GRU,7,online,LSTM hidden,cosine_squared,3.292598751013614,2.1756984883146173,wikipedia-daily
+GRU,7,online,LSTM hidden,rbf,3.2572192287907926,2.1159449281050877,wikipedia-daily
+GRU,7,online,QLSTM Z,cosine,3.1462731936674877,2.2104947043588927,wikipedia-daily
+GRU,7,online,QLSTM Z,cosine_squared,3.163880649675094,2.2264257265385505,wikipedia-daily
+GRU,7,online,QLSTM Z,rbf,3.1422906407957787,2.2044153358686978,wikipedia-daily
+GRU,7,online,QLSTM state,fidelity,2.5111228758892614,1.7061687654020528,wikipedia-daily
+GRU,7,online,QRC Z,cosine,2.7939130432466373,1.856621665939225,wikipedia-daily
+GRU,7,online,QRC Z,cosine_squared,2.9670184649498346,2.00075858817277,wikipedia-daily
+GRU,7,online,QRC Z,rbf,2.7143537998143636,1.7582780776823619,wikipedia-daily
+GRU,7,online,QRC state,fidelity,2.7755919256896466,1.7779039239189416,wikipedia-daily
+GRU,7,online,QuLTSF Z,cosine,2.7325120301077286,1.8521823636964432,wikipedia-daily
+GRU,7,online,QuLTSF Z,cosine_squared,2.5915912029908506,1.766586182061019,wikipedia-daily
+GRU,7,online,QuLTSF Z,rbf,2.6311835391867384,1.7671424436333392,wikipedia-daily
+GRU,7,online,QuLTSF state,fidelity,2.566514917600226,1.7391910003145272,wikipedia-daily
+GRU,7,online,none,none,2.354737353321199,1.9186392473544887,wikipedia-daily
+GRU,7,online,recent,recency,2.241718823414842,1.1981850985910445,wikipedia-daily
+GRU,14,fixed,GRU hidden,cosine,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,GRU hidden,cosine_squared,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,GRU hidden,rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,LSTM hidden,cosine,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,LSTM hidden,cosine_squared,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,LSTM hidden,rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QLSTM Z,cosine,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QLSTM Z,cosine_squared,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QLSTM Z,rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QLSTM state,fidelity,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QRC Z,cosine,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QRC Z,cosine_squared,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QRC Z,rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QRC state,fidelity,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QuLTSF Z,cosine,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QuLTSF Z,cosine_squared,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QuLTSF Z,rbf,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,QuLTSF state,fidelity,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,none,none,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,fixed,recent,recency,3.1994925249656196,3.0962504320078676,wikipedia-daily
+GRU,14,online,GRU hidden,cosine,2.6143677374699608,2.159545385278311,wikipedia-daily
+GRU,14,online,GRU hidden,cosine_squared,2.7082378920598207,2.2826258704030127,wikipedia-daily
+GRU,14,online,GRU hidden,rbf,2.700568008517047,2.2506456664203442,wikipedia-daily
+GRU,14,online,LSTM hidden,cosine,2.690878964219536,2.163069410189279,wikipedia-daily
+GRU,14,online,LSTM hidden,cosine_squared,2.6907409092251746,2.1629339850013136,wikipedia-daily
+GRU,14,online,LSTM hidden,rbf,2.694242578241015,2.1636329933829197,wikipedia-daily
+GRU,14,online,QLSTM Z,cosine,2.67882145787788,2.1839022870513634,wikipedia-daily
+GRU,14,online,QLSTM Z,cosine_squared,2.6786362460838937,2.186724882411166,wikipedia-daily
+GRU,14,online,QLSTM Z,rbf,2.591561953386567,2.1165855392474753,wikipedia-daily
+GRU,14,online,QLSTM state,fidelity,2.811358804766679,2.3276361695707237,wikipedia-daily
+GRU,14,online,QRC Z,cosine,3.1178182171447766,2.4719517859058704,wikipedia-daily
+GRU,14,online,QRC Z,cosine_squared,3.1828500162548345,2.4963390158712606,wikipedia-daily
+GRU,14,online,QRC Z,rbf,3.0833121465909663,2.416338914401652,wikipedia-daily
+GRU,14,online,QRC state,fidelity,2.90494833862046,2.1420518534092277,wikipedia-daily
+GRU,14,online,QuLTSF Z,cosine,2.894141322485002,1.981527353063147,wikipedia-daily
+GRU,14,online,QuLTSF Z,cosine_squared,2.662892478251098,2.1718372985243675,wikipedia-daily
+GRU,14,online,QuLTSF Z,rbf,2.8145164977513115,1.9289968748598711,wikipedia-daily
+GRU,14,online,QuLTSF state,fidelity,3.421705956691603,2.916442234593779,wikipedia-daily
+GRU,14,online,none,none,2.431515319030893,2.6386455652301897,wikipedia-daily
+GRU,14,online,recent,recency,2.3364778365375973,1.4253442000694403,wikipedia-daily
+LSTM,1,fixed,GRU hidden,cosine,2.1557274989297577,1.4059148031892394,wikipedia-daily
+LSTM,1,fixed,GRU hidden,cosine_squared,2.1518244767150794,1.439180129425852,wikipedia-daily
+LSTM,1,fixed,GRU hidden,rbf,2.1820547719381014,1.381578218884728,wikipedia-daily
+LSTM,1,fixed,LSTM hidden,cosine,2.3472643176904584,1.5071926772839586,wikipedia-daily
+LSTM,1,fixed,LSTM hidden,cosine_squared,2.3496818775218995,1.508475274235065,wikipedia-daily
+LSTM,1,fixed,LSTM hidden,rbf,2.268761799579584,1.4581992340948922,wikipedia-daily
+LSTM,1,fixed,QLSTM Z,cosine,2.2900701307596787,1.450526398462142,wikipedia-daily
+LSTM,1,fixed,QLSTM Z,cosine_squared,2.3467638621667883,1.4964455485168215,wikipedia-daily
+LSTM,1,fixed,QLSTM Z,rbf,2.3769272318237125,1.5120669247309468,wikipedia-daily
+LSTM,1,fixed,QLSTM state,fidelity,2.624471887524262,1.6457905996601534,wikipedia-daily
+LSTM,1,fixed,QRC Z,cosine,2.0574575997968867,1.3173663868783525,wikipedia-daily
+LSTM,1,fixed,QRC Z,cosine_squared,2.0341242725031794,1.295754229333333,wikipedia-daily
+LSTM,1,fixed,QRC Z,rbf,2.0304220001862956,1.2868808861989838,wikipedia-daily
+LSTM,1,fixed,QRC state,fidelity,2.0295267203341654,1.286362823683503,wikipedia-daily
+LSTM,1,fixed,QuLTSF Z,cosine,2.5078959904981106,1.6920402201918012,wikipedia-daily
+LSTM,1,fixed,QuLTSF Z,cosine_squared,2.160610264010452,1.4144927060040013,wikipedia-daily
+LSTM,1,fixed,QuLTSF Z,rbf,2.732986297336447,1.8169138161223302,wikipedia-daily
+LSTM,1,fixed,QuLTSF state,fidelity,2.245186446241067,1.3937304145242337,wikipedia-daily
+LSTM,1,fixed,none,none,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,fixed,recent,recency,2.051790339066798,1.2919495824718725,wikipedia-daily
+LSTM,1,online,GRU hidden,cosine,2.549471459338483,1.6090524045445564,wikipedia-daily
+LSTM,1,online,GRU hidden,cosine_squared,2.5768856376100864,1.642340936633885,wikipedia-daily
+LSTM,1,online,GRU hidden,rbf,2.7393413115235035,1.689909418519738,wikipedia-daily
+LSTM,1,online,LSTM hidden,cosine,2.610365225637246,1.6743031712827592,wikipedia-daily
+LSTM,1,online,LSTM hidden,cosine_squared,2.5410507892526732,1.6069668179227345,wikipedia-daily
+LSTM,1,online,LSTM hidden,rbf,2.6443921613032115,1.5950074260268812,wikipedia-daily
+LSTM,1,online,QLSTM Z,cosine,3.3007016256340544,2.1376032134517087,wikipedia-daily
+LSTM,1,online,QLSTM Z,cosine_squared,3.4223789256558232,2.2022078319690084,wikipedia-daily
+LSTM,1,online,QLSTM Z,rbf,2.808310593261656,1.6823664958564957,wikipedia-daily
+LSTM,1,online,QLSTM state,fidelity,2.7847411948298535,1.6899328443638155,wikipedia-daily
+LSTM,1,online,QRC Z,cosine,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,online,QRC Z,cosine_squared,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,online,QRC Z,rbf,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,online,QRC state,fidelity,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,online,QuLTSF Z,cosine,2.332025364009561,1.3390330189385493,wikipedia-daily
+LSTM,1,online,QuLTSF Z,cosine_squared,2.3373729515082107,1.35771480697485,wikipedia-daily
+LSTM,1,online,QuLTSF Z,rbf,2.395496463850772,1.3155949117303023,wikipedia-daily
+LSTM,1,online,QuLTSF state,fidelity,2.5483567578828077,1.5168872459026992,wikipedia-daily
+LSTM,1,online,none,none,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,1,online,recent,recency,2.0114534319638526,1.3020892218264253,wikipedia-daily
+LSTM,7,fixed,GRU hidden,cosine,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,GRU hidden,cosine_squared,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,GRU hidden,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,LSTM hidden,cosine,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,LSTM hidden,cosine_squared,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,LSTM hidden,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QLSTM Z,cosine,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QLSTM Z,cosine_squared,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QLSTM Z,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QLSTM state,fidelity,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QRC Z,cosine,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QRC Z,cosine_squared,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QRC Z,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QRC state,fidelity,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QuLTSF Z,cosine,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QuLTSF Z,cosine_squared,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QuLTSF Z,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,QuLTSF state,fidelity,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,none,none,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,fixed,recent,recency,2.8241139632833625,1.8029445545959384,wikipedia-daily
+LSTM,7,online,GRU hidden,cosine,4.255497700838575,2.7767059044105546,wikipedia-daily
+LSTM,7,online,GRU hidden,cosine_squared,4.527938665767368,2.9486235622893013,wikipedia-daily
+LSTM,7,online,GRU hidden,rbf,4.267926532555394,2.7006737445960476,wikipedia-daily
+LSTM,7,online,LSTM hidden,cosine,3.996975441541135,2.308863865543439,wikipedia-daily
+LSTM,7,online,LSTM hidden,cosine_squared,4.0105879728937035,2.3219845133589727,wikipedia-daily
+LSTM,7,online,LSTM hidden,rbf,3.9621523575196917,2.25217850118283,wikipedia-daily
+LSTM,7,online,QLSTM Z,cosine,4.547329803531854,2.9081088674747293,wikipedia-daily
+LSTM,7,online,QLSTM Z,cosine_squared,4.6350153531926415,2.974273532263528,wikipedia-daily
+LSTM,7,online,QLSTM Z,rbf,4.827681825637121,3.016401292557898,wikipedia-daily
+LSTM,7,online,QLSTM state,fidelity,4.105293642442491,2.5337666611667404,wikipedia-daily
+LSTM,7,online,QRC Z,cosine,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,online,QRC Z,cosine_squared,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,online,QRC Z,rbf,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,online,QRC state,fidelity,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,online,QuLTSF Z,cosine,3.227613796399335,2.1378818177047734,wikipedia-daily
+LSTM,7,online,QuLTSF Z,cosine_squared,3.3518600357874897,2.256737008523417,wikipedia-daily
+LSTM,7,online,QuLTSF Z,rbf,2.85266286665905,1.8452941410825532,wikipedia-daily
+LSTM,7,online,QuLTSF state,fidelity,2.897599856216839,1.8800473699942872,wikipedia-daily
+LSTM,7,online,none,none,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,7,online,recent,recency,2.7328314041374413,1.936389436724288,wikipedia-daily
+LSTM,14,fixed,GRU hidden,cosine,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,GRU hidden,cosine_squared,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,GRU hidden,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,LSTM hidden,cosine,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,LSTM hidden,cosine_squared,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,LSTM hidden,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QLSTM Z,cosine,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QLSTM Z,cosine_squared,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QLSTM Z,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QLSTM state,fidelity,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QRC Z,cosine,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QRC Z,cosine_squared,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QRC Z,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QRC state,fidelity,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QuLTSF Z,cosine,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QuLTSF Z,cosine_squared,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QuLTSF Z,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,QuLTSF state,fidelity,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,none,none,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,fixed,recent,recency,2.9344713757282754,2.1156398988164438,wikipedia-daily
+LSTM,14,online,GRU hidden,cosine,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,GRU hidden,cosine_squared,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,GRU hidden,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,LSTM hidden,cosine,3.2698264025017116,2.271882574258025,wikipedia-daily
+LSTM,14,online,LSTM hidden,cosine_squared,3.292489281621683,2.2946399595973275,wikipedia-daily
+LSTM,14,online,LSTM hidden,rbf,3.3009941859903424,2.309272995214284,wikipedia-daily
+LSTM,14,online,QLSTM Z,cosine,3.566889660433753,2.348536694246978,wikipedia-daily
+LSTM,14,online,QLSTM Z,cosine_squared,3.5598447631919274,2.3515331191674655,wikipedia-daily
+LSTM,14,online,QLSTM Z,rbf,3.210677917863572,2.2801957389798932,wikipedia-daily
+LSTM,14,online,QLSTM state,fidelity,3.18686313246267,2.255110753746234,wikipedia-daily
+LSTM,14,online,QRC Z,cosine,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,QRC Z,cosine_squared,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,QRC Z,rbf,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,QRC state,fidelity,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,QuLTSF Z,cosine,3.0915107207768187,2.1240273599696566,wikipedia-daily
+LSTM,14,online,QuLTSF Z,cosine_squared,3.0686906569972137,2.1163510791854905,wikipedia-daily
+LSTM,14,online,QuLTSF Z,rbf,3.293492148452054,2.066230149802467,wikipedia-daily
+LSTM,14,online,QuLTSF state,fidelity,3.423474473756752,2.451156654113169,wikipedia-daily
+LSTM,14,online,none,none,2.855744891810056,2.156001364949262,wikipedia-daily
+LSTM,14,online,recent,recency,2.855744891810056,2.156001364949262,wikipedia-daily
+QLSTM,1,fixed,GRU hidden,cosine,2.164384678482303,1.4160576387344905,wikipedia-daily
+QLSTM,1,fixed,GRU hidden,cosine_squared,2.160788732642245,1.4527913293891626,wikipedia-daily
+QLSTM,1,fixed,GRU hidden,rbf,2.1906725197362826,1.3860590151177261,wikipedia-daily
+QLSTM,1,fixed,LSTM hidden,cosine,2.354926175449813,1.5160230139989583,wikipedia-daily
+QLSTM,1,fixed,LSTM hidden,cosine_squared,2.35738358181906,1.517305728030775,wikipedia-daily
+QLSTM,1,fixed,LSTM hidden,rbf,2.276586427454714,1.467324834125592,wikipedia-daily
+QLSTM,1,fixed,QLSTM Z,cosine,2.298222582651576,1.462049920215188,wikipedia-daily
+QLSTM,1,fixed,QLSTM Z,cosine_squared,2.354943241581173,1.508246300009135,wikipedia-daily
+QLSTM,1,fixed,QLSTM Z,rbf,2.3850834540278,1.5238259807537593,wikipedia-daily
+QLSTM,1,fixed,QLSTM state,fidelity,2.6324680409370145,1.6561929550606027,wikipedia-daily
+QLSTM,1,fixed,QRC Z,cosine,2.0665564242675347,1.3266630691877586,wikipedia-daily
+QLSTM,1,fixed,QRC Z,cosine_squared,2.0427815074440474,1.3039687001377565,wikipedia-daily
+QLSTM,1,fixed,QRC Z,rbf,2.0394442606047654,1.2949819666626847,wikipedia-daily
+QLSTM,1,fixed,QRC state,fidelity,2.0385341709926226,1.2944094885215427,wikipedia-daily
+QLSTM,1,fixed,QuLTSF Z,cosine,2.5174926578581065,1.7018463541405178,wikipedia-daily
+QLSTM,1,fixed,QuLTSF Z,cosine_squared,2.169343396218366,1.4253856829984808,wikipedia-daily
+QLSTM,1,fixed,QuLTSF Z,rbf,2.742010549952076,1.8200587780888284,wikipedia-daily
+QLSTM,1,fixed,QuLTSF state,fidelity,2.2530462456073828,1.3938357496419247,wikipedia-daily
+QLSTM,1,fixed,none,none,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,fixed,recent,recency,2.059367505471381,1.2949282907895532,wikipedia-daily
+QLSTM,1,online,GRU hidden,cosine,2.5442668453667867,1.603904069169688,wikipedia-daily
+QLSTM,1,online,GRU hidden,cosine_squared,2.5830411351663742,1.652340500729621,wikipedia-daily
+QLSTM,1,online,GRU hidden,rbf,2.7446968544980086,1.6961713881965372,wikipedia-daily
+QLSTM,1,online,LSTM hidden,cosine,2.8015169961848168,1.7449709484455531,wikipedia-daily
+QLSTM,1,online,LSTM hidden,cosine_squared,2.684850051761566,1.6374826322165206,wikipedia-daily
+QLSTM,1,online,LSTM hidden,rbf,2.6498095275335256,1.598347598969691,wikipedia-daily
+QLSTM,1,online,QLSTM Z,cosine,3.3029141388834686,2.1381655681015563,wikipedia-daily
+QLSTM,1,online,QLSTM Z,cosine_squared,3.4244782858612566,2.2027221310371727,wikipedia-daily
+QLSTM,1,online,QLSTM Z,rbf,2.8112242758742862,1.6828569449399373,wikipedia-daily
+QLSTM,1,online,QLSTM state,fidelity,2.788624950118999,1.6903817743309624,wikipedia-daily
+QLSTM,1,online,QRC Z,cosine,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,online,QRC Z,cosine_squared,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,online,QRC Z,rbf,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,online,QRC state,fidelity,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,online,QuLTSF Z,cosine,2.340434082046229,1.3475479461409832,wikipedia-daily
+QLSTM,1,online,QuLTSF Z,cosine_squared,2.3454867947236333,1.3646222976395916,wikipedia-daily
+QLSTM,1,online,QuLTSF Z,rbf,2.4023207302962932,1.3182116237344152,wikipedia-daily
+QLSTM,1,online,QuLTSF state,fidelity,2.5546068202893637,1.5215805377641136,wikipedia-daily
+QLSTM,1,online,none,none,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,1,online,recent,recency,2.019949123516762,1.3194148471630365,wikipedia-daily
+QLSTM,7,fixed,GRU hidden,cosine,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,GRU hidden,cosine_squared,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,GRU hidden,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,LSTM hidden,cosine,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,LSTM hidden,cosine_squared,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,LSTM hidden,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QLSTM Z,cosine,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QLSTM Z,cosine_squared,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QLSTM Z,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QLSTM state,fidelity,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QRC Z,cosine,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QRC Z,cosine_squared,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QRC Z,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QRC state,fidelity,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QuLTSF Z,cosine,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QuLTSF Z,cosine_squared,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QuLTSF Z,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,QuLTSF state,fidelity,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,none,none,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,fixed,recent,recency,2.835929499336709,1.834608768549837,wikipedia-daily
+QLSTM,7,online,GRU hidden,cosine,4.2637967942398305,2.8195667071605985,wikipedia-daily
+QLSTM,7,online,GRU hidden,cosine_squared,4.536049343560805,2.9915414971149854,wikipedia-daily
+QLSTM,7,online,GRU hidden,rbf,4.276283649892706,2.7441759072264653,wikipedia-daily
+QLSTM,7,online,LSTM hidden,cosine,4.00479025436625,2.3284420789706477,wikipedia-daily
+QLSTM,7,online,LSTM hidden,cosine_squared,4.018611160469819,2.34173580960655,wikipedia-daily
+QLSTM,7,online,LSTM hidden,rbf,3.9700366122092854,2.272161865103863,wikipedia-daily
+QLSTM,7,online,QLSTM Z,cosine,4.552322032211554,2.9278042881593893,wikipedia-daily
+QLSTM,7,online,QLSTM Z,cosine_squared,4.6398516783962584,2.993828816712153,wikipedia-daily
+QLSTM,7,online,QLSTM Z,rbf,4.832562200509867,3.0359076620069345,wikipedia-daily
+QLSTM,7,online,QLSTM state,fidelity,4.112692830495263,2.5758695858469602,wikipedia-daily
+QLSTM,7,online,QRC Z,cosine,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,online,QRC Z,cosine_squared,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,online,QRC Z,rbf,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,online,QRC state,fidelity,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,online,QuLTSF Z,cosine,3.2398009188590793,2.2042075116904307,wikipedia-daily
+QLSTM,7,online,QuLTSF Z,cosine_squared,3.3637521727205946,2.3228432416115323,wikipedia-daily
+QLSTM,7,online,QuLTSF Z,rbf,2.865068921369037,1.911508283751922,wikipedia-daily
+QLSTM,7,online,QuLTSF state,fidelity,3.473829897125137,2.407175296140715,wikipedia-daily
+QLSTM,7,online,none,none,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,7,online,recent,recency,2.745685408586826,2.023775863956964,wikipedia-daily
+QLSTM,14,fixed,GRU hidden,cosine,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,GRU hidden,cosine_squared,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,GRU hidden,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,LSTM hidden,cosine,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,LSTM hidden,cosine_squared,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,LSTM hidden,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QLSTM Z,cosine,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QLSTM Z,cosine_squared,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QLSTM Z,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QLSTM state,fidelity,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QRC Z,cosine,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QRC Z,cosine_squared,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QRC Z,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QRC state,fidelity,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QuLTSF Z,cosine,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QuLTSF Z,cosine_squared,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QuLTSF Z,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,QuLTSF state,fidelity,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,none,none,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,fixed,recent,recency,2.9479268304721935,2.189374896859497,wikipedia-daily
+QLSTM,14,online,GRU hidden,cosine,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,GRU hidden,cosine_squared,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,GRU hidden,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,LSTM hidden,cosine,3.2813640928390977,2.3486059451717582,wikipedia-daily
+QLSTM,14,online,LSTM hidden,cosine_squared,3.3040904709046064,2.371437808476348,wikipedia-daily
+QLSTM,14,online,LSTM hidden,rbf,3.312373991320837,2.386142686959931,wikipedia-daily
+QLSTM,14,online,QLSTM Z,cosine,3.5764473093664364,2.3997358112909573,wikipedia-daily
+QLSTM,14,online,QLSTM Z,cosine_squared,3.5692060255457085,2.402566007612433,wikipedia-daily
+QLSTM,14,online,QLSTM Z,rbf,3.221978399823552,2.3573738943241627,wikipedia-daily
+QLSTM,14,online,QLSTM state,fidelity,3.5563146457256263,2.4139312990128574,wikipedia-daily
+QLSTM,14,online,QRC Z,cosine,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,QRC Z,cosine_squared,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,QRC Z,rbf,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,QRC state,fidelity,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,QuLTSF Z,cosine,3.104831346085545,2.2025559719834478,wikipedia-daily
+QLSTM,14,online,QuLTSF Z,cosine_squared,3.0819495201266998,2.194879959321077,wikipedia-daily
+QLSTM,14,online,QuLTSF Z,rbf,3.305772066745767,2.1205067820427423,wikipedia-daily
+QLSTM,14,online,QuLTSF state,fidelity,3.4355916679361163,2.5292075749336353,wikipedia-daily
+QLSTM,14,online,none,none,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QLSTM,14,online,recent,recency,2.8695462350559495,2.2590364459549623,wikipedia-daily
+QRC,1,fixed,GRU hidden,cosine,2.4995491299707147,2.0214717118565106,wikipedia-daily
+QRC,1,fixed,GRU hidden,cosine_squared,2.488781562415283,2.0462055563481325,wikipedia-daily
+QRC,1,fixed,GRU hidden,rbf,2.8212851835574253,1.9550381059574269,wikipedia-daily
+QRC,1,fixed,LSTM hidden,cosine,3.054955457222621,1.984498637390156,wikipedia-daily
+QRC,1,fixed,LSTM hidden,cosine_squared,3.087395865873143,2.010853175418922,wikipedia-daily
+QRC,1,fixed,LSTM hidden,rbf,2.9000380428239327,1.8752037714353933,wikipedia-daily
+QRC,1,fixed,QLSTM Z,cosine,2.6488227139279354,1.9618099635842787,wikipedia-daily
+QRC,1,fixed,QLSTM Z,cosine_squared,2.634456473581691,1.982306025282613,wikipedia-daily
+QRC,1,fixed,QLSTM Z,rbf,2.6644357548851527,1.8435472080881807,wikipedia-daily
+QRC,1,fixed,QLSTM state,fidelity,2.6982052196405655,1.8589274404087333,wikipedia-daily
+QRC,1,fixed,QRC Z,cosine,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,fixed,QRC Z,cosine_squared,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,fixed,QRC Z,rbf,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,fixed,QRC state,fidelity,2.4499607345050953,1.8756246151932126,wikipedia-daily
+QRC,1,fixed,QuLTSF Z,cosine,2.6517095730568436,2.0929729264960852,wikipedia-daily
+QRC,1,fixed,QuLTSF Z,cosine_squared,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,fixed,QuLTSF Z,rbf,3.0154017388061236,2.3289142663259526,wikipedia-daily
+QRC,1,fixed,QuLTSF state,fidelity,2.58589728073248,1.9422421710950177,wikipedia-daily
+QRC,1,fixed,none,none,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,fixed,recent,recency,3.1011502118111,2.975449446946893,wikipedia-daily
+QRC,1,online,GRU hidden,cosine,2.692211696212833,1.5983914544740774,wikipedia-daily
+QRC,1,online,GRU hidden,cosine_squared,2.709725108702695,1.6492564984740474,wikipedia-daily
+QRC,1,online,GRU hidden,rbf,2.5356813272519565,1.4599489192900579,wikipedia-daily
+QRC,1,online,LSTM hidden,cosine,2.845326341343248,1.5833273425847658,wikipedia-daily
+QRC,1,online,LSTM hidden,cosine_squared,2.8608850895401337,1.5873173015177116,wikipedia-daily
+QRC,1,online,LSTM hidden,rbf,2.8165596042170358,1.545385997318518,wikipedia-daily
+QRC,1,online,QLSTM Z,cosine,2.7490029605979744,1.5797032012345265,wikipedia-daily
+QRC,1,online,QLSTM Z,cosine_squared,2.716648816165683,1.5689219234497722,wikipedia-daily
+QRC,1,online,QLSTM Z,rbf,2.634323536742177,1.5287740408326989,wikipedia-daily
+QRC,1,online,QLSTM state,fidelity,2.603581295200321,1.5293570284818983,wikipedia-daily
+QRC,1,online,QRC Z,cosine,2.637382804585315,1.6889667759775455,wikipedia-daily
+QRC,1,online,QRC Z,cosine_squared,2.7831519120978676,1.8526306231286243,wikipedia-daily
+QRC,1,online,QRC Z,rbf,2.7323397439485637,1.7799879665948308,wikipedia-daily
+QRC,1,online,QRC state,fidelity,2.6379476323662616,1.653669081898435,wikipedia-daily
+QRC,1,online,QuLTSF Z,cosine,2.891261022543484,1.6131753327502751,wikipedia-daily
+QRC,1,online,QuLTSF Z,cosine_squared,2.6615132458803634,1.6584388240355046,wikipedia-daily
+QRC,1,online,QuLTSF Z,rbf,2.787088107624027,1.5613742301637592,wikipedia-daily
+QRC,1,online,QuLTSF state,fidelity,2.707730424752052,1.5269052724049592,wikipedia-daily
+QRC,1,online,none,none,2.33645684937776,1.8607400887719991,wikipedia-daily
+QRC,1,online,recent,recency,2.145827450090016,1.2299272650633073,wikipedia-daily
+QRC,7,fixed,GRU hidden,cosine,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,GRU hidden,cosine_squared,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,GRU hidden,rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,LSTM hidden,cosine,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,LSTM hidden,cosine_squared,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,LSTM hidden,rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QLSTM Z,cosine,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QLSTM Z,cosine_squared,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QLSTM Z,rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QLSTM state,fidelity,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QRC Z,cosine,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QRC Z,cosine_squared,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QRC Z,rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QRC state,fidelity,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QuLTSF Z,cosine,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QuLTSF Z,cosine_squared,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QuLTSF Z,rbf,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,QuLTSF state,fidelity,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,none,none,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,fixed,recent,recency,3.1966673389254976,3.355064840422483,wikipedia-daily
+QRC,7,online,GRU hidden,cosine,4.162086501885199,2.9044417992791303,wikipedia-daily
+QRC,7,online,GRU hidden,cosine_squared,2.988840736291228,2.1355816729992108,wikipedia-daily
+QRC,7,online,GRU hidden,rbf,2.956252066721966,2.082223522179943,wikipedia-daily
+QRC,7,online,LSTM hidden,cosine,3.309228612667849,2.386753646183699,wikipedia-daily
+QRC,7,online,LSTM hidden,cosine_squared,3.308301279984521,2.386451787988794,wikipedia-daily
+QRC,7,online,LSTM hidden,rbf,3.2726495266263314,2.3250558943327686,wikipedia-daily
+QRC,7,online,QLSTM Z,cosine,3.17995299254938,2.552148592832466,wikipedia-daily
+QRC,7,online,QLSTM Z,cosine_squared,3.1479320876915087,2.52951064379961,wikipedia-daily
+QRC,7,online,QLSTM Z,rbf,3.1761060598944844,2.546563144667421,wikipedia-daily
+QRC,7,online,QLSTM state,fidelity,2.5506526240019194,2.073181040107671,wikipedia-daily
+QRC,7,online,QRC Z,cosine,2.8094079341830023,2.0148895117945202,wikipedia-daily
+QRC,7,online,QRC Z,cosine_squared,2.9835851861149227,2.1650435303814493,wikipedia-daily
+QRC,7,online,QRC Z,rbf,2.729091258991812,1.9247107875097769,wikipedia-daily
+QRC,7,online,QRC state,fidelity,2.7896523444708246,1.9480742377371068,wikipedia-daily
+QRC,7,online,QuLTSF Z,cosine,2.770140126893807,2.2133760341943347,wikipedia-daily
+QRC,7,online,QuLTSF Z,cosine_squared,2.6315281072217602,2.130223979903765,wikipedia-daily
+QRC,7,online,QuLTSF Z,rbf,2.6682675805344984,2.1284154563835966,wikipedia-daily
+QRC,7,online,QuLTSF state,fidelity,2.606641548653688,2.1052249392225377,wikipedia-daily
+QRC,7,online,none,none,2.440284004501352,2.561355164278277,wikipedia-daily
+QRC,7,online,recent,recency,2.2588143836652117,1.3878362962960458,wikipedia-daily
+QRC,14,fixed,GRU hidden,cosine,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,GRU hidden,cosine_squared,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,GRU hidden,rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,LSTM hidden,cosine,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,LSTM hidden,cosine_squared,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,LSTM hidden,rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QLSTM Z,cosine,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QLSTM Z,cosine_squared,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QLSTM Z,rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QLSTM state,fidelity,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QRC Z,cosine,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QRC Z,cosine_squared,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QRC Z,rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QRC state,fidelity,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QuLTSF Z,cosine,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QuLTSF Z,cosine_squared,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QuLTSF Z,rbf,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,QuLTSF state,fidelity,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,none,none,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,fixed,recent,recency,3.2550590948291607,3.7022614792054824,wikipedia-daily
+QRC,14,online,GRU hidden,cosine,2.653223599683712,2.502272369672057,wikipedia-daily
+QRC,14,online,GRU hidden,cosine_squared,2.7467585194502204,2.6208785079057972,wikipedia-daily
+QRC,14,online,GRU hidden,rbf,2.740032388990852,2.5929104205341744,wikipedia-daily
+QRC,14,online,LSTM hidden,cosine,2.729087049743449,2.5057314891077316,wikipedia-daily
+QRC,14,online,LSTM hidden,cosine_squared,2.7289769810882096,2.5055878250663968,wikipedia-daily
+QRC,14,online,LSTM hidden,rbf,2.7323091158794686,2.5049338944682753,wikipedia-daily
+QRC,14,online,QLSTM Z,cosine,2.716742320237953,2.5235511580069434,wikipedia-daily
+QRC,14,online,QLSTM Z,cosine_squared,2.716487419352009,2.526280677387697,wikipedia-daily
+QRC,14,online,QLSTM Z,rbf,2.6314244816131964,2.4645983146524615,wikipedia-daily
+QRC,14,online,QLSTM state,fidelity,2.8484783411182613,2.663337733401114,wikipedia-daily
+QRC,14,online,QRC Z,cosine,3.131093466394756,2.6200461170330915,wikipedia-daily
+QRC,14,online,QRC Z,cosine_squared,3.1971479807058683,2.6446134243787163,wikipedia-daily
+QRC,14,online,QRC Z,rbf,3.096453089915774,2.560854916467356,wikipedia-daily
+QRC,14,online,QRC state,fidelity,2.91909377877149,2.30279828343985,wikipedia-daily
+QRC,14,online,QuLTSF Z,cosine,2.913791370697375,2.2220648888666683,wikipedia-daily
+QRC,14,online,QuLTSF Z,cosine_squared,2.7009562803420835,2.5124771149223966,wikipedia-daily
+QRC,14,online,QuLTSF Z,rbf,2.8329599539705073,2.1679521962808583,wikipedia-daily
+QRC,14,online,QuLTSF state,fidelity,3.4581998199078354,3.244642001706521,wikipedia-daily
+QRC,14,online,none,none,2.516458497347762,3.209978327575699,wikipedia-daily
+QRC,14,online,recent,recency,2.3527276339204217,1.5826346494465375,wikipedia-daily
+QuLTSF,1,fixed,GRU hidden,cosine,2.4513353057646303,1.507511240872373,wikipedia-daily
+QuLTSF,1,fixed,GRU hidden,cosine_squared,2.4347430526652185,1.5295797252988133,wikipedia-daily
+QuLTSF,1,fixed,GRU hidden,rbf,2.792626411222393,1.5959287786475536,wikipedia-daily
+QuLTSF,1,fixed,LSTM hidden,cosine,3.0303683195909,1.5894230398842148,wikipedia-daily
+QuLTSF,1,fixed,LSTM hidden,cosine_squared,3.0622202553793723,1.6146730714831865,wikipedia-daily
+QuLTSF,1,fixed,LSTM hidden,rbf,2.7719816320238877,1.4804206179358659,wikipedia-daily
+QuLTSF,1,fixed,QLSTM Z,cosine,2.6082306170516882,1.5161580059110673,wikipedia-daily
+QuLTSF,1,fixed,QLSTM Z,cosine_squared,2.5926760686931916,1.5343082889832291,wikipedia-daily
+QuLTSF,1,fixed,QLSTM Z,rbf,2.629614003585968,1.4477765820293131,wikipedia-daily
+QuLTSF,1,fixed,QLSTM state,fidelity,2.663466802461197,1.4593295927740715,wikipedia-daily
+QuLTSF,1,fixed,QRC Z,cosine,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,fixed,QRC Z,cosine_squared,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,fixed,QRC Z,rbf,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,fixed,QRC state,fidelity,2.3999154159643465,1.3734524356160014,wikipedia-daily
+QuLTSF,1,fixed,QuLTSF Z,cosine,2.6089709398130156,1.6109685288683468,wikipedia-daily
+QuLTSF,1,fixed,QuLTSF Z,cosine_squared,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,fixed,QuLTSF Z,rbf,2.9892702566779703,1.920415362689514,wikipedia-daily
+QuLTSF,1,fixed,QuLTSF state,fidelity,2.5412912892394948,1.4774291653678797,wikipedia-daily
+QuLTSF,1,fixed,none,none,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,fixed,recent,recency,3.0632904044534244,2.577005052931631,wikipedia-daily
+QuLTSF,1,online,GRU hidden,cosine,2.688263922194881,1.4787665798120708,wikipedia-daily
+QuLTSF,1,online,GRU hidden,cosine_squared,2.705657014644987,1.531902990294333,wikipedia-daily
+QuLTSF,1,online,GRU hidden,rbf,2.526914852532621,1.3329713177218638,wikipedia-daily
+QuLTSF,1,online,LSTM hidden,cosine,2.8397600990524325,1.4727195937260311,wikipedia-daily
+QuLTSF,1,online,LSTM hidden,cosine_squared,2.8554067577357616,1.4768873194961771,wikipedia-daily
+QuLTSF,1,online,LSTM hidden,rbf,2.8106035449308484,1.4334860050888103,wikipedia-daily
+QuLTSF,1,online,QLSTM Z,cosine,2.743079189522726,1.4673258327565737,wikipedia-daily
+QuLTSF,1,online,QLSTM Z,cosine_squared,2.7092117441771615,1.4558013445633702,wikipedia-daily
+QuLTSF,1,online,QLSTM Z,rbf,2.5615915947199865,1.3288531484976185,wikipedia-daily
+QuLTSF,1,online,QLSTM state,fidelity,2.597249843447059,1.416583009310938,wikipedia-daily
+QuLTSF,1,online,QRC Z,cosine,2.6216358945584224,1.541299526995921,wikipedia-daily
+QuLTSF,1,online,QRC Z,cosine_squared,2.7663255286420347,1.6969333021138657,wikipedia-daily
+QuLTSF,1,online,QRC Z,rbf,2.7205435189362834,1.6412517365462835,wikipedia-daily
+QuLTSF,1,online,QRC state,fidelity,2.630063738888465,1.500269604154913,wikipedia-daily
+QuLTSF,1,online,QuLTSF Z,cosine,2.875891291315993,1.4621924290763355,wikipedia-daily
+QuLTSF,1,online,QuLTSF Z,cosine_squared,2.636665017089053,1.415964478634125,wikipedia-daily
+QuLTSF,1,online,QuLTSF Z,rbf,2.781852994231815,1.4172575322035692,wikipedia-daily
+QuLTSF,1,online,QuLTSF state,fidelity,2.687777827207779,1.3612231385359497,wikipedia-daily
+QuLTSF,1,online,none,none,2.2769275129702127,1.309115930820289,wikipedia-daily
+QuLTSF,1,online,recent,recency,2.1210249914226917,1.0111745375298051,wikipedia-daily
+QuLTSF,7,fixed,GRU hidden,cosine,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,GRU hidden,cosine_squared,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,GRU hidden,rbf,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,LSTM hidden,cosine,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,LSTM hidden,cosine_squared,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,LSTM hidden,rbf,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QLSTM Z,cosine,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QLSTM Z,cosine_squared,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QLSTM Z,rbf,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QLSTM state,fidelity,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QRC Z,cosine,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QRC Z,cosine_squared,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QRC Z,rbf,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QRC state,fidelity,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QuLTSF Z,cosine,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QuLTSF Z,cosine_squared,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QuLTSF Z,rbf,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,QuLTSF state,fidelity,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,none,none,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,fixed,recent,recency,3.1471346116040912,2.7944194487833887,wikipedia-daily
+QuLTSF,7,online,GRU hidden,cosine,4.148845356107967,2.6529795093752875,wikipedia-daily
+QuLTSF,7,online,GRU hidden,cosine_squared,2.97425316934657,1.879363730812277,wikipedia-daily
+QuLTSF,7,online,GRU hidden,rbf,2.9413918068786744,1.822903932057335,wikipedia-daily
+QuLTSF,7,online,LSTM hidden,cosine,3.296164106634363,2.1440459596729204,wikipedia-daily
+QuLTSF,7,online,LSTM hidden,cosine_squared,3.2951279053919893,2.143738769103399,wikipedia-daily
+QuLTSF,7,online,LSTM hidden,rbf,3.2598588567280644,2.084387620271379,wikipedia-daily
+QuLTSF,7,online,QLSTM Z,cosine,3.148243435191233,2.12773735990543,wikipedia-daily
+QuLTSF,7,online,QLSTM Z,cosine_squared,3.116162884078149,2.1047629223160667,wikipedia-daily
+QuLTSF,7,online,QLSTM Z,rbf,3.14441562527502,2.122017693405748,wikipedia-daily
+QuLTSF,7,online,QLSTM state,fidelity,2.515040182219936,1.6244449998831383,wikipedia-daily
+QuLTSF,7,online,QRC Z,cosine,2.798443395460977,1.8290871608672072,wikipedia-daily
+QuLTSF,7,online,QRC Z,cosine_squared,2.9713138027105654,1.9755389800472805,wikipedia-daily
+QuLTSF,7,online,QRC Z,rbf,2.718291051933376,1.7304891400570175,wikipedia-daily
+QuLTSF,7,online,QRC state,fidelity,2.779351228685251,1.7498115393119356,wikipedia-daily
+QuLTSF,7,online,QuLTSF Z,cosine,2.7364117014427864,1.7706859540972675,wikipedia-daily
+QuLTSF,7,online,QuLTSF Z,cosine_squared,2.596467278738836,1.6870009140255442,wikipedia-daily
+QuLTSF,7,online,QuLTSF Z,rbf,2.636206749919141,1.6876729520901004,wikipedia-daily
+QuLTSF,7,online,QuLTSF state,fidelity,2.5708895326289194,1.6583900810236265,wikipedia-daily
+QuLTSF,7,online,none,none,2.3576645028514704,1.7306177674810308,wikipedia-daily
+QuLTSF,7,online,recent,recency,2.248567861953278,1.1824076061121678,wikipedia-daily
+QuLTSF,14,fixed,GRU hidden,cosine,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,GRU hidden,cosine_squared,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,GRU hidden,rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,LSTM hidden,cosine,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,LSTM hidden,cosine_squared,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,LSTM hidden,rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QLSTM Z,cosine,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QLSTM Z,cosine_squared,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QLSTM Z,rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QLSTM state,fidelity,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QRC Z,cosine,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QRC Z,cosine_squared,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QRC Z,rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QRC state,fidelity,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QuLTSF Z,cosine,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QuLTSF Z,cosine_squared,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QuLTSF Z,rbf,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,QuLTSF state,fidelity,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,none,none,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,fixed,recent,recency,3.1877740521467834,3.0116738429502554,wikipedia-daily
+QuLTSF,14,online,GRU hidden,cosine,2.6046878043217503,2.0121113158022017,wikipedia-daily
+QuLTSF,14,online,GRU hidden,cosine_squared,2.6991265401557185,2.135789281765328,wikipedia-daily
+QuLTSF,14,online,GRU hidden,rbf,2.69178917163891,2.104403637690099,wikipedia-daily
+QuLTSF,14,online,LSTM hidden,cosine,2.680586655688999,2.016936590306165,wikipedia-daily
+QuLTSF,14,online,LSTM hidden,cosine_squared,2.6803976569621457,2.016808559767379,wikipedia-daily
+QuLTSF,14,online,LSTM hidden,rbf,2.6840125627277476,2.017613165188105,wikipedia-daily
+QuLTSF,14,online,QLSTM Z,cosine,2.668426105875307,2.0368645709849256,wikipedia-daily
+QuLTSF,14,online,QLSTM Z,cosine_squared,2.668268666704317,2.0397435882650665,wikipedia-daily
+QuLTSF,14,online,QLSTM Z,rbf,2.5808411942196323,1.9681804430360068,wikipedia-daily
+QuLTSF,14,online,QLSTM state,fidelity,2.80135223572176,2.1818255501463377,wikipedia-daily
+QuLTSF,14,online,QRC Z,cosine,3.112536372507302,2.4074573500798553,wikipedia-daily
+QuLTSF,14,online,QRC Z,cosine_squared,3.1771908691404245,2.4305159627954382,wikipedia-daily
+QuLTSF,14,online,QRC Z,rbf,3.0782831942527507,2.351930619080781,wikipedia-daily
+QuLTSF,14,online,QRC state,fidelity,2.900167281382132,2.076637157788559,wikipedia-daily
+QuLTSF,14,online,QuLTSF Z,cosine,2.88692535201849,1.911511393580191,wikipedia-daily
+QuLTSF,14,online,QuLTSF Z,cosine_squared,2.6517557394092246,2.022644010533419,wikipedia-daily
+QuLTSF,14,online,QuLTSF Z,rbf,2.809040082966885,1.8610895066233133,wikipedia-daily
+QuLTSF,14,online,QuLTSF state,fidelity,3.4128303743989377,2.7723542057530906,wikipedia-daily
+QuLTSF,14,online,none,none,2.4091564740104037,2.3296749471807443,wikipedia-daily
+QuLTSF,14,online,recent,recency,2.3361753166730623,1.3703688004394936,wikipedia-daily
+Ridge,1,fixed,GRU hidden,cosine,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,GRU hidden,cosine_squared,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,GRU hidden,rbf,2.2028666844176783,1.3825215705019518,wikipedia-daily
+Ridge,1,fixed,LSTM hidden,cosine,2.343463499790865,1.4435309122001512,wikipedia-daily
+Ridge,1,fixed,LSTM hidden,cosine_squared,2.2730472593810584,1.3880362797373602,wikipedia-daily
+Ridge,1,fixed,LSTM hidden,rbf,2.184089323449611,1.3508491729143974,wikipedia-daily
+Ridge,1,fixed,QLSTM Z,cosine,2.1259541013821512,1.3647209136872949,wikipedia-daily
+Ridge,1,fixed,QLSTM Z,cosine_squared,2.1310940624339576,1.3722018327666652,wikipedia-daily
+Ridge,1,fixed,QLSTM Z,rbf,2.1713362183264477,1.3750982871846056,wikipedia-daily
+Ridge,1,fixed,QLSTM state,fidelity,2.172666530936963,1.3822329239759137,wikipedia-daily
+Ridge,1,fixed,QRC Z,cosine,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,QRC Z,cosine_squared,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,QRC Z,rbf,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,QRC state,fidelity,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,QuLTSF Z,cosine,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,QuLTSF Z,cosine_squared,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,QuLTSF Z,rbf,2.2383272465492383,1.469324715056482,wikipedia-daily
+Ridge,1,fixed,QuLTSF state,fidelity,2.142751042803195,1.3764975898142897,wikipedia-daily
+Ridge,1,fixed,none,none,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,fixed,recent,recency,2.3009489631074915,1.5254172521953682,wikipedia-daily
+Ridge,1,online,GRU hidden,cosine,2.271442871749383,1.2893898625285487,wikipedia-daily
+Ridge,1,online,GRU hidden,cosine_squared,2.2951050552314145,1.325147498402416,wikipedia-daily
+Ridge,1,online,GRU hidden,rbf,2.3212243581016256,1.2395015961501308,wikipedia-daily
+Ridge,1,online,LSTM hidden,cosine,2.480839792734134,1.466847005311954,wikipedia-daily
+Ridge,1,online,LSTM hidden,cosine_squared,2.4059336519244696,1.311561075185511,wikipedia-daily
+Ridge,1,online,LSTM hidden,rbf,2.3970742020870985,1.302148271816026,wikipedia-daily
+Ridge,1,online,QLSTM Z,cosine,2.3855534145933404,1.292859482250876,wikipedia-daily
+Ridge,1,online,QLSTM Z,cosine_squared,2.2643022352507254,1.2749503765535888,wikipedia-daily
+Ridge,1,online,QLSTM Z,rbf,2.3348947706427188,1.2726876312511144,wikipedia-daily
+Ridge,1,online,QLSTM state,fidelity,2.340242298810718,1.274040069915501,wikipedia-daily
+Ridge,1,online,QRC Z,cosine,2.2086273733806694,1.3439604055179433,wikipedia-daily
+Ridge,1,online,QRC Z,cosine_squared,2.2757176520702878,1.4173072692427142,wikipedia-daily
+Ridge,1,online,QRC Z,rbf,2.1648859415960353,1.2838036913215398,wikipedia-daily
+Ridge,1,online,QRC state,fidelity,2.273121940304431,1.2658574930761,wikipedia-daily
+Ridge,1,online,QuLTSF Z,cosine,2.2856516346670315,1.2645520949135138,wikipedia-daily
+Ridge,1,online,QuLTSF Z,cosine_squared,2.1579272734763704,1.2685010675361232,wikipedia-daily
+Ridge,1,online,QuLTSF Z,rbf,2.411681972423465,1.3026701560404683,wikipedia-daily
+Ridge,1,online,QuLTSF state,fidelity,2.3828419025846346,1.2883023175954686,wikipedia-daily
+Ridge,1,online,none,none,2.0237639214998357,1.3604275067942746,wikipedia-daily
+Ridge,1,online,recent,recency,2.0825304561871167,1.0799442287437255,wikipedia-daily
+Ridge,7,fixed,GRU hidden,cosine,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,GRU hidden,cosine_squared,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,GRU hidden,rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,LSTM hidden,cosine,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,LSTM hidden,cosine_squared,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,LSTM hidden,rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QLSTM Z,cosine,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QLSTM Z,cosine_squared,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QLSTM Z,rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QLSTM state,fidelity,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QRC Z,cosine,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QRC Z,cosine_squared,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QRC Z,rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QRC state,fidelity,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QuLTSF Z,cosine,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QuLTSF Z,cosine_squared,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QuLTSF Z,rbf,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,QuLTSF state,fidelity,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,none,none,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,fixed,recent,recency,3.007323498298164,2.454510575475762,wikipedia-daily
+Ridge,7,online,GRU hidden,cosine,4.281891486898217,2.7627481589293374,wikipedia-daily
+Ridge,7,online,GRU hidden,cosine_squared,3.0510667307809234,1.9480997854720534,wikipedia-daily
+Ridge,7,online,GRU hidden,rbf,3.047994225502708,1.9286866119176922,wikipedia-daily
+Ridge,7,online,LSTM hidden,cosine,3.4353964041872262,2.252287541394194,wikipedia-daily
+Ridge,7,online,LSTM hidden,cosine_squared,3.435081662434857,2.2522584995355146,wikipedia-daily
+Ridge,7,online,LSTM hidden,rbf,3.4073927757098565,2.1950813169109837,wikipedia-daily
+Ridge,7,online,QLSTM Z,cosine,3.2706195419354627,2.3279119345904435,wikipedia-daily
+Ridge,7,online,QLSTM Z,cosine_squared,3.2397939937764146,2.3065715414540526,wikipedia-daily
+Ridge,7,online,QLSTM Z,rbf,3.2637004990092113,2.31800932526914,wikipedia-daily
+Ridge,7,online,QLSTM state,fidelity,2.6025881953038916,1.8110316227878556,wikipedia-daily
+Ridge,7,online,QRC Z,cosine,2.7502072141816,1.7592530396501784,wikipedia-daily
+Ridge,7,online,QRC Z,cosine_squared,3.227306493069167,2.2688934483766436,wikipedia-daily
+Ridge,7,online,QRC Z,rbf,2.8190655984670716,1.8229353198741294,wikipedia-daily
+Ridge,7,online,QRC state,fidelity,2.877015360436041,1.843676499071233,wikipedia-daily
+Ridge,7,online,QuLTSF Z,cosine,2.7890949215617074,1.9345302922044225,wikipedia-daily
+Ridge,7,online,QuLTSF Z,cosine_squared,2.609596191954929,1.8050051584378815,wikipedia-daily
+Ridge,7,online,QuLTSF Z,rbf,2.6790569374652446,1.842730916198698,wikipedia-daily
+Ridge,7,online,QuLTSF state,fidelity,2.626209472160085,1.83259784740711,wikipedia-daily
+Ridge,7,online,none,none,2.3885136428474496,2.0875394416273316,wikipedia-daily
+Ridge,7,online,recent,recency,2.3831146481064307,1.3056479577956084,wikipedia-daily
+Ridge,14,fixed,GRU hidden,cosine,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,GRU hidden,cosine_squared,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,GRU hidden,rbf,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,LSTM hidden,cosine,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,LSTM hidden,cosine_squared,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,LSTM hidden,rbf,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QLSTM Z,cosine,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QLSTM Z,cosine_squared,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QLSTM Z,rbf,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QLSTM state,fidelity,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QRC Z,cosine,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QRC Z,cosine_squared,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QRC Z,rbf,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QRC state,fidelity,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QuLTSF Z,cosine,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QuLTSF Z,cosine_squared,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QuLTSF Z,rbf,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,QuLTSF state,fidelity,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,none,none,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,fixed,recent,recency,4.461548869367864,4.366598842366071,wikipedia-daily
+Ridge,14,online,GRU hidden,cosine,2.8596596444214883,1.9220947511122923,wikipedia-daily
+Ridge,14,online,GRU hidden,cosine_squared,2.6675150868001416,2.0487763549652662,wikipedia-daily
+Ridge,14,online,GRU hidden,rbf,2.8001687199173793,2.1823579823615042,wikipedia-daily
+Ridge,14,online,LSTM hidden,cosine,2.784975458390982,2.0860909518973525,wikipedia-daily
+Ridge,14,online,LSTM hidden,cosine_squared,2.7855371522972368,2.086235206210366,wikipedia-daily
+Ridge,14,online,LSTM hidden,rbf,2.787702671339683,2.085547693393291,wikipedia-daily
+Ridge,14,online,QLSTM Z,cosine,2.7724695954404983,2.1020269927589124,wikipedia-daily
+Ridge,14,online,QLSTM Z,cosine_squared,2.7719666464300787,2.1056967640762787,wikipedia-daily
+Ridge,14,online,QLSTM Z,rbf,2.678057149446556,2.0394629654272443,wikipedia-daily
+Ridge,14,online,QLSTM state,fidelity,2.9106777208168735,2.2522963436701704,wikipedia-daily
+Ridge,14,online,QRC Z,cosine,2.944128023388767,2.117283724125699,wikipedia-daily
+Ridge,14,online,QRC Z,cosine_squared,2.979514121979245,2.4245327886050063,wikipedia-daily
+Ridge,14,online,QRC Z,rbf,2.75331227013714,2.1822655282693297,wikipedia-daily
+Ridge,14,online,QRC state,fidelity,2.9971118312672393,2.1214953000095997,wikipedia-daily
+Ridge,14,online,QuLTSF Z,cosine,2.938157439092126,1.9296527502946288,wikipedia-daily
+Ridge,14,online,QuLTSF Z,cosine_squared,2.9069457459429584,1.9116447041864233,wikipedia-daily
+Ridge,14,online,QuLTSF Z,rbf,2.877063821069472,1.8940123951880468,wikipedia-daily
+Ridge,14,online,QuLTSF state,fidelity,3.5025021958453593,2.8351685513337475,wikipedia-daily
+Ridge,14,online,none,none,2.476755463732353,2.4409310811342912,wikipedia-daily
+Ridge,14,online,recent,recency,2.5847079816832945,1.5499391388220813,wikipedia-daily

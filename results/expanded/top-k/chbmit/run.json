@@ -1,0 +1,26 @@
+{
+  "dataset": "chbmit",
+  "test_participants": 12,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "horizons": [
+    3.90625,
+    31.25,
+    125.0
+  ],
+  "horizon_unit": "ms",
+  "memory": "online",
+  "neighbors": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "selection": "Vary K alone; freeze gamma and temperature selected on development for each method.",
+  "archive": "results/expanded/similarity-ablation/chbmit",
+  "max_abs_nrmse_delta_at_validation_selected_k": 9.592550519643694e-05
+}
