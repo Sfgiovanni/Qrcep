@@ -38,5 +38,7 @@ Dentro de `expanded/` ou `long-series/`, cada estudo tem subpastas por dataset. 
 - **deepseek-indexer** avalia um indexador treinável para a busca.
 - **ibm-noise** separa ruído e número de medições. Para isolar o ruído em Pauli Z, filtre `family=device_noise`, `settings=matched`, `method=ibm_shots`, `reference=ideal_shots` e `metric=nrmse` nos testes de cada grupo de quatro bases.
 - **top-k** varia K em 8, 16, 32, 64 e 128.
+- **hardware-pilot** mede no IBM Kingston as chaves Pauli Z de quatro séries diárias com 512 shots.
+- **hardware-128** repete a comparação no Kingston com 128 shots em uma série de cada uma das oito bases.
 
 Os sinais originais e os arquivos extensos por seed, horizonte e vizinho das coortes ampliadas são gerados localmente. O [guia de reprodução](../docs/reproduction.md) explica quais análises podem ser executadas a partir deste repositório.
