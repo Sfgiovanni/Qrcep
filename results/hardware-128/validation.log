@@ -1,0 +1,117 @@
+11 glucose 1106 4 1 221
+33 glucose 1106 4 1 221
+22 glucose 1106 4 1 221
+maximum error 6.82204433083422e-08
+11 glucose 1106 4 2 221
+maximum error 2.4472838747735537e-06
+maximum error 4.720189067386471e-08
+33 glucose 1106 4 2 221
+maximum error 7.280842595491777e-13
+11 glucose 1102 3 1 32
+maximum error 1.744835165240488e-09
+11 glucose 1102 3 2 35
+maximum error 1.8434002713174635e-08
+11 ptb-xl 418 3 1 35
+maximum error 5.581433737411601e-08
+11 ptb-xl 418 3 2 35
+maximum error 2.3102630919424882e-12
+maximum error 2.86403123439527e-11
+11 bidmc 289 3 1 35
+maximum error 5.614008807830473e-08
+11 bidmc 289 3 2 35
+maximum error 5.3774817931895313e-11
+33 glucose 1102 3 1 34
+maximum error 1.184559811351349e-10
+33 glucose 1102 3 2 35
+11 chbmit 1189 3 1 35
+maximum error 8.575945509292637e-12
+maximum error 2.5480454857174095e-08
+11 chbmit 1189 3 2 35
+maximum error 1.461047949291583e-11
+33 ptb-xl 418 3 1 35
+maximum error 1.0016432128168162e-12
+33 ptb-xl 418 3 2 35
+maximum error 9.631184738623233e-13
+33 bidmc 289 3 1 35
+maximum error 2.1113666370808915e-13
+33 bidmc 289 3 2 35
+maximum error 1.241229341530925e-13
+33 chbmit 1189 3 1 35
+maximum error 1.3412604360496516e-12
+33 chbmit 1189 3 2 35
+maximum error 1.3073986337985843e-12
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/franco/miniconda3/envs/qrc/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/franco/miniconda3/envs/qrc/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/home/franco/ConformalQRC/physiological_qpu.py", line 197, in generate
+    prob=validate(c,params,features[origin,n*(node-1):n*node])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/franco/ConformalQRC/physiological_qpu.py", line 175, in validate
+    np.testing.assert_allclose(keys @ signs, exact, rtol=0, atol=1e-6)
+  File "/tmp/qrcep-qiskit.2423CJ/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/tmp/qrcep-qiskit.2423CJ/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=1e-06
+
+Mismatched elements: 517 / 4424 (11.7%)
+First 5 mismatches are at indices:
+ [0, 3]: -0.5654073037027849 (ACTUAL), -0.5654062139613778 (DESIRED)
+ [1, 3]: -0.5719693313407563 (ACTUAL), -0.5719682851133052 (DESIRED)
+ [2, 3]: -0.5718504405338347 (ACTUAL), -0.5718493124093815 (DESIRED)
+ [14, 3]: -0.5877460891593476 (ACTUAL), -0.5877450530073511 (DESIRED)
+ [16, 3]: -0.5877375898314847 (ACTUAL), -0.5877365523635105 (DESIRED)
+Max absolute difference among violations: 2.44728387e-06
+Max relative difference among violations: 9.47658779e-05
+ ACTUAL: array([[-0.738212, -0.540172, -0.377224, -0.565407],
+       [-0.720175, -0.547471, -0.378913, -0.571969],
+       [-0.719468, -0.553961, -0.376798, -0.57185 ],...
+ DESIRED: array([[-0.738213, -0.540172, -0.377223, -0.565406],
+       [-0.720176, -0.547471, -0.378912, -0.571968],
+       [-0.719469, -0.553961, -0.376797, -0.571849],...
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/franco/ConformalQRC/physiological_qpu.py", line 208, in <module>
+    list(pool.map(generate,SEEDS))
+  File "/home/franco/miniconda3/envs/qrc/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/home/franco/miniconda3/envs/qrc/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/franco/miniconda3/envs/qrc/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/franco/miniconda3/envs/qrc/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/franco/miniconda3/envs/qrc/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+AssertionError: 
+Not equal to tolerance rtol=0, atol=1e-06
+
+Mismatched elements: 517 / 4424 (11.7%)
+First 5 mismatches are at indices:
+ [0, 3]: -0.5654073037027849 (ACTUAL), -0.5654062139613778 (DESIRED)
+ [1, 3]: -0.5719693313407563 (ACTUAL), -0.5719682851133052 (DESIRED)
+ [2, 3]: -0.5718504405338347 (ACTUAL), -0.5718493124093815 (DESIRED)
+ [14, 3]: -0.5877460891593476 (ACTUAL), -0.5877450530073511 (DESIRED)
+ [16, 3]: -0.5877375898314847 (ACTUAL), -0.5877365523635105 (DESIRED)
+Max absolute difference among violations: 2.44728387e-06
+Max relative difference among violations: 9.47658779e-05
+ ACTUAL: array([[-0.738212, -0.540172, -0.377224, -0.565407],
+       [-0.720175, -0.547471, -0.378913, -0.571969],
+       [-0.719468, -0.553961, -0.376798, -0.57185 ],...
+ DESIRED: array([[-0.738213, -0.540172, -0.377223, -0.565406],
+       [-0.720176, -0.547471, -0.378912, -0.571968],
+       [-0.719469, -0.553961, -0.376797, -0.571849],...

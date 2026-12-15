@@ -1,0 +1,67 @@
+{
+  "seed": 11,
+  "sites": [
+    [
+      16,
+      3,
+      2,
+      23,
+      4
+    ],
+    [
+      50,
+      49,
+      38,
+      51,
+      48
+    ],
+    [
+      110,
+      109,
+      108,
+      111,
+      118
+    ],
+    [
+      68,
+      67,
+      57,
+      69,
+      66
+    ]
+  ],
+  "backend": "ibm_kingston",
+  "shots": 512,
+  "estimated_seconds": 108.64822272,
+  "series": {
+    "m4-daily": "D3172",
+    "m5-daily": "FOODS_3_811",
+    "wikipedia-daily": "T62313",
+    "aus-weather": "T862"
+  },
+  "max_execution_time": 170,
+  "calibration": "2026-12-15T14:02:30-03:00",
+  "job_id": "dcgntbtq9bcs73a9jjsg",
+  "usage": {
+    "qpu_charge_time_seconds": 107,
+    "value": 1.781754,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+      {
+        "value": 1.781754,
+        "unit": "resource_units",
+        "metric": {
+          "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+          "value": 107
+        }
+      }
+    ]
+  },
+  "timestamps": {
+    "created": "2026-12-15T17:53:51.456615Z",
+    "finished": "2026-12-15T17:56:27.530387Z",
+    "running": "2026-12-15T17:53:55.966649Z"
+  },
+  "status": "DONE"
+}
